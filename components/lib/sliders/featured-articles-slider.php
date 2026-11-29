@@ -7,9 +7,16 @@ function featured_articles_slider($post_types, $posts_per_page, $offset)
     'cache_results' => true,
     'no_found_rows' => true,
     'offset' => $offset,
+    'meta_query' => array(
+      array(
+        'key' => 'featured_as',
+        'value' => 'featured',
+        'compare' => '='
+      )
+    ),
   );
 
-  $query = mongabay_featured_posts_query($args); ?>
+  $query = new WP_Query($args); ?>
 
   <div class="section--highlight slider full-width">
     <div class="container in-column ph--40 pv--40 gap--40">

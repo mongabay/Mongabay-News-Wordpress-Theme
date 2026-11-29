@@ -19,6 +19,16 @@ function featured_articles_listing(
     'no_found_rows' => true,
   );
 
+  if ($show_featured == true) {
+    $args['meta_query'] = array(
+      array(
+        'key' => 'featured_as',
+        'value' => 'featured',
+        'compare' => '='
+      )
+    );
+  }
+
   if ($taxonomy) {
     $args['tax_query'] = array(
       array(
@@ -29,7 +39,7 @@ function featured_articles_listing(
     );
   }
 
-  $query = $show_featured == true ? mongabay_featured_posts_query($args) : new WP_Query($args);
+  $query = new WP_Query($args);
   $post_counter = 0;
 
   $is_posts_only = count($post_types) === 1 && $post_types[0] === 'post';
