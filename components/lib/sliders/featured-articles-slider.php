@@ -5,6 +5,7 @@ function featured_articles_slider($post_types, $posts_per_page, $offset)
     'post_type' => $post_types,
     'posts_per_page' => $posts_per_page,
     'cache_results' => true,
+    'no_found_rows' => true,
     'offset' => $offset,
     'meta_query' => array(
       array(
