@@ -16,6 +16,7 @@ function featured_articles_listing(
     'post_status' => 'publish',
     'offset' => $offset,
     'cache_results' => true,
+    'no_found_rows' => true,
   );
 
   if ($show_featured == true) {

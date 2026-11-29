@@ -18,6 +18,7 @@ function inspiration_banner()
       'post_type' => $type,
       'posts_per_page' => 1,
       'cache_results' => true,
+      'no_found_rows' => true,
     );
 
 

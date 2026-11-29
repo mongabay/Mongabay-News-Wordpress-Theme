@@ -16,6 +16,7 @@ function articles_listing(
     'posts_per_page' => $posts_per_page,
     'offset' => $offset,
     'cache_results' => true,
+    'no_found_rows' => true,
   );
 
   $tax_query = array(
