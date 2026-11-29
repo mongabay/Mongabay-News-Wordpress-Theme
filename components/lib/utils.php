@@ -1,4 +1,37 @@
 <?php
+function mongabay_featured_posts_query(array $args): WP_Query
+{
+  $query = new WP_Query();
+  $featured_where = function ($where, $filtered_query) use ($query) {
+    if ($filtered_query !== $query) {
+      return $where;
+    }
+
+    global $wpdb;
+
+    // EXISTS keeps each post unique without a metadata join and GROUP BY.
+    return $where . $wpdb->prepare(
+      " AND EXISTS (
+        SELECT 1 FROM {$wpdb->postmeta} AS mongabay_featured_meta
+        WHERE mongabay_featured_meta.post_id = {$wpdb->posts}.ID
+          AND mongabay_featured_meta.meta_key = %s
+          AND mongabay_featured_meta.meta_value = %s
+      )",
+      'featured_as',
+      'featured'
+    );
+  };
+
+  add_filter('posts_where', $featured_where, 10, 2);
+  try {
+    $query->query($args);
+  } finally {
+    remove_filter('posts_where', $featured_where, 10);
+  }
+
+  return $query;
+}
+
 function get_default_formats()
 {
   return array('post', 'custom-story', 'videos', 'podcasts', 'specials', 'short-article');
