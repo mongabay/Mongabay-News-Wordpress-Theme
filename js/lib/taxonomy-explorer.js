@@ -153,7 +153,7 @@
   async function focusNode(node) {
     if (busy) return;
     busy = true;
-    select.disabled = true;
+    if (select) select.disabled = true;
     try {
       // Leaves remain in their parent's ring while their archive link is selected.
       await window.Plotly.restyle(chart, { level: node.children.length ? node.id : node.parent.id }, [0]);
@@ -163,14 +163,14 @@
       showError(error);
     } finally {
       busy = false;
-      select.disabled = false;
+      if (select) select.disabled = false;
     }
   }
 
   async function loadTaxonomy() {
     if (busy) return;
     busy = true;
-    select.disabled = true;
+    if (select) select.disabled = true;
     retry.hidden = true;
     results.hidden = true;
     results.setAttribute("aria-busy", "true");
@@ -178,7 +178,7 @@
     try {
       if (!config?.graphqlEndpoint) throw new Error("Taxonomy explorer configuration is missing");
       if (!window.Plotly) throw new Error("Plotly is unavailable");
-      const taxonomy = select.value;
+      const taxonomy = config.taxonomy || select?.value;
       const label = taxonomy === "locations" ? config.locationsLabel : config.topicsLabel;
       if (!cache.has(taxonomy)) {
         cache.set(taxonomy, buildHierarchy(await fetchTerms(taxonomy), taxonomy, label));
@@ -226,12 +226,12 @@
       showError(error);
     } finally {
       busy = false;
-      select.disabled = false;
+      if (select) select.disabled = false;
       results.setAttribute("aria-busy", "false");
     }
   }
 
-  select.addEventListener("change", loadTaxonomy);
+  if (select) select.addEventListener("change", loadTaxonomy);
   retry.addEventListener("click", loadTaxonomy);
   loadTaxonomy();
 })();

@@ -70,6 +70,7 @@ function mongabay_taxonomy_explorer_scripts()
   );
   wp_localize_script('taxonomy-explorer', 'taxonomyExplorerConfig', array(
     'graphqlEndpoint' => esc_url(home_url('/graphql')),
+    'taxonomy' => mongabay_taxonomy_explorer_taxonomy(),
     'locationsLabel' => __('Locations', 'mongabay'),
     'topicsLabel' => __('Topics', 'mongabay'),
     'loadingLabel' => __('Loading terms...', 'mongabay'),

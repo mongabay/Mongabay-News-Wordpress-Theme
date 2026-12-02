@@ -32,6 +32,21 @@ function mongabay_featured_posts_query(array $args): WP_Query
   return $query;
 }
 
+function mongabay_taxonomy_explorer_taxonomy(): ?string
+{
+  $locations = __('Locations', 'mongabay');
+  if (is_page(array('locations', $locations, sanitize_title($locations)))) {
+    return 'locations';
+  }
+
+  $topics = __('Topics', 'mongabay');
+  if (is_page(array('topics', $topics, sanitize_title($topics)))) {
+    return 'topics';
+  }
+
+  return null;
+}
+
 function get_default_formats()
 {
   return array('post', 'custom-story', 'videos', 'podcasts', 'specials', 'short-article');

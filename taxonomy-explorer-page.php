@@ -4,17 +4,20 @@
  * Template Name: Taxonomy Explorer
  *
  * Assign this template to a page to explore the location and topic hierarchies.
+ * Locations/Topics pages (including translated names) select their taxonomy automatically.
  * Chart segments are weighted by leaf terms, not article counts.
  *
  * @package WordPress
  * @subpackage Mongabay_v2
  */
+$taxonomy = mongabay_taxonomy_explorer_taxonomy();
 get_header(); ?>
 
 <main class="taxonomy-explorer" id="taxonomy-explorer">
   <header class="taxonomy-explorer-header">
     <h1><?php the_title(); ?></h1>
     <p id="taxonomy-explorer-instructions"><?php esc_html_e('Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts.', 'mongabay'); ?></p>
+    <?php if (!$taxonomy) : ?>
     <label class="taxonomy-explorer-switch">
       <span><?php esc_html_e('Explore by', 'mongabay'); ?></span>
       <select id="taxonomy-explorer-taxonomy" disabled>
@@ -22,6 +25,7 @@ get_header(); ?>
         <option value="topics"><?php esc_html_e('Topics', 'mongabay'); ?></option>
       </select>
     </label>
+    <?php endif; ?>
   </header>
 
   <p id="taxonomy-explorer-status" role="status" aria-live="polite"><?php esc_html_e('Loading terms...', 'mongabay'); ?></p>
