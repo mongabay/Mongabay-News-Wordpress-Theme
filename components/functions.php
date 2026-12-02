@@ -47,3 +47,35 @@ include(get_template_directory() . '/components/lib/post-icon.php');
 include(get_template_directory() . '/components/lib/share-icons-grid.php');
 include(get_template_directory() . '/components/lib/shorts-dialog.php');
 include(get_template_directory() . '/components/lib/banners/app-banner.php');
+
+function mongabay_taxonomy_explorer_scripts()
+{
+  if (!is_page_template('taxonomy-explorer-page.php')) {
+    return;
+  }
+
+  wp_enqueue_style(
+    'taxonomy-explorer',
+    get_template_directory_uri() . '/css/taxonomy-explorer.css',
+    array('framework'),
+    filemtime(get_template_directory() . '/css/taxonomy-explorer.css')
+  );
+  wp_enqueue_script('plotly', 'https://cdn.plot.ly/plotly-3.3.0.min.js', array(), '3.3.0', true);
+  wp_enqueue_script(
+    'taxonomy-explorer',
+    get_template_directory_uri() . '/js/lib/taxonomy-explorer.js',
+    array('plotly'),
+    filemtime(get_template_directory() . '/js/lib/taxonomy-explorer.js'),
+    true
+  );
+  wp_localize_script('taxonomy-explorer', 'taxonomyExplorerConfig', array(
+    'graphqlEndpoint' => esc_url(home_url('/graphql')),
+    'locationsLabel' => __('Locations', 'mongabay'),
+    'topicsLabel' => __('Topics', 'mongabay'),
+    'loadingLabel' => __('Loading terms...', 'mongabay'),
+    'emptyLabel' => __('No terms found for this taxonomy.', 'mongabay'),
+    'errorLabel' => __('Could not load the taxonomy explorer. Please try again.', 'mongabay'),
+    'readyLabel' => __('Select a segment or a term to explore the hierarchy.', 'mongabay'),
+  ));
+}
+add_action('wp_enqueue_scripts', 'mongabay_taxonomy_explorer_scripts');
