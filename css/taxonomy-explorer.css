@@ -1,0 +1,124 @@
+.taxonomy-explorer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 56px);
+}
+
+.taxonomy-explorer [hidden] {
+  display: none;
+}
+
+.taxonomy-explorer-header h1 {
+  margin-bottom: 16px;
+}
+
+.taxonomy-explorer-switch {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.taxonomy-explorer-switch select {
+  max-width: 100%;
+  padding: 8px 32px 8px 12px;
+  border: 1px solid currentColor;
+  border-radius: var(--rounded);
+  font: inherit;
+  color: var(--theme-body);
+  background: var(--theme-body-white);
+}
+
+.dark-mode .taxonomy-explorer-switch select {
+  background: var(--theme-dark-green);
+}
+
+.taxonomy-explorer-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.taxonomy-explorer-chart {
+  min-width: 0;
+  height: clamp(360px, 60vw, 760px);
+}
+
+.taxonomy-explorer-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.taxonomy-explorer-breadcrumbs li + li::before {
+  content: "/";
+  margin-right: 8px;
+}
+
+.taxonomy-explorer-breadcrumbs button,
+.taxonomy-explorer-terms button {
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.taxonomy-explorer-breadcrumbs button {
+  text-decoration: underline;
+}
+
+.taxonomy-explorer button:focus-visible,
+.taxonomy-explorer a:focus-visible,
+.taxonomy-explorer select:focus-visible {
+  outline: 2px solid var(--theme-emerald-green);
+  outline-offset: 3px;
+}
+
+.taxonomy-explorer-details {
+  min-width: 0;
+  padding: 20px;
+  border-radius: var(--rounded);
+  background: var(--theme-soft-gray);
+}
+
+.taxonomy-explorer-details h2 {
+  overflow-wrap: anywhere;
+}
+
+.taxonomy-explorer-details h3,
+.taxonomy-explorer-details > a {
+  margin-top: 16px;
+}
+
+.taxonomy-explorer-terms {
+  max-height: 420px;
+  overflow-y: auto;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.taxonomy-explorer-terms button {
+  width: 100%;
+}
+
+.taxonomy-explorer-terms button:hover {
+  background: var(--theme-pine-green-alpha);
+}
+
+@media only screen and (max-width: 768px) {
+  .taxonomy-explorer-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
