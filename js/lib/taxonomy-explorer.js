@@ -156,7 +156,19 @@
     if (select) select.disabled = true;
     try {
       // Leaves remain in their parent's ring while their archive link is selected.
-      await window.Plotly.restyle(chart, { level: node.children.length ? node.id : node.parent.id }, [0]);
+      const level = node.children.length ? node.id : node.parent.id;
+      if (chart.data[0].level !== level) {
+        const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 400;
+        await window.Plotly.animate(chart, {
+          data: [{ level }],
+          traces: [0],
+        }, {
+          frame: { duration, redraw: false },
+          transition: { duration, easing: "cubic-in-out" },
+          mode: "immediate",
+          fromcurrent: true,
+        });
+      }
       renderNavigation(node);
       heading.focus({ preventScroll: true });
     } catch (error) {
