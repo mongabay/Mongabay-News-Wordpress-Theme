@@ -6,6 +6,7 @@
  * Assign this template to a page to explore the location and topic hierarchies.
  * Locations/Topics pages (including translated names) select their taxonomy automatically.
  * Chart segments are weighted by leaf terms, not article counts.
+ * Ocean branches inherit the theme's translation-aware ocean colors.
  *
  * @package WordPress
  * @subpackage Mongabay_v2

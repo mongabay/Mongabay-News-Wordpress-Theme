@@ -45,6 +45,7 @@
       }
       nodes.set(id, {
         id, name: decoder.value, url, children: [],
+        isOceanRelated: term.isOceanRelated === true,
         parentId: term.parent?.node ? `${taxonomy}:${term.parent.node.databaseId}` : root.id,
       });
     });
@@ -77,7 +78,7 @@
     const query = `
       query TaxonomyExplorer($after: String) {
         ${field}(first: 100, after: $after, where: { hideEmpty: false, orderby: NAME, order: ASC }) {
-          nodes { databaseId name uri parent { node { databaseId } } }
+          nodes { databaseId name uri isOceanRelated parent { node { databaseId } } }
           pageInfo { hasNextPage endCursor }
         }
       }
@@ -211,6 +212,9 @@
       }
       const nodes = Array.from(hierarchy.nodes.values());
       const style = getComputedStyle(document.body);
+      const oceanColor = style.getPropertyValue(
+        document.body.classList.contains("dark-mode") ? "--ocean-primary-color-dark" : "--ocean-primary-color"
+      ).trim();
       results.hidden = false;
       await window.Plotly.react(chart, [{
         type: "sunburst",
@@ -224,7 +228,10 @@
         sort: false,
         insidetextorientation: "auto",
         hovertemplate: "%{label}<extra></extra>",
-        marker: { line: { width: 1, color: style.backgroundColor } },
+        marker: {
+          colors: nodes.map((node) => node.isOceanRelated ? oceanColor : null),
+          line: { width: 1, color: style.backgroundColor },
+        },
       }], {
         margin: { t: 12, r: 12, b: 12, l: 12 },
         paper_bgcolor: "rgba(0,0,0,0)",
