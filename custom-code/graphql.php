@@ -40,6 +40,28 @@ add_action('init', function () {
 });
 
 add_action('graphql_register_types', function () {
+  register_graphql_field('Topic', 'isOceanRelated', [
+    'type' => 'Boolean',
+    'description' => __('Whether this term uses the ocean color scheme.', 'mongabay'),
+    'resolve' => function ($term) {
+      static $ocean;
+      if ($ocean === null) {
+        $ocean = mongabay_ocean_topic_details();
+      }
+      return (int) $term->term_id === $ocean['term_id'];
+    },
+  ]);
+  register_graphql_field('Location', 'isOceanRelated', [
+    'type' => 'Boolean',
+    'description' => __('Whether this term uses the ocean color scheme.', 'mongabay'),
+    'resolve' => function ($term) {
+      return mongabay_location_term_is_ocean_related($term->slug, 'slug')
+        || mongabay_location_term_is_ocean_related($term->name, 'name');
+    },
+  ]);
+});
+
+add_action('graphql_register_types', function () {
   register_graphql_field('NodeWithContentEditor', 'unencodedContent', [
     'type' => 'String',
     'resolve' => function ($post) {

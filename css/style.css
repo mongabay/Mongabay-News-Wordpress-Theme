@@ -32,6 +32,8 @@
   --theme-medium-gray: #d9d9d9;
   --theme-muted: #878787;
   --theme-red: #e63946;
+  --ocean-primary-color: #006fcf;
+  --ocean-primary-color-dark: #79c7ff;
   --accent-green: #bfecb1;
   --spacing-1: 4px;
   --spacing-2: 6px;
@@ -5819,8 +5821,6 @@ body.has-ocean-primary-color {
   --theme-emerald-green: #006fcf;
   --theme-pine-green: #006fcf;
   --theme-pine-green-alpha: rgb(0 111 207 / 12%);
-  --ocean-primary-color: #006fcf;
-  --ocean-primary-color-dark: #79c7ff;
 }
 
 body.has-ocean-primary-color .section--inspiration {
