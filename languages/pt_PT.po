@@ -1230,3 +1230,7 @@ msgstr "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 #: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79
 msgid "https://www.mongabay.com/about/"
 msgstr "https://brasil.mongabay.com/sobre/"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:37 Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:111
+msgid "AI Voice Narration"
+msgstr "Narração por voz de IA"

@@ -1187,3 +1187,7 @@ msgstr "?s=&formats=पोस्ट+कस्टम_स्टोरी+वीड
 #: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79
 msgid "https://www.mongabay.com/about/"
 msgstr "https://www.mongabay.com/about/"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:37 Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:111
+msgid "AI Voice Narration"
+msgstr "एआई वॉयस नैरेशन"
