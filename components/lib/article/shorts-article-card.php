@@ -105,10 +105,11 @@ function shorts_article_card($id, $is_large = false, $title_class = '', $idx = 0
   <div class="article--container shorts-audio-card rounded">
     <div class="shorts-audio-top">
       <div class="shorts-audio-info">
-        <!-- <div class="shorts-audio-label">
-          <span>&#10022;</span> <?php //_e('AI Voice Narration', 'mongabay'); 
-                                ?>
-        </div> -->
+        <?php if (mongabay_short_is_ai_generated($id)) { ?>
+          <div class="shorts-audio-label">
+            <span>&#10022;</span> <?php _e('AI Voice Narration', 'mongabay'); ?>
+          </div>
+        <?php } ?>
         <div class="title headline">
           <?php echo $is_large ? '<h2 class="' . $title_class . '">' : '<h3 class="' . $title_class . '">' ?>
           <?php the_title(); ?>
