@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: HTML5 Blank WordPress Theme\n"
 "POT-Creation-Date: 2014-01-08 00:08+0100\n"
-"PO-Revision-Date: 2026-12-07 00:04+0100\n"
+"PO-Revision-Date: 2026-12-07 00:13+0100\n"
 "Last-Translator: Antoine Lorence <antoine.lorence@gmail.com>\n"
 "Language-Team: Kevin Plattret <kevin@plattret.me>\n"
 "Language: fr\n"
@@ -51,7 +51,7 @@ msgid "About"
 msgstr "À propos"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/series-articles-slider.php:201
-#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50 Mongabay-News-Wordpress-Theme/functions.php:352
+#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50 Mongabay-News-Wordpress-Theme/functions.php:350
 msgid "stories"
 msgstr "histoires"
 
@@ -85,7 +85,7 @@ msgstr "Les nouveaux formats d’actualités"
 msgid "Videos"
 msgstr "Vidéos"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:326 Mongabay-News-Wordpress-Theme/functions.php:1576
+#: Mongabay-News-Wordpress-Theme/functions.php:324 Mongabay-News-Wordpress-Theme/functions.php:1574
 msgid "Video"
 msgstr "Vidéo"
 
@@ -94,79 +94,79 @@ msgstr "Vidéo"
 msgid "Podcasts"
 msgstr "Podcasts"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:327 Mongabay-News-Wordpress-Theme/functions.php:1577
+#: Mongabay-News-Wordpress-Theme/functions.php:325 Mongabay-News-Wordpress-Theme/functions.php:1575
 msgid "Podcast"
 msgstr "Podcast"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:97 Mongabay-News-Wordpress-Theme/functions.php:321
-#: Mongabay-News-Wordpress-Theme/functions.php:1571
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:97 Mongabay-News-Wordpress-Theme/functions.php:319
+#: Mongabay-News-Wordpress-Theme/functions.php:1569
 msgid "Articles"
 msgstr "Articles"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:93 Mongabay-News-Wordpress-Theme/functions.php:328
-#: Mongabay-News-Wordpress-Theme/functions.php:1578
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:93 Mongabay-News-Wordpress-Theme/functions.php:326
+#: Mongabay-News-Wordpress-Theme/functions.php:1576
 msgid "Specials"
 msgstr "Les séries spéciales"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
+#: Mongabay-News-Wordpress-Theme/functions.php:253 Mongabay-News-Wordpress-Theme/functions.php:343
 msgid "Animals"
 msgstr "Animaux"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
+#: Mongabay-News-Wordpress-Theme/functions.php:253 Mongabay-News-Wordpress-Theme/functions.php:343
 msgid "animals"
 msgstr "animaux"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:331
-#: Mongabay-News-Wordpress-Theme/functions.php:346
+#: Mongabay-News-Wordpress-Theme/functions.php:254 Mongabay-News-Wordpress-Theme/functions.php:329
+#: Mongabay-News-Wordpress-Theme/functions.php:344
 msgid "Forests"
 msgstr "Forêts"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:332
+#: Mongabay-News-Wordpress-Theme/functions.php:330
 msgid "Wildlife"
 msgstr "Faune"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
+#: Mongabay-News-Wordpress-Theme/functions.php:320 Mongabay-News-Wordpress-Theme/functions.php:1570
 msgid "Custom Story"
 msgstr "Article personnalisé"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
+#: Mongabay-News-Wordpress-Theme/functions.php:260 Mongabay-News-Wordpress-Theme/functions.php:335
 msgid "Asia"
 msgstr "Asia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
+#: Mongabay-News-Wordpress-Theme/functions.php:260 Mongabay-News-Wordpress-Theme/functions.php:335
 msgid "asia"
 msgstr "asia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
+#: Mongabay-News-Wordpress-Theme/functions.php:261 Mongabay-News-Wordpress-Theme/functions.php:336
 msgid "Africa"
 msgstr "Africa"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
+#: Mongabay-News-Wordpress-Theme/functions.php:261 Mongabay-News-Wordpress-Theme/functions.php:336
 msgid "africa"
 msgstr "africa"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "South America"
 msgstr "Latinoamérica"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "south-america"
 msgstr "latinoamerica"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "Indonesia"
 msgstr "Indonesia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "indonesia"
 msgstr "indonesia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "Amazon"
 msgstr "Amazonía"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "amazon"
 msgstr "amazonia"
 
@@ -174,12 +174,12 @@ msgstr "amazonia"
 msgid "wildlife"
 msgstr "faune"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:346
+#: Mongabay-News-Wordpress-Theme/functions.php:254 Mongabay-News-Wordpress-Theme/functions.php:344
 #: Mongabay-News-Wordpress-Theme/search.php:43 Mongabay-News-Wordpress-Theme/search.php:52
 msgid "forests"
 msgstr "forets"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:347
 msgid "indigenous-peoples"
 msgstr "peuples-autochtones"
 
@@ -187,13 +187,13 @@ msgstr "peuples-autochtones"
 msgid "agroecology"
 msgstr "agroecologie"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:333
-#: Mongabay-News-Wordpress-Theme/functions.php:347
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:331
+#: Mongabay-News-Wordpress-Theme/functions.php:345
 msgid "Oceans"
 msgstr "Océans"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:347
-#: Mongabay-News-Wordpress-Theme/functions.php:439 Mongabay-News-Wordpress-Theme/search.php:46
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
+#: Mongabay-News-Wordpress-Theme/functions.php:437 Mongabay-News-Wordpress-Theme/search.php:46
 #: Mongabay-News-Wordpress-Theme/search.php:55
 msgid "oceans"
 msgstr "oceans"
@@ -212,20 +212,20 @@ msgstr "solutions de conservation"
 msgid "all topics"
 msgstr "tous les sujets"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:334
+#: Mongabay-News-Wordpress-Theme/functions.php:332
 msgid "Feature"
 msgstr "Grand reportage"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:346
 msgid "Conservation"
 msgstr "Conservation"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:346
 #: Mongabay-News-Wordpress-Theme/search.php:45 Mongabay-News-Wordpress-Theme/search.php:54
 msgid "conservation"
 msgstr "conservation"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:347
 msgid "Indigenous Peoples"
 msgstr "Peuples autochtones"
 
@@ -354,33 +354,33 @@ msgstr "Mastodon"
 msgid "Apple News"
 msgstr "Les nouvelles Apple"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:626
+#: Mongabay-News-Wordpress-Theme/functions.php:624
 msgid "View Article"
 msgstr "Voir l’article"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:761
+#: Mongabay-News-Wordpress-Theme/functions.php:759
 msgid "Results for: "
 msgstr "Résultats pour: "
 
-#: Mongabay-News-Wordpress-Theme/functions.php:894
+#: Mongabay-News-Wordpress-Theme/functions.php:892
 msgid "Stats Widget"
 msgstr "Widget de statistiques"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:895
+#: Mongabay-News-Wordpress-Theme/functions.php:893
 msgid "Stats page sidebar widgets should be placed here."
 msgstr "Les widgets de la barre latérale de la page de statistiques doivent être placés ici."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:945
+#: Mongabay-News-Wordpress-Theme/functions.php:943
 msgid "Conservation news on"
 msgstr "Nouvelles sur la conservation"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1223 Mongabay-News-Wordpress-Theme/functions.php:1227
+#: Mongabay-News-Wordpress-Theme/functions.php:1221 Mongabay-News-Wordpress-Theme/functions.php:1225
 msgid "No older posts"
 msgstr "Pas de publications plus anciennes"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing.php:63
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:30
-#: Mongabay-News-Wordpress-Theme/functions.php:1279
+#: Mongabay-News-Wordpress-Theme/functions.php:1277
 msgid "Feature story"
 msgstr "Grand Reportage"
 
@@ -482,8 +482,8 @@ msgstr "Attention : Il s’agit de documents créés par une machine ou un humai
 msgid "Read full transcript"
 msgstr "Lire la transcription complète"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:44 Mongabay-News-Wordpress-Theme/functions.php:351
-#: Mongabay-News-Wordpress-Theme/functions.php:1226 Mongabay-News-Wordpress-Theme/single-specials.php:83
+#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:44 Mongabay-News-Wordpress-Theme/functions.php:349
+#: Mongabay-News-Wordpress-Theme/functions.php:1224 Mongabay-News-Wordpress-Theme/single-specials.php:83
 #: Mongabay-News-Wordpress-Theme/subscribe-page.php:62
 msgid "Load more"
 msgstr "Voir plus"
@@ -585,7 +585,7 @@ msgstr "Les points entre les histoires sont reliés par les <span class=\"icon i
 msgid "Entities"
 msgstr "Entités"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:275 Mongabay-News-Wordpress-Theme/search.php:22
+#: Mongabay-News-Wordpress-Theme/functions.php:273 Mongabay-News-Wordpress-Theme/search.php:22
 msgid "Location"
 msgstr "Localisation"
 
@@ -593,7 +593,7 @@ msgstr "Localisation"
 msgid "Serial"
 msgstr "Série"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:274 Mongabay-News-Wordpress-Theme/search.php:16
+#: Mongabay-News-Wordpress-Theme/functions.php:272 Mongabay-News-Wordpress-Theme/search.php:16
 msgid "Topic"
 msgstr "Sujet"
 
@@ -680,29 +680,29 @@ msgid "Features"
 msgstr "Grands reportages"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/utils.php:82 Mongabay-News-Wordpress-Theme/components/lib/utils.php:122
-#: Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/functions.php:289
 msgid "features"
 msgstr "grands-reportages"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86 Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86 Mongabay-News-Wordpress-Theme/functions.php:289
 msgid "videos"
 msgstr "videos"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:90 Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:90 Mongabay-News-Wordpress-Theme/functions.php:289
 msgid "podcasts"
 msgstr "podcasts"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:94 Mongabay-News-Wordpress-Theme/functions.php:291
-#: Mongabay-News-Wordpress-Theme/functions.php:1219
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:94 Mongabay-News-Wordpress-Theme/functions.php:289
+#: Mongabay-News-Wordpress-Theme/functions.php:1217
 msgid "specials"
 msgstr "series-speciales"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:98 Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:98 Mongabay-News-Wordpress-Theme/functions.php:289
 msgid "articles"
 msgstr "articles"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:353 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:110
+#: Mongabay-News-Wordpress-Theme/functions.php:351 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:110
 msgid "story"
 msgid_plural "stories"
 msgstr[0] "l’article"
@@ -735,7 +735,7 @@ msgstr "Infos brèves"
 #: Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:57
 #: Mongabay-News-Wordpress-Theme/components/lib/utils.php:102 Mongabay-News-Wordpress-Theme/components/lib/utils.php:118
 #: Mongabay-News-Wordpress-Theme/custom-code/meta.php:24 Mongabay-News-Wordpress-Theme/custom-code/url-rewrites.php:22
-#: Mongabay-News-Wordpress-Theme/functions.php:1219
+#: Mongabay-News-Wordpress-Theme/functions.php:1217
 msgid "shorts"
 msgstr "breves"
 
@@ -747,7 +747,7 @@ msgstr "Tout découvrir"
 msgid "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 msgstr "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:68 Mongabay-News-Wordpress-Theme/functions.php:1225
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:68 Mongabay-News-Wordpress-Theme/functions.php:1223
 msgid "Loading..."
 msgstr "Chargement..."
 
@@ -755,7 +755,7 @@ msgstr "Chargement..."
 msgid "News alerts"
 msgstr "Alertes d’actualité"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:17 Mongabay-News-Wordpress-Theme/functions.php:1562
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:17 Mongabay-News-Wordpress-Theme/functions.php:1560
 msgid "All News"
 msgstr "Toutes les infos"
 
@@ -767,7 +767,7 @@ msgstr "Filtrer les alertes"
 msgid "Filter by location"
 msgstr "Filtrer par localisation"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:28 Mongabay-News-Wordpress-Theme/functions.php:1567
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:28 Mongabay-News-Wordpress-Theme/functions.php:1565
 msgid "All locations"
 msgstr "Toutes les localisations"
 
@@ -775,7 +775,7 @@ msgstr "Toutes les localisations"
 msgid "Filter by topic"
 msgstr "Filtrer par sujet"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:34 Mongabay-News-Wordpress-Theme/functions.php:1568
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:34 Mongabay-News-Wordpress-Theme/functions.php:1566
 msgid "All topics"
 msgstr "Tous les sujets"
 
@@ -783,11 +783,11 @@ msgstr "Tous les sujets"
 msgid "Filter by format"
 msgstr "Filtrer par format"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:40 Mongabay-News-Wordpress-Theme/functions.php:1569
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:40 Mongabay-News-Wordpress-Theme/functions.php:1567
 msgid "All formats"
 msgstr "Tous les formats"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:47 Mongabay-News-Wordpress-Theme/functions.php:1583
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:47 Mongabay-News-Wordpress-Theme/functions.php:1581
 msgid "Loading map and filters..."
 msgstr "Chargement de la carte et des filtres..."
 
@@ -807,7 +807,7 @@ msgstr "Articles suivants"
 msgid "Loading alerts..."
 msgstr "Chargement des alertes..."
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1586
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1584
 msgid "Load more alerts"
 msgstr "Voir plus d’alertes"
 
@@ -819,7 +819,7 @@ msgstr "Carte des alertes d’actualité"
 msgid "Close article"
 msgstr "Fermer l’article"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1592
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1590
 msgid "Read full article"
 msgstr "Lire l’article en entier"
 
@@ -1113,7 +1113,7 @@ msgstr "Dernières vidéos courtes"
 msgid "All short videos"
 msgstr "Toutes les vidéos courtes"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:55 Mongabay-News-Wordpress-Theme/functions.php:1347
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:55 Mongabay-News-Wordpress-Theme/functions.php:1345
 msgid "ago"
 msgstr "il y a"
 
@@ -1229,87 +1229,87 @@ msgstr "BlueSky"
 msgid "Android App"
 msgstr "Application Android"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "Congo Basin"
 msgstr "Bassin du Congo"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "congo-basin"
 msgstr ""
 
-#: Mongabay-News-Wordpress-Theme/functions.php:276
+#: Mongabay-News-Wordpress-Theme/functions.php:274
 msgid "Add a topic or location"
 msgstr "Ajouter un sujet ou un lieu"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:277 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:89
+#: Mongabay-News-Wordpress-Theme/functions.php:275 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:89
 msgid "Remove %s filter"
 msgstr "Supprimer le filtre %s"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:278
+#: Mongabay-News-Wordpress-Theme/functions.php:276
 msgid "No matching topics or locations found."
 msgstr "Aucun sujet ou lieu correspondant trouvé."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:279
+#: Mongabay-News-Wordpress-Theme/functions.php:277
 msgid "Could not load suggestions. Please try again."
 msgstr "Impossible de charger les suggestions. Veuillez réessayer."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
+#: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
 msgid "Shorts: Audio"
 msgstr "Brèves : audio"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:324 Mongabay-News-Wordpress-Theme/functions.php:1574
+#: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
 msgid "Shorts: Video"
 msgstr "Brèves : vidéo"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:325 Mongabay-News-Wordpress-Theme/functions.php:1575
+#: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
 msgid "Shorts: Content"
 msgstr "Brèves : contenu"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1561
+#: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"
 msgstr "Toutes les alertes"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1564
+#: Mongabay-News-Wordpress-Theme/functions.php:1562
 msgid "%s News"
 msgstr "Actualités %s"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1566
+#: Mongabay-News-Wordpress-Theme/functions.php:1564
 msgid "%1$s and %2$s News"
 msgstr "Actualités %1$s et %2$s"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1580
+#: Mongabay-News-Wordpress-Theme/functions.php:1578
 msgid "alerts"
 msgstr "alertes"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1582
+#: Mongabay-News-Wordpress-Theme/functions.php:1580
 msgid "Alerts %1$s/%2$s"
 msgstr "Alertes %1$s/%2$s"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1584
+#: Mongabay-News-Wordpress-Theme/functions.php:1582
 msgid "Could not load all map markers and filters."
 msgstr "Impossible de charger tous les repères et filtres de la carte."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1585
+#: Mongabay-News-Wordpress-Theme/functions.php:1583
 msgid "No alerts in this batch. Load more to continue."
 msgstr "Aucune alerte dans ce lot. Voir plus pour continuer."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1587
+#: Mongabay-News-Wordpress-Theme/functions.php:1585
 msgid "Retry loading alerts"
 msgstr "Réessayer de charger les alertes"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1588
+#: Mongabay-News-Wordpress-Theme/functions.php:1586
 msgid "No alerts found"
 msgstr "Aucune alerte trouvée"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1589
+#: Mongabay-News-Wordpress-Theme/functions.php:1587
 msgid "Alerts could not be loaded. Please try again later."
 msgstr "Impossible de charger les alertes. Veuillez réessayer plus tard."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1590
+#: Mongabay-News-Wordpress-Theme/functions.php:1588
 msgid "Additional alerts were omitted."
 msgstr "Des alertes supplémentaires n’ont pas été affichées."
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1591
+#: Mongabay-News-Wordpress-Theme/functions.php:1589
 msgid "The map is unavailable."
 msgstr "La carte est indisponible."
 
