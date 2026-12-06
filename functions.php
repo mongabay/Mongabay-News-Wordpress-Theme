@@ -116,11 +116,11 @@ function mongabay_mega_query($query)
             $tax_query = array('relation' => 'AND');
             $terms = array();
 
+            // Unknown slugs (e.g. list/all) are ignored; with no known terms the listing shows all latest posts.
             foreach ($term_slugs as $slug) {
                 $term = mongabay_get_list_term($slug);
                 if (!$term) {
-                    $terms = array();
-                    break;
+                    continue;
                 }
                 $terms[] = $term;
                 $tax_query[] = array(
@@ -132,7 +132,7 @@ function mongabay_mega_query($query)
 
             $query->set('post_type', array('post', 'custom-story', 'videos', 'podcasts', 'short-article', 'specials'));
             $query->set('posts_per_page', 20);
-            if (count($terms) === count($term_slugs)) {
+            if (!empty($terms)) {
                 if (
                     count($terms) === 2
                     && $terms[0]->taxonomy === 'location'
@@ -147,8 +147,6 @@ function mongabay_mega_query($query)
                     exit;
                 }
                 $query->set('tax_query', $tax_query);
-            } else {
-                $query->set('post__in', array(0));
             }
         }
     }
