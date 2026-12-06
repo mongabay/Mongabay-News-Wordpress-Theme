@@ -9,13 +9,14 @@ msgstr ""
 "Project-Id-Version: English to Swahili\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-07 20:55+0200\n"
-"PO-Revision-Date: 2026-03-11 10:34+0100\n"
+"PO-Revision-Date: 2026-12-07 00:00+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: sw_TZ\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 
 #: Mongabay-News-Wordpress-Theme/404.php:5
@@ -30,7 +31,8 @@ msgstr "Rudi mwanzo"
 msgid "Top stories"
 msgstr "Habari kubwa"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:23 Mongabay-News-Wordpress-Theme/landing-page.php:16
+#: Mongabay-News-Wordpress-Theme/articles-page.php:23 Mongabay-News-Wordpress-Theme/components/lib/utils.php:122
+#: Mongabay-News-Wordpress-Theme/landing-page.php:16
 msgid "Latest"
 msgstr "Mpya"
 
@@ -39,32 +41,23 @@ msgstr "Mpya"
 msgid "All news"
 msgstr "Habari zote"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:48
 #: Mongabay-News-Wordpress-Theme/templates/page-specials.php:54
 msgid "Quickly stay updated with our news <span>shorts</span>"
 msgstr "Pata habari punde zinapochapishwa"
 
-#: Mongabay-News-Wordpress-Theme/author.php:56 Mongabay-News-Wordpress-Theme/footer.php:24
-#: Mongabay-News-Wordpress-Theme/footer.php:28
+#: Mongabay-News-Wordpress-Theme/author.php:56 Mongabay-News-Wordpress-Theme/components/lib/utils.php:98
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:130 Mongabay-News-Wordpress-Theme/footer.php:24
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:63
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:78
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:50
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
 msgid "About"
 msgstr "Kuhusu sisi"
 
-#: Mongabay-News-Wordpress-Theme/author.php:76
-#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/series-articles-slider.php:201
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:82
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:41
-#: Mongabay-News-Wordpress-Theme/functions.php:276
+#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50 Mongabay-News-Wordpress-Theme/functions.php:352
 msgid "stories"
 msgstr "Habari"
 
 #: Mongabay-News-Wordpress-Theme/author.php:141 Mongabay-News-Wordpress-Theme/search.php:50
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:147
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:97
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:138 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:170
 msgid "No results found"
 msgstr "Hakuna matokeo yoyote"
 
@@ -88,338 +81,287 @@ msgstr "Makala zote"
 msgid "News formats"
 msgstr "Aina za habari"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:13 Mongabay-News-Wordpress-Theme/components/lib/utils.php:30
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:33
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:78
 msgid "Videos"
 msgstr "Video"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:326 Mongabay-News-Wordpress-Theme/functions.php:1576
 msgid "Video"
 msgstr "Video"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:14 Mongabay-News-Wordpress-Theme/components/lib/utils.php:34
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:36
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:82
 msgid "Podcasts"
 msgstr "Podikasti"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:270
+#: Mongabay-News-Wordpress-Theme/functions.php:327 Mongabay-News-Wordpress-Theme/functions.php:1577
 msgid "Podcast"
 msgstr "Podikasti"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:15 Mongabay-News-Wordpress-Theme/components/lib/utils.php:42
-#: Mongabay-News-Wordpress-Theme/functions.php:264
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:90 Mongabay-News-Wordpress-Theme/functions.php:321
+#: Mongabay-News-Wordpress-Theme/functions.php:1571
 msgid "Articles"
 msgstr "Taarifa"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:38 Mongabay-News-Wordpress-Theme/footer.php:16
-#: Mongabay-News-Wordpress-Theme/functions.php:271
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86 Mongabay-News-Wordpress-Theme/functions.php:328
+#: Mongabay-News-Wordpress-Theme/functions.php:1578
 msgid "Specials"
 msgstr "MAtoleo Maalum"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
 msgid "Animals"
 msgstr "Wanyama"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
 msgid "animals"
 msgstr "wanyama"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:274 Mongabay-News-Wordpress-Theme/functions.php:280
-#: Mongabay-News-Wordpress-Theme/functions.php:287
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:331
+#: Mongabay-News-Wordpress-Theme/functions.php:346
 msgid "Forests"
 msgstr "Misitu"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:275
+#: Mongabay-News-Wordpress-Theme/functions.php:332
 msgid "Wildlife"
 msgstr "Wanyamapori"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:265
+#: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
 msgid "Custom Story"
 msgstr "Habari Maalum"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:261
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "Asia"
 msgstr "Asia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:261
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "asia"
 msgstr "asia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "Africa"
 msgstr "Afrika"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "africa"
 msgstr "afrika"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:280
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "South America"
 msgstr "Amerika ya Kusini"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:280
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "south-america"
 msgstr "amerika-ya-kusini"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:281
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "Indonesia"
 msgstr "Indonesia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:281
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "indonesia"
 msgstr "indonesia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:282
+#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
 msgid "Amazon"
 msgstr "Amazoni"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:282
+#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
 msgid "amazon"
 msgstr "amazoni"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:283
-msgid "Congo"
-msgstr "Kongo"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:283
-msgid "congo"
-msgstr "kongo"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
 #: Mongabay-News-Wordpress-Theme/search.php:44 Mongabay-News-Wordpress-Theme/search.php:53
 msgid "wildlife"
 msgstr "wanyamapori"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:287
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:346
 #: Mongabay-News-Wordpress-Theme/search.php:43 Mongabay-News-Wordpress-Theme/search.php:52
 msgid "forests"
 msgstr "misitu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
+#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
 msgid "indigenous-peoples"
 msgstr "jamii-asilia"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "agroecology"
 msgstr "Kilimo-ikolojia"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:282
-#: Mongabay-News-Wordpress-Theme/functions.php:288
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:333
+#: Mongabay-News-Wordpress-Theme/functions.php:347
 msgid "Oceans"
 msgstr "Bahari"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
-#: Mongabay-News-Wordpress-Theme/search.php:46 Mongabay-News-Wordpress-Theme/search.php:55
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:347
+#: Mongabay-News-Wordpress-Theme/functions.php:439 Mongabay-News-Wordpress-Theme/search.php:46
+#: Mongabay-News-Wordpress-Theme/search.php:55
 msgid "oceans"
 msgstr "bahari"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
+#: Mongabay-News-Wordpress-Theme/featured-page.php:28 Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "climate"
 msgstr "hali ya hewa "
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "conservation-solutions"
 msgstr "suluhisho-za-uhifadhi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:46
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:65
+#: Mongabay-News-Wordpress-Theme/articles-page.php:37 Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:20
+#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:37 Mongabay-News-Wordpress-Theme/podcasts-page.php:18
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "all topics"
 msgstr "mada zote"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:277
+#: Mongabay-News-Wordpress-Theme/functions.php:334
 msgid "Feature"
 msgstr "Makala"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:289
+#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
 msgid "Conservation"
 msgstr "Uhifadhi"
 
+#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
 #: Mongabay-News-Wordpress-Theme/search.php:45 Mongabay-News-Wordpress-Theme/search.php:54
 msgid "conservation"
 msgstr "uhifadhi"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:290
+#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
 msgid "Indigenous Peoples"
 msgstr "Jamii Asilia"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:17
-msgid "Short news"
-msgstr "Habari fupi"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:18 Mongabay-News-Wordpress-Theme/components/lib/utils.php:66
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:114
 msgid "Feature Stories"
 msgstr "Makala"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:19 Mongabay-News-Wordpress-Theme/components/lib/utils.php:70
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:118
 msgid "The Latest"
 msgstr "Za sasa hivi"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:29 Mongabay-News-Wordpress-Theme/components/lib/utils.php:58
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:106 Mongabay-News-Wordpress-Theme/components/lib/utils.php:138
+#: Mongabay-News-Wordpress-Theme/footer.php:29
 msgid "Contact"
 msgstr "Mawasiliano"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:30 Mongabay-News-Wordpress-Theme/header.php:76
-#: Mongabay-News-Wordpress-Theme/header.php:120
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:37
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:672
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:154 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/header.php:78 Mongabay-News-Wordpress-Theme/header.php:122
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:37 Mongabay-News-Wordpress-Theme/single-podcasts.php:107
 msgid "Donate"
 msgstr "Changia"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:31
+#: Mongabay-News-Wordpress-Theme/footer.php:32
 msgid "Newsletters"
 msgstr "Vijarida"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:32 Mongabay-News-Wordpress-Theme/header.php:125
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:518 Mongabay-News-Wordpress-Theme/components/lib/utils.php:146
+#: Mongabay-News-Wordpress-Theme/header.php:127
 msgid "Submissions"
 msgstr "Michango ya Maandishi"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:33 Mongabay-News-Wordpress-Theme/header.php:129
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530 Mongabay-News-Wordpress-Theme/components/lib/utils.php:150
+#: Mongabay-News-Wordpress-Theme/header.php:131
 msgid "Terms of Use"
 msgstr "Masharti ya matumizi"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:38
+#: Mongabay-News-Wordpress-Theme/footer.php:39
 msgid "External links"
 msgstr "Viungo vya Nje"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:42 Mongabay-News-Wordpress-Theme/header.php:133
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519 Mongabay-News-Wordpress-Theme/footer.php:43
+#: Mongabay-News-Wordpress-Theme/header.php:135
 msgid "Wild Madagascar"
 msgstr "Pori la Madagascar"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:43 Mongabay-News-Wordpress-Theme/header.php:134
-msgid "Selva tropicales"
-msgstr "Misitu ya kitropiki"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:44 Mongabay-News-Wordpress-Theme/header.php:138
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:525 Mongabay-News-Wordpress-Theme/footer.php:44
+#: Mongabay-News-Wordpress-Theme/header.php:136
 msgid "For Kids"
 msgstr "Kwa Watoto"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:45 Mongabay-News-Wordpress-Theme/header.php:139
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:531 Mongabay-News-Wordpress-Theme/footer.php:45
+#: Mongabay-News-Wordpress-Theme/header.php:137
 msgid "Mongabay.org"
 msgstr "Mongabay.org"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:46 Mongabay-News-Wordpress-Theme/header.php:140
-msgid "Tropical Forest Network"
-msgstr "Mtandao wa Misitu ya Kitropiki"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:51
+#: Mongabay-News-Wordpress-Theme/footer.php:54
 msgid "Social media"
 msgstr " Mitandao ya kijamii"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:55
+#: Mongabay-News-Wordpress-Theme/footer.php:58
 msgid "LinkedIn"
 msgstr "LinkedIn"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:56
+#: Mongabay-News-Wordpress-Theme/footer.php:59
 msgid "Instagram"
 msgstr "Instagram"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:57
+#: Mongabay-News-Wordpress-Theme/footer.php:60
 msgid "Youtube"
 msgstr "Youtube"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:58
+#: Mongabay-News-Wordpress-Theme/footer.php:61
 msgid "X"
 msgstr "X"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:59
+#: Mongabay-News-Wordpress-Theme/footer.php:62
 msgid "Facebook"
 msgstr "Facebook"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:60
+#: Mongabay-News-Wordpress-Theme/footer.php:71
 msgid "RSS / XML"
 msgstr "RSS / XML"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:61
+#: Mongabay-News-Wordpress-Theme/footer.php:68
 msgid "Mastodon"
 msgstr "Mastodon"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:62
-msgid "Android app"
-msgstr "Android app"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:63
+#: Mongabay-News-Wordpress-Theme/footer.php:70
 msgid "Apple News"
 msgstr "Habari za Apple"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:436
+#: Mongabay-News-Wordpress-Theme/functions.php:626
 msgid "View Article"
 msgstr "Tazama taarifa"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:567
+#: Mongabay-News-Wordpress-Theme/functions.php:761
 msgid "Results for: "
 msgstr "Matokeo ya:"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:670 Mongabay-News-Wordpress-Theme/functions.php:674
-msgid "You cannot add terms to this taxonomy"
-msgstr " Huwezi kuongeza masharti kwenye taksonomia hii"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:684
+#: Mongabay-News-Wordpress-Theme/functions.php:894
 msgid "Stats Widget"
 msgstr "Takwimu za Wijeti"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:685
+#: Mongabay-News-Wordpress-Theme/functions.php:895
 msgid "Stats page sidebar widgets should be placed here."
 msgstr "Wijeti za upande wa ukurasa wa takwimu zinapaswa kuwekwa hapa"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:729 Mongabay-News-Wordpress-Theme/functions.php:739
+#: Mongabay-News-Wordpress-Theme/functions.php:945
 msgid "Conservation news on"
 msgstr "Habari za uhifadhi zinapatikana"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:935
-msgid "If article is featured"
-msgstr "Ikiwa taarifa imechapishwa"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:944
-msgid "Bulletpoint 1"
-msgstr "Nukta 1"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:953
-msgid "Bulletpoint 2"
-msgstr "Nukta 2"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:962
-msgid "Bulletpoint 3"
-msgstr "Nukta 3"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:971
-msgid "Bulletpoint 4"
-msgstr "Nukta 4"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:980
-msgid "Article link"
-msgstr "Kiungo cha taarifa"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:1007
-msgid "Please set Featured Image. Article cannot be published without one."
-msgstr "Tafadhali weka picha iliyopangwa. Taarifa isiyo na picha haiwezi kuchapishwa."
-
-#: Mongabay-News-Wordpress-Theme/functions.php:1163
+#: Mongabay-News-Wordpress-Theme/functions.php:1223 Mongabay-News-Wordpress-Theme/functions.php:1227
 msgid "No older posts"
 msgstr "Hakuna machapisho ya zamani"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1215
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing.php:53
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:36
+#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:30
+#: Mongabay-News-Wordpress-Theme/functions.php:1279
 msgid "Feature story"
 msgstr "Makala"
 
-#: Mongabay-News-Wordpress-Theme/header.php:123
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:512 Mongabay-News-Wordpress-Theme/header.php:125
 msgid "Subscribe page"
 msgstr "Ukurasa wa kujisajili"
 
-#: Mongabay-News-Wordpress-Theme/header.php:128
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524 Mongabay-News-Wordpress-Theme/header.php:130
 msgid "Privacy Policy"
 msgstr "Sera ya faragha"
 
-#: Mongabay-News-Wordpress-Theme/header.php:130
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:513 Mongabay-News-Wordpress-Theme/header.php:132
 msgid "Advertising"
 msgstr "Matangazo"
 
-#: Mongabay-News-Wordpress-Theme/header.php:135
+#: Mongabay-News-Wordpress-Theme/custom-code/menus.php:5
 msgid "Impact"
 msgstr "Athari"
 
@@ -427,15 +369,14 @@ msgstr "Athari"
 msgid "Watch unique <span class=\"icon icon-play\">videos</span> that cut through the noise"
 msgstr "Tazama video <span class=”icon icon-play”>videos</span> maalum"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:69 Mongabay-News-Wordpress-Theme/articles-page.php:48
+#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:70
 msgid "Quickly stay updated with our news <span class=\"icon icon-shorts\">shorts</span>"
 msgstr "Pata habari zetu punde zinapochapishwa"
 
 #: Mongabay-News-Wordpress-Theme/page.php:15 Mongabay-News-Wordpress-Theme/single-custom-story.php:28
-#: Mongabay-News-Wordpress-Theme/single-featured.php:40
-#: Mongabay-News-Wordpress-Theme/single-podcasts.php:69
-#: Mongabay-News-Wordpress-Theme/single-specials_.php:48
-#: Mongabay-News-Wordpress-Theme/single-videos.php:67 Mongabay-News-Wordpress-Theme/single.php:48
+#: Mongabay-News-Wordpress-Theme/single-featured.php:40 Mongabay-News-Wordpress-Theme/single-podcasts.php:69
+#: Mongabay-News-Wordpress-Theme/single-specials_.php:48 Mongabay-News-Wordpress-Theme/single-videos.php:67
+#: Mongabay-News-Wordpress-Theme/single.php:48
 msgid "Sorry, nothing to display."
 msgstr "Samahani, hakuna cha kuonyesha"
 
@@ -444,8 +385,7 @@ msgid "Latest podcasts"
 msgstr "Podikasti za hivi punde"
 
 #: Mongabay-News-Wordpress-Theme/podcasts-page.php:23 Mongabay-News-Wordpress-Theme/podcasts-page.php:54
-#: Mongabay-News-Wordpress-Theme/single-podcasts.php:92
-#: Mongabay-News-Wordpress-Theme/single-podcasts.php:124
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:92 Mongabay-News-Wordpress-Theme/single-podcasts.php:124
 msgid "All podcasts"
 msgstr "Podikasti zote"
 
@@ -485,14 +425,12 @@ msgstr "Vipindi maalum vya bahari"
 msgid "To search, type and hit enter."
 msgstr "Ili kutafuta, andika na bonyeza kitupe kilichoandikwa ‘ingia’"
 
-#: Mongabay-News-Wordpress-Theme/shorts-page.php:50
+#: Mongabay-News-Wordpress-Theme/shorts-page.php:53
 msgid "No short articles found"
 msgstr "Hakuna taarifa fupi zilizopatikana"
 
-#: Mongabay-News-Wordpress-Theme/single-custom-story.php:41
-#: Mongabay-News-Wordpress-Theme/single-specials.php:92
-#: Mongabay-News-Wordpress-Theme/single-specials_new.php:79
-#: Mongabay-News-Wordpress-Theme/specials-page.php:26
+#: Mongabay-News-Wordpress-Theme/single-custom-story.php:41 Mongabay-News-Wordpress-Theme/single-specials.php:92
+#: Mongabay-News-Wordpress-Theme/single-specials_new.php:79 Mongabay-News-Wordpress-Theme/specials-page.php:26
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-specials.php:113
 msgid "All Specials"
 msgstr "Yote maalum"
@@ -502,20 +440,16 @@ msgid "Transcript"
 msgstr "Nakala"
 
 #: Mongabay-News-Wordpress-Theme/single-podcasts.php:47 Mongabay-News-Wordpress-Theme/single-videos.php:45
-msgid ""
-"Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain "
-"errors."
-msgstr ""
-"Notisi: Nakala zimeundwa kwa msaada wa mashine na binadamu na zimehaririwa kidogo kwa usahihi. Huenda "
-"zikawa na..."
+msgid "Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors."
+msgstr "Notisi: Nakala zimeundwa kwa msaada wa mashine na binadamu na zimehaririwa kidogo kwa usahihi. Huenda zikawa na..."
 
 #: Mongabay-News-Wordpress-Theme/single-podcasts.php:54 Mongabay-News-Wordpress-Theme/single-videos.php:52
 msgid "Read full transcript"
 msgstr "Soma nakala kamili"
 
-#: Mongabay-News-Wordpress-Theme/single-specials.php:83
-#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:38
-#: Mongabay-News-Wordpress-Theme/functions.php:292
+#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:44 Mongabay-News-Wordpress-Theme/functions.php:351
+#: Mongabay-News-Wordpress-Theme/functions.php:1226 Mongabay-News-Wordpress-Theme/single-specials.php:83
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:62
 msgid "Load more"
 msgstr "Pakia zaidi"
 
@@ -523,9 +457,8 @@ msgstr "Pakia zaidi"
 msgid "Latest articles"
 msgstr "Taarifa za hivi punde"
 
-#: Mongabay-News-Wordpress-Theme/single-specials_.php:62
-#: Mongabay-News-Wordpress-Theme/single-specials_.php:70 Mongabay-News-Wordpress-Theme/single.php:62
-#: Mongabay-News-Wordpress-Theme/single.php:68
+#: Mongabay-News-Wordpress-Theme/single-specials_.php:62 Mongabay-News-Wordpress-Theme/single-specials_.php:70
+#: Mongabay-News-Wordpress-Theme/single.php:62 Mongabay-News-Wordpress-Theme/single.php:68
 msgid "All articles"
 msgstr "Habari zote"
 
@@ -538,18 +471,16 @@ msgstr "Video za hivi punde"
 msgid "All videos"
 msgstr "Video zote"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:68
-#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:92
+#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:92 Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:68
 msgid "Share this"
 msgstr "Sambaza hii"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:69
-#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:93
+#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:93 Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:69
 msgid "If you liked this story, share it with other people."
 msgstr "Ikiwa umeipenda hii habari, isambaze."
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:83
 #: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:107
+#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:82
 msgid "Page link"
 msgstr "Kiungo cha ukurasa"
 
@@ -561,8 +492,7 @@ msgstr "Sambaza habari fupi"
 msgid "Read Full Article"
 msgstr "Soma habari yote"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:5
-#: Mongabay-News-Wordpress-Theme/templates/page-specials.php:40
+#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:5 Mongabay-News-Wordpress-Theme/templates/page-specials.php:40
 msgid "Latest Specials"
 msgstr "Vichapisho maalum vya hivi punde"
 
@@ -578,11 +508,8 @@ msgstr "Kutambua ushiriki"
 msgid "Editor"
 msgstr "Mhariri"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:53
-msgid "Comments"
-msgstr "Maoni"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-terms.php:5
+#: Mongabay-News-Wordpress-Theme/components/functions.php:75 Mongabay-News-Wordpress-Theme/components/lib/article/article-terms.php:5
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:42 Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:26
 msgid "Topics"
 msgstr "Mada"
 
@@ -594,21 +521,16 @@ msgstr "Tazama mada"
 msgid "Share"
 msgstr "Sambaza"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing-condensed.php:62
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/featured-articles-listing.php:109
-msgid "Sorry, no posts matched your criteria."
-msgstr "Samahani, hakuna taarifa inayokidhi vigezo vyako"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:22
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:16
 msgid "In-depth <span>feature stories</span> reveal context and insight"
 msgstr "Kwa undani <span>Makala</span> huonyesha muktadha na kupanua maarifa"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:65
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:58
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:57
 msgid "No posts found"
 msgstr "Hakuna habari iliyopatikana"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:6
+#: Mongabay-News-Wordpress-Theme/specials-page.php:15
 msgid "Special Issues connect the dots between stories"
 msgstr "Masuala maalum huunganisha hoja zilizoko kwenye habari"
 
@@ -624,606 +546,889 @@ msgstr "Matoleo maalum zaidi"
 msgid "<span class=\"icon icon-specials\">Special issues</span> connect the dots between stories"
 msgstr "<span class=\"icon icon-specials\">Matoleo maalum</span> huunganisha hoja zilizoko kwenye habari"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:101
-msgid ""
-"Mongabay seeks to raise interest in and appreciation of wild lands and wildlife, while examining the "
-"impact of emerging trends in climate, technology, economics, and finance on conservation and "
-"development."
-msgstr ""
-"Mongabay inalenga kuongeza hamasa na uthamini wa ardhi ya asili na wanyamapori, huku ikichunguza athari "
-"za mielekeo inayojitokeza katika hali ya hewa, teknolojia, uchumi, na fedha kwenye uhifadhi na "
-"maendeleo."
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:7
-msgctxt "Post type general name"
-msgid "Videos"
-msgstr "Video"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:8
-msgctxt "Post type singular name"
-msgid "Video"
-msgstr "Video"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:9
-msgid "Search Videos"
-msgstr "Tafuta video"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:10
-msgid "Popular Videos"
-msgstr "Video zilizopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:11
-msgid "All Videos"
-msgstr "Video zote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:14
-msgid "Edit Video"
-msgstr "Hariri video"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:15
-msgid "Update Video"
-msgstr "Sasisha video"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:16
-msgid "Add New Video"
-msgstr "Ongeza video mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:17
-msgid "New Video Name"
-msgstr "Jina la video mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:48
-msgctxt "Post type general name"
-msgid "Podcasts"
-msgstr "Podikasti"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:49
-msgctxt "Post type singular name"
-msgid "Podcast"
-msgstr "Podikasti"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:50
-msgid "Search Podcasts"
-msgstr "Tafuta podikasti"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:51
-msgid "Popular Podcasts"
-msgstr "Podikasti maarufu"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:52
-msgid "All Podcasts"
-msgstr "Podikasti zote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:55
-msgid "Edit Podcast"
-msgstr "Hariri podikasti"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:56
-msgid "Update Podcast"
-msgstr "Sasisha podikasti"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:57
-msgid "Add New Podcast"
-msgstr "Ongeza podikasti mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:58
-msgid "New Podcast Name"
-msgstr "Jina la podikasti mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:90
-msgctxt "Post type general name"
-msgid "Short Articles"
-msgstr "Taarifa fupi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:91
-msgctxt "Post type singular name"
-msgid "Short Article"
-msgstr "Taarifa fupi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:92
-msgid "Search Short Articles"
-msgstr "Tafuta taarifa fupi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:93
-msgid "Popular Short Articles"
-msgstr "Taarifa fupi zinazopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:94
-msgid "All Short Articles"
-msgstr "Taarifa fupi zote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:97
-msgid "Edit Short Article"
-msgstr "Hariri taarifa fupi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:98
-msgid "Update Short Article"
-msgstr "Sasisha taarifa fupi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:99
-msgid "Add New Short Article"
-msgstr "Ongeza taarifa fupi mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:100
-msgid "New Short Article Name"
-msgstr "Jina la taarifa fupi mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:132
-msgctxt "Post type general name"
-msgid "Custom Stories"
-msgstr "Habari maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:133
-msgctxt "Post type singular name"
-msgid "Custom Story"
-msgstr "Habari maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:134
-msgid "Search Custom Stories"
-msgstr "Tafuta habari maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:135
-msgid "Popular Custom Stories"
-msgstr "Habari maalum zinazopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:136
-msgid "All Custom Stories"
-msgstr "Habari maalum zote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:139
-msgid "Edit Custom Stories"
-msgstr "Hariri habari maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:140
-msgid "Update Custom Stories"
-msgstr "Sasisha habari maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:141
-msgid "Add New Custom Stories"
-msgstr "Ongeza habari maalum mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:142
-msgid "New Custom Stories Name"
-msgstr "Jina la habari maalum mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:174
-msgctxt "Post type general name"
-msgid "Special Issues"
-msgstr "Matoleo maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:175
-msgctxt "Post type singular name"
-msgid "Special Issue"
-msgstr "Toleo maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:176
-msgid "Search Special Issues"
-msgstr "Tafuta matoleo maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:177
-msgid "Popular Special Issues"
-msgstr "Matoleo maalum yanayopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:178
-msgid "All Special Issues"
-msgstr "Matoleo maalum yote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:181
-msgid "Edit Special Issue"
-msgstr "Hariri toleo maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:182
-msgid "Update Special Issue"
-msgstr "Sasisha toleo maalum"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:183
-msgid "Add New Special Issue"
-msgstr "Ongeza toleo maalum jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:184
-msgid "New Special Issue Name"
-msgstr "Jina la toleo maalum jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:7
-msgctxt "taxonomy general name"
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:40
 msgid "Entities"
 msgstr "Huluki"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:8
-msgctxt "taxonomy singular name"
-msgid "Entity"
-msgstr "Huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:9
-msgid "Search Entities"
-msgstr "Tafuta huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:10
-msgid "Popular Entities"
-msgstr "Huluki zinazopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:11
-msgid "All Entities"
-msgstr "Huluki zote "
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:14
-msgid "Edit Entity"
-msgstr "Hariri huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:15
-msgid "Update Entity"
-msgstr "Sasisha huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:16
-msgid "Add New Entity"
-msgstr "Ongeza huluki mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:17
-msgid "New Entity Name"
-msgstr "Jina la huluki mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:18
-msgid "Separate entities with commas"
-msgstr "Tenganisha huluki kwa hati mkato"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:19
-msgid "Add or remove entities"
-msgstr "Ongeza au ondoa huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:20
-msgid "Choose from the most used entities"
-msgstr "Chagua kutoka kwenye huluki zinazotumika zaidi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:21
-msgid "No entities found."
-msgstr "Hakuna huluki zilizopatikana"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:22
-msgid "Entities"
-msgstr "Huluki"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:6
-msgctxt "taxonomy general name"
-msgid "Locations"
-msgstr "Maeneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:7
-msgctxt "taxonomy singular name"
+#: Mongabay-News-Wordpress-Theme/functions.php:275 Mongabay-News-Wordpress-Theme/search.php:22
 msgid "Location"
 msgstr "Eneo"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:8
-msgid "Search Locations"
-msgstr "Tafuta maeneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:9
-msgid "Popular Locations"
-msgstr "Maeneo maarufu"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:10
-msgid "All Locations"
-msgstr "Maeneo yote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:13
-msgid "Edit Location"
-msgstr "Hariri eneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:14
-msgid "Update Location"
-msgstr "Sasisha eneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:15
-msgid "Add New Location"
-msgstr "Ongeza eneo jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:16
-msgid "New Location Name"
-msgstr "Jina la eneo jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:17
-msgid "Separate locations with commas"
-msgstr "Tenganisha maeneo kwa hati mkato"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:18
-msgid "Add or remove locations"
-msgstr "Ongeza au ondoa maeneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:19
-msgid "Choose from the most used locations"
-msgstr "Chagua kutoka kwa maeneo yanayotumika sana"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:20
-msgid "No locations found."
-msgstr "Hakuna eneo lililopatikana"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:21
-#: Mongabay-News-Wordpress-Theme/search.php:22
-msgid "Location"
-msgstr "Eneo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:7
-msgctxt "taxonomy general name"
-msgid "Serials"
-msgstr "Mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:8
-msgctxt "taxonomy singular name"
-msgid "Serial"
-msgstr "Mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:9
-msgid "Search Serials"
-msgstr "Tafuta yanayotoka mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:10
-msgid "Popular Serials"
-msgstr "Machapisho ya mfululizo yanayopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:11
-msgid "All Serials"
-msgstr "Machapisho ya mfululizo yote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:14
-msgid "Edit Serial"
-msgstr "Hariri chapisho la mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:15
-msgid "Update Serial"
-msgstr "Sasisha chapisho la mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:16
-msgid "Add New Serial"
-msgstr "Ongeza chapisho la mfululizo jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:17
-msgid "New Serial Name"
-msgstr "Jina la chapisho mfululizo jipya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:18
-msgid "Separate serials with commas"
-msgstr "Tenganisha machapisho ya mfululizo kwa hati mkato"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:19
-msgid "Add or remove serials"
-msgstr "Ongeza au ondoa machapisho ya mfululizo"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:20
-msgid "Choose from the most used serials"
-msgstr "Chagua kutoka kwa machapisho ya mfululizo yaliyotumika zaidi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:21
-msgid "No serials found."
-msgstr "Hakuna chapisho la mfululizo lililopatikana"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:22
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:36
 msgid "Serial"
 msgstr "Chapisho la mfululizo"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:6
-msgctxt "taxonomy general name"
-msgid "Topics"
-msgstr "Mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:7
-msgctxt "taxonomy singular name"
+#: Mongabay-News-Wordpress-Theme/functions.php:274 Mongabay-News-Wordpress-Theme/search.php:16
 msgid "Topic"
 msgstr "Mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:8
-msgid "Search Topics"
-msgstr "Tafuta mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:9
-msgid "Popular Topics"
-msgstr "Mada zinazopendwa"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:10
-msgid "All Topics"
-msgstr "Mada zote"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:13
-msgid "Edit Topic"
-msgstr "Hariri mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:14
-msgid "Update Topic"
-msgstr "Sasisha mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:15
-msgid "Add New Topic"
-msgstr "Ongeza mada mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:16
-msgid "New Topic Name"
-msgstr "Jina la mada mpya"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:17
-msgid "Separate topics with commas"
-msgstr "Tenganisha mada kwa hati mkato"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:18
-msgid "Add or remove topics"
-msgstr "Ongeza au ondoa mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:19
-msgid "Choose from the most used topics"
-msgstr "Chagua kutoka kwa mada zinazotumika zaidi"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:20
-msgid "No topics found."
-msgstr "Hakuna mada zilizopatikana"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:21
-msgid "Topic"
-msgstr "Mada"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/thumbnailed-recent-posts.php:16
-msgid "Most Recent"
-msgstr "Za hivi punde"
 
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-specials.php:23
 msgid " News"
 msgstr " Habari"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14
-#: Mongabay-News-Wordpress-Theme/header.php:76
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:672
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:72 Mongabay-News-Wordpress-Theme/header.php:78
+#: Mongabay-News-Wordpress-Theme/shorts-page.php:32 Mongabay-News-Wordpress-Theme/subscribe-page.php:66
 msgid "Subscribe"
 msgstr "Jisajili"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14
+#: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
+#: Mongabay-News-Wordpress-Theme/single.php:57
 msgid "Free and open access to credible information"
 msgstr " Hakuna gharama yoyote kupakua na kujipatia taarifa za kuaminika"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:18
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:74
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:74 Mongabay-News-Wordpress-Theme/shorts-page.php:35
 msgid "Stay informed with news and inspiration from nature’s frontline."
-msgstr ""
-"Zidi kupata taarifa zenye msukumo kutoka kwa taasisi inayoongoza kwenye juhudi za kulinda mazingira"
+msgstr "Zidi kupata taarifa zenye msukumo kutoka kwa taasisi inayoongoza kwenye juhudi za kulinda mazingira"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:5
 msgid "News and Inspiration from Nature's Frontline."
 msgstr "Taarifa na msukumo kutoka kwa taasisi inayoongoza kwenye juhudi za kulinda mazingira"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:31
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61 Mongabay-News-Wordpress-Theme/podcasts-page.php:31
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:101
 msgid "We’re a nonprofit"
 msgstr " Sisi ni shirika lisilo la kibiashara"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:18
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:34
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:63 Mongabay-News-Wordpress-Theme/podcasts-page.php:34
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:104
 msgid "Help us tell impactful stories of biodiversity loss, climate change, and more"
-msgstr ""
-" Tusaidie kusimulia habari muhimu kuhusu upotevu wa viumbe hai, mabadiliko ya tabianchi na mengine mengi"
+msgstr " Tusaidie kusimulia habari muhimu kuhusu upotevu wa viumbe hai, mabadiliko ya tabianchi na mengine mengi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:75
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:75 Mongabay-News-Wordpress-Theme/shorts-page.php:38
 msgid "Newsletter"
 msgstr "Jarida la habari"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:37 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:107
 msgid "Learn more"
 msgstr "Jifunze zaidi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/featured-page.php:17
 msgid "In-depth feature stories reveal context and insight"
 msgstr "Makala zilizoandikwa kwa undani hufichua na kuongeza uelewa"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:15
 msgid "Listen to Nature with thought-provoking podcasts"
 msgstr "Jifunze kuhusu mazingira asilia kupitia Podikasti zinazochochea fikra"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/banners/podcasts-banner.php:15
 msgid "Listen to Nature with thought-provoking <span class=\"icon icon-podcast\">podcasts</span>"
-msgstr ""
-"Jifunze kuhusu mazingira kupitia kipengele cha aikoni ya <span class=\"icon icon-podcast\">podikasti </"
-"span> inayochochea fikra"
+msgstr "Jifunze kuhusu mazingira kupitia kipengele cha aikoni ya <span class=\"icon icon-podcast\">podikasti </span> inayochochea fikra"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/videos-page.php:15
 msgid "Watch unique videos that cut through the noise"
 msgstr "Tazama video za kipekee na zinazoaminika"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/articles-page.php:35
 msgid "Read articles on topics such as"
 msgstr "Soma habari kuhusu mada kama vile"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/featured-page.php:28
 msgid "Explore enterprising journalism about"
 msgstr "Chunguza uandishi wa habari wa ubunifu kuhusu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:36
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "Explore podcasts about"
 msgstr "Chunguza podikasti kuhusu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "Explore videos about topics like"
 msgstr "Chunguza video kuhusu mada kama"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:65
+#: Mongabay-News-Wordpress-Theme/featured-page.php:23
 msgid "all stories"
 msgstr "Habari zote"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:26
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
 msgid "Features"
 msgstr "Makala"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:27
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:67
-#: Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:75 Mongabay-News-Wordpress-Theme/components/lib/utils.php:115
+#: Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "features"
 msgstr "makala"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:31
-#: Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "videos"
 msgstr "video"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:35
-#: Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:83 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "podcasts"
 msgstr "podikasti"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:35
-#: Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:87 Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/functions.php:1219
 msgid "specials"
 msgstr "Matoleo maalum"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:43
-#: Mongabay-News-Wordpress-Theme/functions.php:251
-#: Mongabay-News-Wordpress-Theme/lib/components/banners/inspiration-banner.php:38
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:91 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "articles"
 msgstr "taarifa"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:277
+#: Mongabay-News-Wordpress-Theme/functions.php:353 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:110
 msgid "story"
-msgstr "habari"
+msgid_plural "stories"
+msgstr[0] "habari"
+msgstr[1] "Habari"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:46
-#: Mongabay-News-Wordpress-Theme/functions.php:266
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:94
 msgid "Shorts"
 msgstr "Vipande vifupi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:47
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:57
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:95 Mongabay-News-Wordpress-Theme/components/lib/utils.php:111
+#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:24 Mongabay-News-Wordpress-Theme/custom-code/url-rewrites.php:22
+#: Mongabay-News-Wordpress-Theme/functions.php:1219
 msgid "shorts"
 msgstr "kwa-ufupi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:51
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:99
 msgid "about"
 msgstr "kuhusu Sisi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:54
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:82
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:102 Mongabay-News-Wordpress-Theme/components/lib/utils.php:134
 msgid "Team"
 msgstr "Timu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:55
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:83
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:103 Mongabay-News-Wordpress-Theme/components/lib/utils.php:135
 msgid "team"
 msgstr "timu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:59
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:107 Mongabay-News-Wordpress-Theme/components/lib/utils.php:139
 msgid "contact"
 msgstr " Mawasiliano yetu"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:62
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:110
 msgid "Short News"
 msgstr "Habari fupi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:71
+#: Mongabay-News-Wordpress-Theme/functions.php:164 Mongabay-News-Wordpress-Theme/functions.php:174
 msgid "list/"
 msgstr "orodha/"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:126
 msgid "Explore All"
 msgstr "Chunguza vyote"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:75
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:127
 msgid "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 msgstr "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79
-msgid "https://www.mongabay.com/about/"
-msgstr "https://www.mongabay.com/about/"
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:13
+msgid "News alerts"
+msgstr "Arifa za habari"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:17 Mongabay-News-Wordpress-Theme/functions.php:1562
+msgid "All News"
+msgstr "Habari zote"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:18
+msgid "Filter alerts"
+msgstr "Chuja arifa"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:26
+msgid "Filter by location"
+msgstr "Chuja kulingana na eneo"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:28 Mongabay-News-Wordpress-Theme/functions.php:1567
+msgid "All locations"
+msgstr "Maeneo yote"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:32
+msgid "Filter by topic"
+msgstr "Chuja kulingana na mada"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:34 Mongabay-News-Wordpress-Theme/functions.php:1568
+msgid "All topics"
+msgstr "Mada zote"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:38
+msgid "Filter by format"
+msgstr "Chuja kulingana na aina"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:40 Mongabay-News-Wordpress-Theme/functions.php:1569
+msgid "All formats"
+msgstr "Aina zote"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:47 Mongabay-News-Wordpress-Theme/functions.php:1583
+msgid "Loading map and filters..."
+msgstr "Inapakia ramani na vichujio..."
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:49
+msgid "Retry loading map and filters"
+msgstr "Jaribu tena kupakia ramani na vichujio"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+msgid "Previous articles"
+msgstr "Makala yaliyotangulia"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+msgid "Next articles"
+msgstr "Makala yanayofuata"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+msgid "Loading alerts..."
+msgstr "Inapakia arifa..."
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1586
+msgid "Load more alerts"
+msgstr "Pakia arifa zaidi"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+msgid "Map of news alerts"
+msgstr "Ramani ya arifa za habari"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+msgid "Close article"
+msgstr "Funga makala"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1592
+msgid "Read full article"
+msgstr "Soma makala kamili"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:74 Mongabay-News-Wordpress-Theme/components/lib/utils.php:37
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:25
+msgid "Locations"
+msgstr "Maeneo"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:76 Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:32
+msgid "Loading terms..."
+msgstr "Inapakia istilahi..."
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:77
+msgid "No terms found for this taxonomy."
+msgstr "Hakuna istilahi zilizopatikana za taksonomia hii."
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:78
+msgid "Could not load the taxonomy explorer. Please try again."
+msgstr "Imeshindwa kupakia kichunguzi cha taksonomia. Tafadhali jaribu tena."
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:79
+msgid "Select a segment or a term to explore the hierarchy."
+msgstr "Chagua sehemu au istilahi ili kuchunguza ngazi zake."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+msgid "Cite article"
+msgstr "Nukuu makala"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:138
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:62
+msgid "Close player"
+msgstr "Funga kichezaji"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:7
+msgid "Get the Mongabay App"
+msgstr "Pata programu ya Mongabay"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:8
+msgid "Personalise your news feed and follow the environmental topics and regions that matter most to you."
+msgstr "Binafsisha mlisho wako wa habari na ufuatilie mada za mazingira na maeneo yaliyo muhimu zaidi kwako."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:30 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:101
+msgid "Free and Open"
+msgstr "Bila malipo na wazi"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:67 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:238
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:261 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:294
+msgid "You are not allowed to manage the mega menu."
+msgstr "Huruhusiwi kusimamia menyu pana."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:78 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:139
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:140
+msgid "Mega Menu"
+msgstr "Menyu pana"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:79
+msgid "Configure the menu structure, order, links, descriptions, and image cards. Nested items can be titles that group their sub-items into a column. All menu data is saved together in one WordPress setting."
+msgstr "Sanidi muundo wa menyu, mpangilio, viungo, maelezo na kadi za picha. Vipengee vilivyowekwa ndani vinaweza kuwa vichwa vinavyopanga vipengee vidogo katika safu wima. Data yote ya menyu huhifadhiwa pamoja katika mpangilio mmoja wa WordPress."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:80
+msgid "Items can be nested up to 8 levels. The menu supports up to 150 items."
+msgstr "Vipengee vinaweza kuwekwa ndani hadi ngazi 8. Menyu inaunga mkono hadi vipengee 150."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:82
+msgid "Mega menu saved."
+msgstr "Menyu pana imehifadhiwa."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:85
+msgid "Mega menu imported."
+msgstr "Menyu pana imeingizwa."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:91
+msgid "The uploaded file could not be read. Please choose a JSON file and try again."
+msgstr "Faili iliyopakiwa haikuweza kusomwa. Tafadhali chagua faili ya JSON na ujaribu tena."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:92
+msgid "The uploaded file is too large. Mega menu imports must not exceed 1 MB."
+msgstr "Faili iliyopakiwa ni kubwa mno. Uingizaji wa menyu pana haupaswi kuzidi MB 1."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:93
+msgid "The uploaded file is not valid JSON."
+msgstr "Faili iliyopakiwa si JSON halali."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:94
+msgid "The uploaded file is not a supported mega menu export."
+msgstr "Faili iliyopakiwa si faili ya uhamishaji wa menyu pana inayotumika."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:98
+msgid "The mega menu could not be imported."
+msgstr "Imeshindwa kuingiza menyu pana."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:103
+msgid "Export or Import"
+msgstr "Hamisha au Ingiza"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:104
+msgid "Export the current menu as a JSON file or import a previously exported mega menu. Importing replaces the current menu."
+msgstr "Hamisha menyu ya sasa kama faili ya JSON au ingiza menyu pana iliyohamishwa awali. Kuingiza menyu hubadilisha menyu ya sasa."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:112
+msgid "Export Mega Menu"
+msgstr "Hamisha Menyu Pana"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:116
+msgid "Mega menu JSON file"
+msgstr "Faili ya menyu pana ya JSON"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:119
+msgid "Import Mega Menu"
+msgstr "Ingiza Menyu Pana"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:127
+msgid "Add top-level item"
+msgstr "Ongeza kipengee cha ngazi ya juu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:128
+msgid "Save Mega Menu"
+msgstr "Hifadhi Menyu Pana"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:130
+msgid "The component is displayed wherever the theme calls mongabay_mega_menu();."
+msgstr "Kipengele huonyeshwa kila mara mandhari inapopiga mongabay_mega_menu();."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:174
+msgid "New menu item"
+msgstr "Kipengee kipya cha menyu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:175
+msgid "Collapse"
+msgstr "Kunja"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:175
+msgid "Expand"
+msgstr "Panua"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:180
+msgid "Label"
+msgstr "Lebo"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:184
+msgid "Title only (plain text; groups sub-items into a column)"
+msgstr "Kichwa pekee (maandishi ya kawaida; hupanga vipengee vidogo katika safu wima)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:188
+msgid "URL"
+msgstr "URL"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:191
+msgid "Description"
+msgstr "Maelezo"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:195
+msgid "Cover image (optional; displays this item as a feature card)"
+msgstr "Picha ya jalada (hiari; huonyesha kipengee hiki kama kadi maalum)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Select a cover image"
+msgstr "Chagua picha ya jalada"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Use this image"
+msgstr "Tumia picha hii"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Choose from Media Library"
+msgstr "Chagua kutoka Maktaba ya Midia"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:199
+msgid "Remove image"
+msgstr "Ondoa picha"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:204
+msgid "Image grid span (columns, 1-12)"
+msgstr "Upana wa picha kwenye gridi (safu wima, 1-12)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:211
+msgid "Image grid row"
+msgstr "Safu ya gridi ya picha"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:213
+msgid "Auto"
+msgstr "Otomatiki"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:221
+msgid "Add sub-item"
+msgstr "Ongeza kipengee kidogo"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:222
+msgid "Duplicate item"
+msgstr "Nakili kipengee"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:223
+msgid "Move item up"
+msgstr "Hamisha kipengee juu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:224
+msgid "Move item down"
+msgstr "Hamisha kipengee chini"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:225
+msgid "Remove item"
+msgstr "Ondoa kipengee"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:279
+msgid "The mega menu could not be exported."
+msgstr "Imeshindwa kuhamisha menyu pana."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:514 Mongabay-News-Wordpress-Theme/footer.php:46
+#: Mongabay-News-Wordpress-Theme/header.php:138
+msgid "Reforestation App"
+msgstr "Programu ya Upandaji Upya wa Misitu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:520 Mongabay-News-Wordpress-Theme/footer.php:47
+#: Mongabay-News-Wordpress-Theme/header.php:141
+msgid "Planetary Health Check"
+msgstr "Ukaguzi wa Afya ya Sayari"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:526 Mongabay-News-Wordpress-Theme/footer.php:48
+#: Mongabay-News-Wordpress-Theme/header.php:142
+msgid "Conservation Effectiveness"
+msgstr "Ufanisi wa Uhifadhi"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532 Mongabay-News-Wordpress-Theme/footer.php:49
+#: Mongabay-News-Wordpress-Theme/header.php:143
+msgid "Mongabay Data Studio"
+msgstr "Mongabay Data Studio"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:547
+msgid "Explore menu"
+msgstr "Chunguza menyu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:632
+msgid "Main menu"
+msgstr "Menyu kuu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:635
+msgid "Open menu"
+msgstr "Fungua menyu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:635
+msgid "Close menu"
+msgstr "Funga menyu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:665 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:677
+msgid "Settings"
+msgstr "Mipangilio"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:668
+msgid "Search"
+msgstr "Tafuta"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:680 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:681
+msgid "Theme"
+msgstr "Mandhari"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:682
+msgid "Light"
+msgstr "Nyeupe"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:683
+msgid "Dark"
+msgstr "Giza"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:684
+msgid "System"
+msgstr "Mfumo"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:688
+msgid "Accessibility"
+msgstr "Ufikivu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:689
+msgid "Accessibility declaration"
+msgstr "Tamko la ufikivu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:690
+msgid "Monochrome"
+msgstr "Rangi moja"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:691
+msgid "Mute media"
+msgstr "Nyamazisha midia"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:692
+msgid "Enlarge buttons"
+msgstr "Panua vitufe"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:695
+msgid "Language"
+msgstr "Lugha"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:23
+msgid "Latest short audio"
+msgstr "Sauti fupi za hivi karibuni"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:24
+msgid "All short audios"
+msgstr "Sauti zote fupi"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:36
+msgid "AI Voice Narration"
+msgstr "Usimulizi wa sauti wa AI"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:24 Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:29
+msgid "Latest short videos"
+msgstr "Video fupi za hivi karibuni"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:25 Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:73
+msgid "All short videos"
+msgstr "Video zote fupi"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:55 Mongabay-News-Wordpress-Theme/functions.php:1347
+msgid "ago"
+msgstr "iliyopita"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:68 Mongabay-News-Wordpress-Theme/functions.php:1225
+msgid "Loading..."
+msgstr "Inapakia..."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:119 Mongabay-News-Wordpress-Theme/components/lib/utils.php:123
+msgid "list/all"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:131
+msgid "https://mongabay.org/about/"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:142
+msgid "Impacts"
+msgstr "Athari"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:143
+msgid "impacts"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:147
+msgid "submissions"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:151
+msgid "terms"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:155
+msgid "https://mongabay.org/donate"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:158
+msgid "Editorial standards"
+msgstr "Viwango vya uhariri"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:159
+msgid "https://mongabay.org/about/editorial-standards/"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:162
+msgid "Explore"
+msgstr "Chunguza"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:163
+msgid "explore"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/custom-code/graphql.php:45 Mongabay-News-Wordpress-Theme/custom-code/graphql.php:56
+msgid "Whether this term uses the ocean color scheme."
+msgstr "Iwapo istilahi hii inatumia mpangilio wa rangi za bahari."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:140
+msgid "Mongabay seeks to raise interest in and appreciation of wild lands and wildlife, while examining the impact of emerging trends in climate, technology, economics,and finance on conservation and development."
+msgstr "Mongabay inalenga kuongeza hamasa na uthamini wa ardhi za porini na wanyamapori, huku ikichunguza athari za mielekeo mipya katika hali ya hewa, teknolojia, uchumi na fedha kwa uhifadhi na maendeleo."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:23
+msgid "Mapbox is unavailable. Check the map token and try again."
+msgstr "Mapbox haipatikani. Angalia tokeni ya ramani na ujaribu tena."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:24
+msgid "Search for a place"
+msgstr "Tafuta mahali"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:25
+msgid "Search alert location"
+msgstr "Tafuta eneo la arifa"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:26
+msgid "No places found."
+msgstr "Hakuna maeneo yaliyopatikana."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:27
+msgid "Choose a Mapbox style"
+msgstr "Chagua mtindo wa Mapbox"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:28
+msgid "Mapbox styles could not be loaded. You can still enter the style URL manually."
+msgstr "Mitindo ya Mapbox haikuweza kupakiwa. Bado unaweza kuingiza URL ya mtindo mwenyewe."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:38
+msgid "You are not allowed to view Mapbox styles."
+msgstr "Huruhusiwi kuona mitindo ya Mapbox."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:46
+msgid "A server-side Mapbox secret token with styles:list scope must be configured as MAPBOX_STYLES_TOKEN."
+msgstr "Tokeni ya siri ya Mapbox ya upande wa seva yenye ruhusa ya styles:list lazima isanidiwe kama MAPBOX_STYLES_TOKEN."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:59
+msgid "Could not connect to the Mapbox Styles API."
+msgstr "Imeshindwa kuunganishwa na API ya Mitindo ya Mapbox."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:65
+msgid "Mapbox rejected the styles token. Check that the server-side token is valid."
+msgstr "Mapbox imekataa tokeni ya mitindo. Hakikisha tokeni ya upande wa seva ni halali."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:67
+msgid "Mapbox denied access. The server-side token needs styles:list scope and access to the mongabay account."
+msgstr "Mapbox imekataa ufikiaji. Tokeni ya upande wa seva inahitaji ruhusa ya styles:list na ufikiaji wa akaunti ya Mongabay."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:69
+msgid "Mapbox rate-limited the styles request. Try again later."
+msgstr "Mapbox imeweka kikomo cha maombi ya mitindo. Jaribu tena baadaye."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:71
+msgid "Mapbox Styles API returned HTTP %d."
+msgstr "API ya Mitindo ya Mapbox imerudisha HTTP %d."
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:80
+msgid "Mapbox returned an invalid styles response."
+msgstr "Mapbox imerudisha jibu batili la mitindo."
+
+#: Mongabay-News-Wordpress-Theme/footer.php:63
+msgid "Tiktok"
+msgstr "Tiktok"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:64
+msgid "Reddit"
+msgstr "Reddit"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:65
+msgid "BlueSky"
+msgstr "BlueSky"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:66
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:67
+msgid "Telegram"
+msgstr "Telegram"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:69
+msgid "Android App"
+msgstr "Programu ya Android"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+msgid "Congo Basin"
+msgstr "Bonde la Kongo"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+msgid "congo-basin"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/functions.php:276
+msgid "Add a topic or location"
+msgstr "Ongeza mada au eneo"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:277 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:89
+msgid "Remove %s filter"
+msgstr "Ondoa kichujio cha %s"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:278
+msgid "No matching topics or locations found."
+msgstr "Hakuna mada au maeneo yanayolingana yaliyopatikana."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:279
+msgid "Could not load suggestions. Please try again."
+msgstr "Imeshindwa kupakia mapendekezo. Tafadhali jaribu tena."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
+msgid "Shorts: Audio"
+msgstr "Vipande vifupi: Sauti"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:324 Mongabay-News-Wordpress-Theme/functions.php:1574
+msgid "Shorts: Video"
+msgstr "Vipande vifupi: Video"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:325 Mongabay-News-Wordpress-Theme/functions.php:1575
+msgid "Shorts: Content"
+msgstr "Vipande vifupi: Maudhui"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1561
+msgid "All Alerts"
+msgstr "Arifa zote"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1564
+msgid "%s News"
+msgstr "Habari za %s"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1566
+msgid "%1$s and %2$s News"
+msgstr "Habari za %1$s na %2$s"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1580
+msgid "alerts"
+msgstr "arifa"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1582
+msgid "Alerts %1$s/%2$s"
+msgstr "Arifa %1$s/%2$s"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1584
+msgid "Could not load all map markers and filters."
+msgstr "Imeshindwa kupakia alama zote za ramani na vichujio."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1585
+msgid "No alerts in this batch. Load more to continue."
+msgstr "Hakuna arifa katika kundi hili. Pakia zaidi ili kuendelea."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1587
+msgid "Retry loading alerts"
+msgstr "Jaribu tena kupakia arifa"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1588
+msgid "No alerts found"
+msgstr "Hakuna arifa zilizopatikana"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1589
+msgid "Alerts could not be loaded. Please try again later."
+msgstr "Arifa hazikuweza kupakiwa. Tafadhali jaribu tena baadaye."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1590
+msgid "Additional alerts were omitted."
+msgstr "Arifa za ziada hazikujumuishwa."
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1591
+msgid "The map is unavailable."
+msgstr "Ramani haipatikani."
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:15
+msgid "Select the newsletters you’re interested in and subscribe or follow us on social media."
+msgstr "Chagua jarida za barua pepe zinazokuvutia kisha ujisajili au utufuate kwenye mitandao ya kijamii."
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:20
+msgid "First name *"
+msgstr "Jina la kwanza *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:21
+msgid "Last name *"
+msgstr "Jina la ukoo *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:23
+msgid "Company / Organization / Institution"
+msgstr "Kampuni / Shirika / Taasisi"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:24
+msgid "Type e-mail address *"
+msgstr "Andika anwani ya barua pepe *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:26
+msgid "Marketing permissions"
+msgstr "Ruhusa za uuzaji"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:31
+msgid "Email newsletters"
+msgstr "Majarida ya barua pepe"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:35
+msgid "Direct mail"
+msgstr "Barua za kawaida"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:39
+msgid "Customized online advertising"
+msgstr "Matangazo ya mtandaoni yaliyobinafsishwa"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:46
+msgid "Next step"
+msgstr "Hatua inayofuata"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:55
+msgid "Get all newsletters"
+msgstr "Pata majarida yote"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:65
+msgid "Previous step"
+msgstr "Hatua iliyotangulia"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:20
+msgid "Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts."
+msgstr "Chunguza maeneo na mada zetu. Chagua sehemu au istilahi iliyo hapa chini ili kuchunguza kwa undani, na utumie viungo vya mfuatano kurejea nyuma. Kila istilahi ya mwisho ina uzito sawa; ukubwa wa sehemu hauwakilishi idadi ya makala."
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:23
+msgid "Explore by"
+msgstr "Chunguza kulingana na"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:33
+msgid "Retry"
+msgstr "Jaribu tena"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:36
+msgid "Taxonomy breadcrumb"
+msgstr "Mfuatano wa taksonomia"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:40
+msgid "Taxonomy sunburst chart. The same terms are available as buttons alongside the chart."
+msgstr "Chati ya duara ya taksonomia. Istilahi zilezile zinapatikana kama vitufe kando ya chati."
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:43
+msgid "View articles"
+msgstr "Tazama makala"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:44
+msgid "Explore terms"
+msgstr "Chunguza istilahi"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:46
+msgid "This term has no narrower terms. Use the article link to explore its coverage."
+msgstr "Istilahi hii haina istilahi ndogo zaidi. Tumia kiungo cha makala kuchunguza habari zake."
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:50
+msgid "Please enable JavaScript to explore locations and topics."
+msgstr "Tafadhali washa JavaScript ili kuchunguza maeneo na mada."
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:77
+msgid "Latest news"
+msgstr "Habari za hivi karibuni"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:82
+msgid "Change %s filter"
+msgstr "Badilisha kichujio cha %s"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:88
+msgid "Search to replace %s"
+msgstr "Tafuta ili kubadilisha %s"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:100
+msgid "Add a topic or location filter"
+msgstr "Ongeza kichujio cha mada au eneo"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:109
+msgid "RSS"
+msgstr "RSS"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:163
+msgid "Previous stories"
+msgstr "Makala yaliyotangulia"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
+msgid "Explore more"
+msgstr "Chunguza zaidi"

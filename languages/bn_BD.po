@@ -9,13 +9,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-08-07 20:55+0200\n"
-"PO-Revision-Date: 2026-03-11 10:37+0100\n"
+"PO-Revision-Date: 2026-12-07 00:00+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: bn_BD\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 
 #: Mongabay-News-Wordpress-Theme/404.php:5
@@ -30,7 +31,8 @@ msgstr "হোমপেজে ফিরে যান?"
 msgid "Top stories"
 msgstr "টপ স্টোরি"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:23 Mongabay-News-Wordpress-Theme/landing-page.php:16
+#: Mongabay-News-Wordpress-Theme/articles-page.php:23 Mongabay-News-Wordpress-Theme/components/lib/utils.php:122
+#: Mongabay-News-Wordpress-Theme/landing-page.php:16
 msgid "Latest"
 msgstr "সাম্প্রতিক"
 
@@ -39,30 +41,23 @@ msgstr "সাম্প্রতিক"
 msgid "All news"
 msgstr "সব সংবাদ"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:48
 #: Mongabay-News-Wordpress-Theme/templates/page-specials.php:54
 msgid "Quickly stay updated with our news <span>shorts</span>"
 msgstr "দ্রুত জানুন, আমাদের সর্বশেষ সংবাদ"
 
-#: Mongabay-News-Wordpress-Theme/author.php:56 Mongabay-News-Wordpress-Theme/footer.php:24
-#: Mongabay-News-Wordpress-Theme/footer.php:28 Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:63
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:78
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:50
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
+#: Mongabay-News-Wordpress-Theme/author.php:56 Mongabay-News-Wordpress-Theme/components/lib/utils.php:98
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:130 Mongabay-News-Wordpress-Theme/footer.php:24
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:63
 msgid "About"
 msgstr "মঙ্গাবে সম্পর্কে"
 
-#: Mongabay-News-Wordpress-Theme/author.php:76
-#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/series-articles-slider.php:201
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:82
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:41 Mongabay-News-Wordpress-Theme/functions.php:276
+#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:50 Mongabay-News-Wordpress-Theme/functions.php:352
 msgid "stories"
 msgstr "স্টোরি"
 
 #: Mongabay-News-Wordpress-Theme/author.php:141 Mongabay-News-Wordpress-Theme/search.php:50
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:147
-#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:97
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-byline.php:138 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:170
 msgid "No results found"
 msgstr "দুঃখিত, কোনো ফলাফল পাওয়া যায়নি"
 
@@ -86,184 +81,172 @@ msgstr "সকল ফিচার"
 msgid "News formats"
 msgstr "নিউজ ফরম্যাট"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:13 Mongabay-News-Wordpress-Theme/components/lib/utils.php:30
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:33
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:78
 msgid "Videos"
 msgstr "ভিডিওসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:326 Mongabay-News-Wordpress-Theme/functions.php:1576
 msgid "Video"
 msgstr "ভিডিও"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:14 Mongabay-News-Wordpress-Theme/components/lib/utils.php:34
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:36
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:82
 msgid "Podcasts"
 msgstr "পডকাস্টসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:270
+#: Mongabay-News-Wordpress-Theme/functions.php:327 Mongabay-News-Wordpress-Theme/functions.php:1577
 msgid "Podcast"
 msgstr "পডকাস্ট"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:15 Mongabay-News-Wordpress-Theme/components/lib/utils.php:42
-#: Mongabay-News-Wordpress-Theme/functions.php:264
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:90 Mongabay-News-Wordpress-Theme/functions.php:321
+#: Mongabay-News-Wordpress-Theme/functions.php:1571
 msgid "Articles"
 msgstr "নিবন্ধসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:38 Mongabay-News-Wordpress-Theme/footer.php:16
-#: Mongabay-News-Wordpress-Theme/functions.php:271
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86 Mongabay-News-Wordpress-Theme/functions.php:328
+#: Mongabay-News-Wordpress-Theme/functions.php:1578
 msgid "Specials"
 msgstr "বিশেষ সংখ্যাসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
 msgid "Animals"
 msgstr "প্রাণিকুল"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:269
+#: Mongabay-News-Wordpress-Theme/functions.php:255 Mongabay-News-Wordpress-Theme/functions.php:345
 msgid "animals"
 msgstr "প্রাণিকুল"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:274 Mongabay-News-Wordpress-Theme/functions.php:280
-#: Mongabay-News-Wordpress-Theme/functions.php:287
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:331
+#: Mongabay-News-Wordpress-Theme/functions.php:346
 msgid "Forests"
 msgstr "বন"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:275
+#: Mongabay-News-Wordpress-Theme/functions.php:332
 msgid "Wildlife"
 msgstr "বন্যপ্রাণি"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:265
+#: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
 msgid "Custom Story"
 msgstr "কাস্টম স্টোরি"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:261
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "Asia"
 msgstr "এশিয়া"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:261
+#: Mongabay-News-Wordpress-Theme/functions.php:262 Mongabay-News-Wordpress-Theme/functions.php:337
 msgid "asia"
 msgstr "এশিয়া"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "Africa"
 msgstr "আফ্রিকা"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:262
+#: Mongabay-News-Wordpress-Theme/functions.php:263 Mongabay-News-Wordpress-Theme/functions.php:338
 msgid "africa"
 msgstr "আফ্রিকা"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:280
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "South America"
 msgstr "দক্ষিণ আমেরিকা"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:280
+#: Mongabay-News-Wordpress-Theme/functions.php:264 Mongabay-News-Wordpress-Theme/functions.php:339
 msgid "south-america"
 msgstr "দক্ষিণ আমেরিকা"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:281
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "Indonesia"
 msgstr "ইন্দোনেশিয়া"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:281
+#: Mongabay-News-Wordpress-Theme/functions.php:265 Mongabay-News-Wordpress-Theme/functions.php:340
 msgid "indonesia"
 msgstr "ইন্দোনেশিয়া"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:282
+#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
 msgid "Amazon"
 msgstr "আমাজন"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:282
+#: Mongabay-News-Wordpress-Theme/functions.php:266 Mongabay-News-Wordpress-Theme/functions.php:341
 msgid "amazon"
 msgstr "আমাজন"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:283
-msgid "Congo"
-msgstr "কঙ্গো"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:283
-msgid "congo"
-msgstr "কঙ্গো"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59 Mongabay-News-Wordpress-Theme/search.php:44
-#: Mongabay-News-Wordpress-Theme/search.php:53
+#: Mongabay-News-Wordpress-Theme/search.php:44 Mongabay-News-Wordpress-Theme/search.php:53
 msgid "wildlife"
 msgstr "বন্যপ্রাণি"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:287
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59 Mongabay-News-Wordpress-Theme/search.php:43
-#: Mongabay-News-Wordpress-Theme/search.php:52
+#: Mongabay-News-Wordpress-Theme/functions.php:256 Mongabay-News-Wordpress-Theme/functions.php:346
+#: Mongabay-News-Wordpress-Theme/search.php:43 Mongabay-News-Wordpress-Theme/search.php:52
 msgid "forests"
 msgstr "বন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
+#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
 msgid "indigenous-peoples"
 msgstr "আদিবাসী জনগোষ্ঠী"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "agroecology"
 msgstr "কৃষি প্রতিবেশ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:282
-#: Mongabay-News-Wordpress-Theme/functions.php:288
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:333
+#: Mongabay-News-Wordpress-Theme/functions.php:347
 msgid "Oceans"
 msgstr "মহাসাগর"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:59 Mongabay-News-Wordpress-Theme/search.php:46
+#: Mongabay-News-Wordpress-Theme/functions.php:257 Mongabay-News-Wordpress-Theme/functions.php:347
+#: Mongabay-News-Wordpress-Theme/functions.php:439 Mongabay-News-Wordpress-Theme/search.php:46
 #: Mongabay-News-Wordpress-Theme/search.php:55
 msgid "oceans"
 msgstr "মহাসাগর"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
+#: Mongabay-News-Wordpress-Theme/featured-page.php:28 Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "climate"
 msgstr "জলবায়ু"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:40
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "conservation-solutions"
 msgstr "সংরক্ষণ কৌশল"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:46
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:65
+#: Mongabay-News-Wordpress-Theme/articles-page.php:37 Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:20
+#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:37 Mongabay-News-Wordpress-Theme/podcasts-page.php:18
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "all topics"
 msgstr "সকল বিষয়"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:277
+#: Mongabay-News-Wordpress-Theme/functions.php:334
 msgid "Feature"
 msgstr "ফিচার"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:289
+#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
 msgid "Conservation"
 msgstr "সংরক্ষণ"
 
+#: Mongabay-News-Wordpress-Theme/functions.php:258 Mongabay-News-Wordpress-Theme/functions.php:348
 #: Mongabay-News-Wordpress-Theme/search.php:45 Mongabay-News-Wordpress-Theme/search.php:54
 msgid "conservation"
 msgstr "সংরক্ষণ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:290
+#: Mongabay-News-Wordpress-Theme/functions.php:259 Mongabay-News-Wordpress-Theme/functions.php:349
 msgid "Indigenous Peoples"
 msgstr "আদিবাসী জনগোষ্ঠী"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:17
-msgid "Short news"
-msgstr "সংক্ষিপ্ত সংবাদ"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:18 Mongabay-News-Wordpress-Theme/components/lib/utils.php:66
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:114
 msgid "Feature Stories"
 msgstr "ফিচার স্টোরিসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:19 Mongabay-News-Wordpress-Theme/components/lib/utils.php:70
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:118
 msgid "The Latest"
 msgstr "সাম্প্রতিক"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:29 Mongabay-News-Wordpress-Theme/components/lib/utils.php:58
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:86
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:106 Mongabay-News-Wordpress-Theme/components/lib/utils.php:138
+#: Mongabay-News-Wordpress-Theme/footer.php:29
 msgid "Contact"
 msgstr "যোগাযোগ"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:30 Mongabay-News-Wordpress-Theme/header.php:76
-#: Mongabay-News-Wordpress-Theme/header.php:120
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:37
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:672
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:154 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/header.php:78 Mongabay-News-Wordpress-Theme/header.php:122
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:37 Mongabay-News-Wordpress-Theme/single-podcasts.php:107
 msgid "Donate"
 msgstr "অনুদান দিয়ে আমাদের পাশে থাকুন"
 
@@ -271,71 +254,76 @@ msgstr "অনুদান দিয়ে আমাদের পাশে থ�
 msgid "Newsletters"
 msgstr "নিউজলেটার"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:32 Mongabay-News-Wordpress-Theme/components/lib/utils.php:94
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:518 Mongabay-News-Wordpress-Theme/components/lib/utils.php:146
+#: Mongabay-News-Wordpress-Theme/header.php:127
 msgid "Submissions"
 msgstr "জমাকৃত লেখা"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:33 Mongabay-News-Wordpress-Theme/components/lib/utils.php:98
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530 Mongabay-News-Wordpress-Theme/components/lib/utils.php:150
+#: Mongabay-News-Wordpress-Theme/header.php:131
 msgid "Terms of Use"
 msgstr "ব্যবহারের শর্তাবলি"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:38
+#: Mongabay-News-Wordpress-Theme/footer.php:39
 msgid "External links"
 msgstr "এক্সটার্নাল লিংক"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:43 Mongabay-News-Wordpress-Theme/header.php:131
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519 Mongabay-News-Wordpress-Theme/footer.php:43
+#: Mongabay-News-Wordpress-Theme/header.php:135
 msgid "Wild Madagascar"
 msgstr "অরণ্যঘেরা মাদাগাস্কার"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:44 Mongabay-News-Wordpress-Theme/header.php:132
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:525 Mongabay-News-Wordpress-Theme/footer.php:44
+#: Mongabay-News-Wordpress-Theme/header.php:136
 msgid "For Kids"
 msgstr "শিশুদের জন্য"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:45 Mongabay-News-Wordpress-Theme/header.php:133
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:531 Mongabay-News-Wordpress-Theme/footer.php:45
+#: Mongabay-News-Wordpress-Theme/header.php:137
 msgid "Mongabay.org"
-msgstr ""
+msgstr "Mongabay.org"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:46 Mongabay-News-Wordpress-Theme/header.php:134
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:514 Mongabay-News-Wordpress-Theme/footer.php:46
+#: Mongabay-News-Wordpress-Theme/header.php:138
 msgid "Reforestation App"
 msgstr "বনায়ন অ্যাপ"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:47 Mongabay-News-Wordpress-Theme/header.php:137
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:520 Mongabay-News-Wordpress-Theme/footer.php:47
+#: Mongabay-News-Wordpress-Theme/header.php:141
 msgid "Planetary Health Check"
 msgstr "পৃথিবীর স্বাস্থ্য পর্যালোচনা"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:48 Mongabay-News-Wordpress-Theme/header.php:138
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:526 Mongabay-News-Wordpress-Theme/footer.php:48
+#: Mongabay-News-Wordpress-Theme/header.php:142
 msgid "Conservation Effectiveness"
 msgstr "সংরক্ষণের কার্যকারিতা"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:49 Mongabay-News-Wordpress-Theme/header.php:139
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532 Mongabay-News-Wordpress-Theme/footer.php:49
+#: Mongabay-News-Wordpress-Theme/header.php:143
 msgid "Mongabay Data Studio"
 msgstr "মঙ্গাবে ডেটা স্টুডিও"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:46
-msgid "Tropical Forest Network"
-msgstr "ক্রান্তীয় বন নেটওয়ার্ক"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:51
+#: Mongabay-News-Wordpress-Theme/footer.php:54
 msgid "Social media"
 msgstr "সামাজিক যোগাযোগমাধ্যম"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:55
+#: Mongabay-News-Wordpress-Theme/footer.php:58
 msgid "LinkedIn"
 msgstr "লিংকডইন"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:56
+#: Mongabay-News-Wordpress-Theme/footer.php:59
 msgid "Instagram"
 msgstr "ইনস্টাগ্রাম"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:57
+#: Mongabay-News-Wordpress-Theme/footer.php:60
 msgid "Youtube"
 msgstr "ইউটিউব"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:58
+#: Mongabay-News-Wordpress-Theme/footer.php:61
 msgid "X"
 msgstr "এক্স"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:59
+#: Mongabay-News-Wordpress-Theme/footer.php:62
 msgid "Facebook"
 msgstr "ফেসবুক"
 
@@ -346,10 +334,6 @@ msgstr "টিকটক"
 #: Mongabay-News-Wordpress-Theme/footer.php:64
 msgid "Reddit"
 msgstr "রেডিট"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:65
-msgid "Bluesky"
-msgstr "ব্লুস্কাই"
 
 #: Mongabay-News-Wordpress-Theme/footer.php:66
 msgid "WhatsApp"
@@ -363,93 +347,57 @@ msgstr "টেলিগ্রাম"
 msgid "RSS / XML"
 msgstr "আরএসএস / এক্সএমএল"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:61
+#: Mongabay-News-Wordpress-Theme/footer.php:68
 msgid "Mastodon"
 msgstr "মাস্টোডন"
 
-#: Mongabay-News-Wordpress-Theme/footer.php:62
-msgid "Android app"
-msgstr "অ্যান্ড্রয়েড অ্যাপ"
-
-#: Mongabay-News-Wordpress-Theme/footer.php:63
+#: Mongabay-News-Wordpress-Theme/footer.php:70
 msgid "Apple News"
 msgstr "অ্যাপল নিউজ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:436
+#: Mongabay-News-Wordpress-Theme/functions.php:626
 msgid "View Article"
 msgstr "নিবন্ধ দেখুন"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:567
+#: Mongabay-News-Wordpress-Theme/functions.php:761
 msgid "Results for: "
 msgstr "ফলাফল "
 
-#: Mongabay-News-Wordpress-Theme/functions.php:670 Mongabay-News-Wordpress-Theme/functions.php:674
-msgid "You cannot add terms to this taxonomy"
-msgstr "আপনি এই বিভাগে শব্দ যোগ করতে পারবেন না"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:684
+#: Mongabay-News-Wordpress-Theme/functions.php:894
 msgid "Stats Widget"
 msgstr "পরিসংখ্যান উইজেট"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:685
+#: Mongabay-News-Wordpress-Theme/functions.php:895
 msgid "Stats page sidebar widgets should be placed here."
 msgstr "পরিসংখ্যান পৃষ্ঠার সাইডবার উইজেটগুলো এখানে রাখুন।"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:729 Mongabay-News-Wordpress-Theme/functions.php:739
+#: Mongabay-News-Wordpress-Theme/functions.php:945
 msgid "Conservation news on"
 msgstr "সংরক্ষণ বিষয়ক সংবাদ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:935
-msgid "If article is featured"
-msgstr "যদি নিবন্ধটি ফিচার করা হয়"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:944
-msgid "Bulletpoint 1"
-msgstr "বুলেট পয়েন্ট ১"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:953
-msgid "Bulletpoint 2"
-msgstr "বুলেট পয়েন্ট ২"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:962
-msgid "Bulletpoint 3"
-msgstr "বুলেট পয়েন্ট ৩"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:971
-msgid "Bulletpoint 4"
-msgstr "বুলেট পয়েন্ট ৪"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:980
-msgid "Article link"
-msgstr "নিবন্ধ লিংক"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:1007
-msgid "Please set Featured Image. Article cannot be published without one."
-msgstr "অনুগ্রহ করে একটি ফিচারড ছবি সেট করুন।ছবি ছাড়া প্রতিবেদন প্রকাশ করা যাবে না।"
-
-#: Mongabay-News-Wordpress-Theme/functions.php:1163
+#: Mongabay-News-Wordpress-Theme/functions.php:1223 Mongabay-News-Wordpress-Theme/functions.php:1227
 msgid "No older posts"
 msgstr "পুরনো পোস্ট নেই"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:1215
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing.php:53
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:36
+#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:30
+#: Mongabay-News-Wordpress-Theme/functions.php:1279
 msgid "Feature story"
 msgstr "ফিচার স্টোরি"
 
-#: Mongabay-News-Wordpress-Theme/header.php:123
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:512 Mongabay-News-Wordpress-Theme/header.php:125
 msgid "Subscribe page"
 msgstr "সাবস্ক্রাইব করুন"
 
-#: Mongabay-News-Wordpress-Theme/header.php:128
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524 Mongabay-News-Wordpress-Theme/header.php:130
 msgid "Privacy Policy"
 msgstr "গোপনীয়তা নীতি"
 
-#: Mongabay-News-Wordpress-Theme/header.php:130
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:513 Mongabay-News-Wordpress-Theme/header.php:132
 msgid "Advertising"
 msgstr "বিজ্ঞাপন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:90
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:142
 msgid "Impacts"
 msgstr "প্রভাবসমূহ"
 
@@ -457,7 +405,7 @@ msgstr "প্রভাবসমূহ"
 msgid "Watch unique <span class=\"icon icon-play\">videos</span> that cut through the noise"
 msgstr "দেখুন ব্যতিক্রমী কিছু"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:69 Mongabay-News-Wordpress-Theme/articles-page.php:48
+#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:70
 msgid "Quickly stay updated with our news <span class=\"icon icon-shorts\">shorts</span>"
 msgstr "দ্রুত জানুন, আমাদের সংবাদ"
 
@@ -513,7 +461,7 @@ msgstr "মহাসাগর সম্পর্কিত বিশেষ সং
 msgid "To search, type and hit enter."
 msgstr "অনুসন্ধানের জন্য টাইপ করুন এবং এনটার প্রেস করুন।"
 
-#: Mongabay-News-Wordpress-Theme/shorts-page.php:50
+#: Mongabay-News-Wordpress-Theme/shorts-page.php:53
 msgid "No short articles found"
 msgstr "সংক্ষিপ্ত কোনো নিবন্ধ খুঁজে পাওয়া যায়নি"
 
@@ -528,17 +476,16 @@ msgid "Transcript"
 msgstr "অনুবাদ"
 
 #: Mongabay-News-Wordpress-Theme/single-podcasts.php:47 Mongabay-News-Wordpress-Theme/single-videos.php:45
-msgid ""
-"Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors."
+msgid "Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors."
 msgstr "দ্রষ্টব্য: অনুবাদগুলো যুগপৎভাবে যন্ত্র ও মানুষের তৈরি, কিছুটা সম্পাদিত। এতে ভুল থাকতে পারে।"
 
 #: Mongabay-News-Wordpress-Theme/single-podcasts.php:54 Mongabay-News-Wordpress-Theme/single-videos.php:52
 msgid "Read full transcript"
 msgstr "পুরো অনুবাদ পড়ুন"
 
-#: Mongabay-News-Wordpress-Theme/single-specials.php:83
-#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:38
-#: Mongabay-News-Wordpress-Theme/functions.php:292
+#: Mongabay-News-Wordpress-Theme/components/lib/shorts-dialog.php:44 Mongabay-News-Wordpress-Theme/functions.php:351
+#: Mongabay-News-Wordpress-Theme/functions.php:1226 Mongabay-News-Wordpress-Theme/single-specials.php:83
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:62
 msgid "Load more"
 msgstr "আরো দেখুন"
 
@@ -560,18 +507,16 @@ msgstr "সর্বশেষ ভিডিওসমূহ"
 msgid "All videos"
 msgstr "সকল ভিডিওসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:68
-#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:92
+#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:92 Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:68
 msgid "Share this"
 msgstr "শেয়ার"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:69
-#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:93
+#: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:93 Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:69
 msgid "If you liked this story, share it with other people."
 msgstr "প্রতিবেদনটি পছন্দ হলে অন্যদের সঙ্গে শেয়ার করুন।"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:83
 #: Mongabay-News-Wordpress-Theme/components/lib/article/social-share.php:107
+#: Mongabay-News-Wordpress-Theme/components/lib/share-icons-grid.php:82
 msgid "Page link"
 msgstr "পেইজ লিংক"
 
@@ -583,8 +528,7 @@ msgstr "শর্ট শেয়ার করুন"
 msgid "Read Full Article"
 msgstr "পুরো নিবন্ধ পড়ুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:5
-#: Mongabay-News-Wordpress-Theme/templates/page-specials.php:40
+#: Mongabay-News-Wordpress-Theme/components/lib/specials-latest.php:5 Mongabay-News-Wordpress-Theme/templates/page-specials.php:40
 msgid "Latest Specials"
 msgstr "সর্বশেষ বিশেষ সংখ্যাসমূহ"
 
@@ -600,11 +544,8 @@ msgstr "কৃতজ্ঞতা স্বীকার"
 msgid "Editor"
 msgstr "সম্পাদক"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:53
-msgid "Comments"
-msgstr "মন্তব্যসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-terms.php:5
+#: Mongabay-News-Wordpress-Theme/components/functions.php:75 Mongabay-News-Wordpress-Theme/components/lib/article/article-terms.php:5
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:42 Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:26
 msgid "Topics"
 msgstr "বিষয়াবলি"
 
@@ -616,21 +557,16 @@ msgstr "বিষয়াবলি দেখুন"
 msgid "Share"
 msgstr "শেয়ার"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/articles-listing-condensed.php:62
-#: Mongabay-News-Wordpress-Theme/components/lib/lists/featured-articles-listing.php:109
-msgid "Sorry, no posts matched your criteria."
-msgstr "দুঃখিত! আপনার চাহিদা অনুযায়ী কোনো পোস্ট পাওয়া যায়নি।"
-
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:22
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/featured-articles-slider.php:16
 msgid "In-depth <span>feature stories</span> reveal context and insight"
 msgstr "গভীর বিশ্লেষণ"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:65
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:58
+#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:57
 msgid "No posts found"
 msgstr "দুঃখিত! কোনো পোস্ট পাওয়া যায়নি"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/specials-slider.php:6
+#: Mongabay-News-Wordpress-Theme/specials-page.php:15
 msgid "Special Issues connect the dots between stories"
 msgstr "বিশেষ সংখ্যাগুলো একাধিক গল্পের যোগসূত্র তুলে ধরে"
 
@@ -644,456 +580,40 @@ msgstr "আরো কিছু বিশেষ সংখ্যা"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/sliders/series-articles-slider.php:55
 msgid "<span class=\"icon icon-specials\">Special issues</span> connect the dots between stories"
-msgstr ""
+msgstr "<span class=\"icon icon-specials\">বিশেষ সংখ্যা</span> গল্পগুলোর মধ্যকার সংযোগগুলো তুলে ধরে"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:101
-msgid ""
-"Mongabay seeks to raise interest in and appreciation of wild lands and wildlife, while examining the impact of "
-"emerging trends in climate, technology, economics, and finance on conservation and development."
-msgstr ""
-"মঙ্গাবে পৃথিবীর বন্যপ্রাণী ও প্রাকৃতিক ভূমির প্রতি মানুষের আগ্রহ ও মূল্যবোধ বাড়াতে কাজ করে।একইসঙ্গে সংরক্ষণ ও উন্নয়নে জলবায়ু, "
-"প্রযুক্তি, অর্থনীতি এবং অর্থায়নের পরিবর্তনশীল ধারা কী ধরেনর প্রভাব ফেলছে তা পর্যবেক্ষণ ও বিশ্লেষণ করে।"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:7
-msgctxt "Post type general name"
-msgid "Videos"
-msgstr "ভিডিওসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:8
-msgctxt "Post type singular name"
-msgid "Video"
-msgstr "ভিডিও"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:9
-msgid "Search Videos"
-msgstr "ভিডিও অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:10
-msgid "Popular Videos"
-msgstr "জনপ্রিয় ভিডিওসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:11
-msgid "All Videos"
-msgstr "ভিডিওসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:14
-msgid "Edit Video"
-msgstr "ভিডিও সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:15
-msgid "Update Video"
-msgstr "ভিডিওর সর্বশেষ সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:16
-msgid "Add New Video"
-msgstr "নতুন ভিডিও সংযুক্তি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:17
-msgid "New Video Name"
-msgstr "নতুন ভিডিওর নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:48
-msgctxt "Post type general name"
-msgid "Podcasts"
-msgstr "পডকাস্টসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:49
-msgctxt "Post type singular name"
-msgid "Podcast"
-msgstr "পডকাস্ট"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:50
-msgid "Search Podcasts"
-msgstr "পডকাস্ট অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:51
-msgid "Popular Podcasts"
-msgstr "জনপ্রিয় পডকাস্টসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:52
-msgid "All Podcasts"
-msgstr "সকল পডকাস্ট"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:55
-msgid "Edit Podcast"
-msgstr "পডকাস্ট সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:56
-msgid "Update Podcast"
-msgstr "পডকাস্ট সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:57
-msgid "Add New Podcast"
-msgstr "নতুন পডকাস্ট সংযুক্তি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:58
-msgid "New Podcast Name"
-msgstr "নতুন পডকাস্টের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:90
-msgctxt "Post type general name"
-msgid "Short Articles"
-msgstr "সংক্ষিপ্ত নিবন্ধসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:91
-msgctxt "Post type singular name"
-msgid "Short Article"
-msgstr "সংক্ষিপ্ত নিবন্ধ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:92
-msgid "Search Short Articles"
-msgstr "সংক্ষিপ্ত নিবন্ধ অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:93
-msgid "Popular Short Articles"
-msgstr "জনপ্রিয় সংক্ষিপ্ত নিবন্ধ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:94
-msgid "All Short Articles"
-msgstr "সকল সংক্ষিপ্ত নিবন্ধ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:97
-msgid "Edit Short Article"
-msgstr "সংক্ষিপ্ত নিবন্ধ সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:98
-msgid "Update Short Article"
-msgstr "সংক্ষিপ্ত নিবন্ধের সর্বশেষ সংযুক্তি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:99
-msgid "Add New Short Article"
-msgstr "নতুন সংক্ষিপ্ত নিবন্ধ সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:100
-msgid "New Short Article Name"
-msgstr "নতুন সংক্ষিপ্ত নিবন্ধের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:132
-msgctxt "Post type general name"
-msgid "Custom Stories"
-msgstr "কাস্টম স্টোরিসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:133
-msgctxt "Post type singular name"
-msgid "Custom Story"
-msgstr "কাস্টম স্টোরি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:134
-msgid "Search Custom Stories"
-msgstr "কাস্টম স্টোরি অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:135
-msgid "Popular Custom Stories"
-msgstr "জনপ্রিয় কাস্টম স্টোরিসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:136
-msgid "All Custom Stories"
-msgstr "সকল কাস্টম স্টোরি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:139
-msgid "Edit Custom Stories"
-msgstr "কাস্টম স্টোরি সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:140
-msgid "Update Custom Stories"
-msgstr "কাস্টম স্টোরির সর্বশেষ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:141
-msgid "Add New Custom Stories"
-msgstr "নতুন কাস্টম স্টোরি সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:142
-msgid "New Custom Stories Name"
-msgstr "নতুন কাস্টম স্টোরির নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:174
-msgctxt "Post type general name"
-msgid "Special Issues"
-msgstr "বিশেষ সংখ্যাসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:175
-msgctxt "Post type singular name"
-msgid "Special Issue"
-msgstr "বিশেষ সংখ্যা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:176
-msgid "Search Special Issues"
-msgstr "বিশেষ সংখ্যা অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:177
-msgid "Popular Special Issues"
-msgstr "জনপ্রিয় বিশেষ সংখ্যাসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:178
-msgid "All Special Issues"
-msgstr "বিশেষ সংখ্যাসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:181
-msgid "Edit Special Issue"
-msgstr "বিশেষ সংখ্যা সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:182
-msgid "Update Special Issue"
-msgstr "বিশেষ সংখ্যার সর্বশেষ সংযুক্তি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:183
-msgid "Add New Special Issue"
-msgstr "নতুন বিশেষ সংখ্যা সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/post-type-formats.php:184
-msgid "New Special Issue Name"
-msgstr "নতুন বিশেষ সংখ্যার নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:7
-msgctxt "taxonomy general name"
-msgid "Entities"
-msgstr "তথ্য উপাদানসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:8
-msgctxt "taxonomy singular name"
-msgid "Entity"
-msgstr "তথ্য-উপাদান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:9
-msgid "Search Entities"
-msgstr "তথ্য-উপাদান অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:10
-msgid "Popular Entities"
-msgstr "জনপ্রিয় তথ্য-উপাদান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:11
-msgid "All Entities"
-msgstr "সকল তথ্য-উপাদান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:14
-msgid "Edit Entity"
-msgstr "তথ্য-উপাদান সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:15
-msgid "Update Entity"
-msgstr "তথ্য-উপাদানের সর্বশেষ সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:16
-msgid "Add New Entity"
-msgstr "নতুন তথ্য-উপাদান সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:17
-msgid "New Entity Name"
-msgstr "নতুন তথ্য-উপাদানের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:18
-msgid "Separate entities with commas"
-msgstr "তথ্য-উপাদানগুলোকে কমা (,) দ্বারা আলাদা করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:19
-msgid "Add or remove entities"
-msgstr "তথ্য উপাদান যোগ করুন অথবা সরিয়ে ফেলুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:20
-msgid "Choose from the most used entities"
-msgstr "সর্বাধিক ব্যবহৃত তথ্য-উপাদান থেকে নির্বাচন করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:21
-msgid "No entities found."
-msgstr "কোনো তথ্য-উপাদান পাওয়া যায়নি।"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:22
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-entity.php:40
 msgid "Entities"
 msgstr "তথ্য-উপাদানসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:6
-msgctxt "taxonomy general name"
-msgid "Locations"
-msgstr "স্থানসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:7
-msgctxt "taxonomy singular name"
+#: Mongabay-News-Wordpress-Theme/functions.php:275 Mongabay-News-Wordpress-Theme/search.php:22
 msgid "Location"
 msgstr "স্থান"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:8
-msgid "Search Locations"
-msgstr "জায়গা অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:9
-msgid "Popular Locations"
-msgstr "জনপ্রিয় স্থানসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:10
-msgid "All Locations"
-msgstr "সকল স্থান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:13
-msgid "Edit Location"
-msgstr "স্থান সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:14
-msgid "Update Location"
-msgstr "সর্বশেষ স্থান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:15
-msgid "Add New Location"
-msgstr "নতুন স্থান সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:16
-msgid "New Location Name"
-msgstr "নতুন স্থানের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:17
-msgid "Separate locations with commas"
-msgstr "স্থানগুলো কমা (,) দিয়ে আলাদা করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:18
-msgid "Add or remove locations"
-msgstr "স্থান যোগ করুন বা সরিয়ে ফেলুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:19
-msgid "Choose from the most used locations"
-msgstr " ব্যবহৃত স্থানগুলো থেকে নির্বাচন করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:20
-msgid "No locations found."
-msgstr "কোনো স্থান পাওয়া যায়নি।"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-location.php:21 Mongabay-News-Wordpress-Theme/search.php:22
-msgid "Location"
-msgstr "স্থান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:7
-msgctxt "taxonomy general name"
-msgid "Serials"
-msgstr "পর্বসমূহ"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:8
-msgctxt "taxonomy singular name"
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:36
 msgid "Serial"
 msgstr "পর্ব"
 
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:9
-msgid "Search Serials"
-msgstr "পর্ব অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:10
-msgid "Popular Serials"
-msgstr "জনপ্রিয় পর্ব"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:11
-msgid "All Serials"
-msgstr "সকল পর্ব"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:14
-msgid "Edit Serial"
-msgstr "পর্ব সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:15
-msgid "Update Serial"
-msgstr "পর্ব সম্পাদনার নতুন সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:16
-msgid "Add New Serial"
-msgstr "নতুন পর্ব যোগ করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:17
-msgid "New Serial Name"
-msgstr "নতুন পর্বের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:18
-msgid "Separate serials with commas"
-msgstr "পর্বগুলোকে কমা (,) দিয়ে আলাদা করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:19
-msgid "Add or remove serials"
-msgstr "পর্ব যোগ করুন অথবা সরিয়ে ফেলুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:20
-msgid "Choose from the most used serials"
-msgstr "সর্বাধিক ব্যবহৃত পর্বগুলো থেকে নির্বাচন করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:21
-msgid "No serials found."
-msgstr "কোনো পর্ব পাওয়া যায়নি।"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-serial.php:22
-msgid "Serial"
-msgstr "পর্ব"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:6
-msgctxt "taxonomy general name"
-msgid "Topics"
-msgstr "বিষয়াবলি"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:7
-msgctxt "taxonomy singular name"
+#: Mongabay-News-Wordpress-Theme/functions.php:274 Mongabay-News-Wordpress-Theme/search.php:16
 msgid "Topic"
 msgstr "বিষয়"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:8
-msgid "Search Topics"
-msgstr "বিষয় অনুসন্ধান"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:9
-msgid "Popular Topics"
-msgstr "জনপ্রিয় বিষয়"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:10
-msgid "All Topics"
-msgstr "সকল বিষয়"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:13
-msgid "Edit Topic"
-msgstr "বিষয় সম্পাদনা"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:14
-msgid "Update Topic"
-msgstr "বিষয় এর সর্বশেষ সংযোজন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:15
-msgid "Add New Topic"
-msgstr "নতুন বিষয় যোগ করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:16
-msgid "New Topic Name"
-msgstr "নতুন বিষয়ের নাম"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:17
-msgid "Separate topics with commas"
-msgstr "বিষয়গুলোকে কমা (,) দিয়ে আলাদা করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:18
-msgid "Add or remove topics"
-msgstr "বিষয় যোগ করুন অথবা সরিয়ে ফেলুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:19
-msgid "Choose from the most used topics"
-msgstr "সর্বাধিক ব্যবহৃত বিষয় থেকে নির্বাচন করুন"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:20
-msgid "No topics found."
-msgstr "কোনো বিষয় পাওয়া যায়নি।"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-topic.php:21
-msgid "Topic"
-msgstr "বিষয়"
-
-#: Mongabay-News-Wordpress-Theme/custom-code/thumbnailed-recent-posts.php:16
-msgid "Most Recent"
-msgstr "অতি সাম্প্রতিক"
 
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-specials.php:23
 msgid " News"
 msgstr "সংবাদ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14 Mongabay-News-Wordpress-Theme/header.php:76
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:672
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:72 Mongabay-News-Wordpress-Theme/header.php:78
+#: Mongabay-News-Wordpress-Theme/shorts-page.php:32 Mongabay-News-Wordpress-Theme/subscribe-page.php:66
 msgid "Subscribe"
 msgstr "সাবস্ক্রাইব"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14
+#: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
+#: Mongabay-News-Wordpress-Theme/single.php:57
 msgid "Free and open access to credible information"
 msgstr "বিশ্বস্ত তথ্যের জন্য উন্মুক্ত ও অবাধ প্রবেশাধিকার"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:18
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:74
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:74 Mongabay-News-Wordpress-Theme/shorts-page.php:35
 msgid "Stay informed with news and inspiration from nature’s frontline."
 msgstr "প্রকৃতি থেকে পাওয়া সংবাদ ও অনুপ্রেরণার সঙ্গে থাকুন।"
 
@@ -1101,137 +621,810 @@ msgstr "প্রকৃতি থেকে পাওয়া সংবাদ �
 msgid "News and Inspiration from Nature's Frontline."
 msgstr "প্রকৃতির উৎস হতে প্রাপ্ত সংবাদ ও অনুপ্রেরণা।"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:14
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:31
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61 Mongabay-News-Wordpress-Theme/podcasts-page.php:31
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:101
 msgid "We’re a nonprofit"
 msgstr "আমরা একটি অলাভজনক প্রতিষ্ঠান"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:18
-#: Mongabay-News-Wordpress-Theme/components/podcasts-page.php:34
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:63 Mongabay-News-Wordpress-Theme/podcasts-page.php:34
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:104
 msgid "Help us tell impactful stories of biodiversity loss, climate change, and more"
 msgstr "জৈববৈচিত্র্য হ্রাস, জলবায়ু পরিবর্তনসহ নানা বিষয়ে প্রভাব রাখতে পারা গল্প তুলে ধরতে আমাদের সহায়তা করুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
-#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:75
+#: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:75 Mongabay-News-Wordpress-Theme/shorts-page.php:38
 msgid "Newsletter"
 msgstr "নিউজলেটার"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:22
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:37 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:64
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:107
 msgid "Learn more"
 msgstr "আরো জানুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/featured-page.php:17
 msgid "In-depth feature stories reveal context and insight"
 msgstr "বিশ্লেষণমূলক ফিচারগুলো প্রেক্ষাপট ও অন্তর্দৃষ্টির নতুন দিগন্ত তুলে ধরে"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:15
 msgid "Listen to Nature with thought-provoking podcasts"
 msgstr "ভাবনার খোরাক জাগানো পডকাস্টে শুনুন প্রকৃতির গল্প"
 
 #: Mongabay-News-Wordpress-Theme/components/lib/banners/podcasts-banner.php:15
 msgid "Listen to Nature with thought-provoking <span class=\"icon icon-podcast\">podcasts</span>"
-msgstr ""
+msgstr "চিন্তা-জাগানো <span class=\"icon icon-podcast\">পডকাস্ট</span> শুনে প্রকৃতির কথা শুনুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/sliders/formats-slider.php:6
+#: Mongabay-News-Wordpress-Theme/videos-page.php:15
 msgid "Watch unique videos that cut through the noise"
 msgstr "দেখুন এমন ভিডিও, যা সবার ভিড়েও আলাদা"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/articles-page.php:35
 msgid "Read articles on topics such as"
 msgstr "এই বিষয়গুলো নিয়ে নিবন্ধ পড়ুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/featured-page.php:28
 msgid "Explore enterprising journalism about"
 msgstr "ঘুরে দেখুন অনুসন্ধানী সাংবাদিকতার দুনিয়া"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
-#: Mongabay-News-Wordpress-Theme/components/lib/podcasts-topics-section.php:36
+#: Mongabay-News-Wordpress-Theme/podcasts-page.php:18
 msgid "Explore podcasts about"
 msgstr "এই বিষয়গুলোর ওপর পডকাস্ট শুনুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:55
+#: Mongabay-News-Wordpress-Theme/videos-page.php:19
 msgid "Explore videos about topics like"
 msgstr "এই বিষয়ের উপর ভিডিও দেখুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/topics-section.php:65
+#: Mongabay-News-Wordpress-Theme/featured-page.php:23
 msgid "all stories"
 msgstr "সমস্ত প্রতিবেদন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:26
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
 msgid "Features"
 msgstr "ফিচারসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:27
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:67 Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:75 Mongabay-News-Wordpress-Theme/components/lib/utils.php:115
+#: Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "features"
 msgstr "ফিচারসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:31 Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "videos"
 msgstr "ভিডিওসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:35 Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:83 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "podcasts"
 msgstr "পডকাস্টসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:35 Mongabay-News-Wordpress-Theme/functions.php:251
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:87 Mongabay-News-Wordpress-Theme/functions.php:291
+#: Mongabay-News-Wordpress-Theme/functions.php:1219
 msgid "specials"
 msgstr "বিশেষ সংখ্যাসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:43 Mongabay-News-Wordpress-Theme/functions.php:251
-#: Mongabay-News-Wordpress-Theme/lib/components/banners/inspiration-banner.php:38
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/inspiration-banner.php:39
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:91 Mongabay-News-Wordpress-Theme/functions.php:291
 msgid "articles"
 msgstr "নিবন্ধ"
 
-#: Mongabay-News-Wordpress-Theme/functions.php:277
+#: Mongabay-News-Wordpress-Theme/functions.php:353 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:110
 msgid "story"
-msgstr "স্টোরি"
+msgid_plural "stories"
+msgstr[0] "স্টোরি"
+msgstr[1] "স্টোরি"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:46 Mongabay-News-Wordpress-Theme/functions.php:266
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:94
 msgid "Shorts"
 msgstr "শর্টস"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:47
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:63
+#: Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:57
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:95 Mongabay-News-Wordpress-Theme/components/lib/utils.php:111
+#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:24 Mongabay-News-Wordpress-Theme/custom-code/url-rewrites.php:22
+#: Mongabay-News-Wordpress-Theme/functions.php:1219
 msgid "shorts"
 msgstr "শর্টস"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:51
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:99
 msgid "about"
 msgstr "আমাদের সম্পর্কে"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:54
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:82
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:102 Mongabay-News-Wordpress-Theme/components/lib/utils.php:134
 msgid "Team"
 msgstr "টিম"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:55
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:83
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:103 Mongabay-News-Wordpress-Theme/components/lib/utils.php:135
 msgid "team"
 msgstr "টিম"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:59
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:107 Mongabay-News-Wordpress-Theme/components/lib/utils.php:139
 msgid "contact"
 msgstr "যোগাযোগ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:62
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:110
 msgid "Short News"
 msgstr "শর্ট নিউজ"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:71
+#: Mongabay-News-Wordpress-Theme/functions.php:164 Mongabay-News-Wordpress-Theme/functions.php:174
 msgid "list/"
 msgstr "তালিকা"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:74
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:126
 msgid "Explore All"
 msgstr "সব ঘুরে দেখুন"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:75
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:127
 msgid "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 msgstr "?s=&formats=post+custom_story+videos+podcasts+specials+short_article"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:79
-msgid "https://www.mongabay.com/about/"
-msgstr "https://www.mongabay.com/about/"
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:13
+msgid "News alerts"
+msgstr "সংবাদ সতর্কতা"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:17 Mongabay-News-Wordpress-Theme/functions.php:1562
+msgid "All News"
+msgstr "সব সংবাদ"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:18
+msgid "Filter alerts"
+msgstr "সতর্কতা ফিল্টার করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:26
+msgid "Filter by location"
+msgstr "স্থান অনুযায়ী ফিল্টার করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:28 Mongabay-News-Wordpress-Theme/functions.php:1567
+msgid "All locations"
+msgstr "সকল স্থান"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:32
+msgid "Filter by topic"
+msgstr "বিষয় অনুযায়ী ফিল্টার করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:34 Mongabay-News-Wordpress-Theme/functions.php:1568
+msgid "All topics"
+msgstr "সকল বিষয়"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:38
+msgid "Filter by format"
+msgstr "ফরম্যাট অনুযায়ী ফিল্টার করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:40 Mongabay-News-Wordpress-Theme/functions.php:1569
+msgid "All formats"
+msgstr "সকল ফরম্যাট"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:47 Mongabay-News-Wordpress-Theme/functions.php:1583
+msgid "Loading map and filters..."
+msgstr "মানচিত্র ও ফিল্টার লোড হচ্ছে..."
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:49
+msgid "Retry loading map and filters"
+msgstr "মানচিত্র ও ফিল্টার পুনরায় লোড করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+msgid "Previous articles"
+msgstr "পূর্ববর্তী নিবন্ধ"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+msgid "Next articles"
+msgstr "পরবর্তী নিবন্ধ"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+msgid "Loading alerts..."
+msgstr "সতর্কতা লোড হচ্ছে..."
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1586
+msgid "Load more alerts"
+msgstr "আরো সতর্কতা দেখুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+msgid "Map of news alerts"
+msgstr "সংবাদ সতর্কতার মানচিত্র"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+msgid "Close article"
+msgstr "নিবন্ধ বন্ধ করুন"
+
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1592
+msgid "Read full article"
+msgstr "পুরো নিবন্ধ পড়ুন"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:74 Mongabay-News-Wordpress-Theme/components/lib/utils.php:37
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:25
+msgid "Locations"
+msgstr "স্থানসমূহ"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:76 Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:32
+msgid "Loading terms..."
+msgstr "শর্ত লোড হচ্ছে..."
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:77
+msgid "No terms found for this taxonomy."
+msgstr "এই শ্রেণিবিন্যাসে কোনো শর্ত পাওয়া যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:78
+msgid "Could not load the taxonomy explorer. Please try again."
+msgstr "শ্রেণিবিন্যাস এক্সপ্লোরার লোড করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/components/functions.php:79
+msgid "Select a segment or a term to explore the hierarchy."
+msgstr "বিস্তারিত জানতে একটি অংশ বা একটি শর্ত নির্বাচন করুন।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+msgid "Cite article"
+msgstr "নিবন্ধ উদ্ধৃত করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:138
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:62
+msgid "Close player"
+msgstr "প্লেয়ার বন্ধ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:7
+msgid "Get the Mongabay App"
+msgstr "Mongabay অ্যাপ ডাউনলোড করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:8
+msgid "Personalise your news feed and follow the environmental topics and regions that matter most to you."
+msgstr "আপনার পছন্দের বিষয় এবং অঞ্চল অনুযায়ী নিউজ ফিড ব্যক্তিগত করুন।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/banner.php:30 Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:61
+#: Mongabay-News-Wordpress-Theme/single-podcasts.php:101
+msgid "Free and Open"
+msgstr "মুক্ত ও উন্মুক্ত"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:67 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:238
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:261 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:294
+msgid "You are not allowed to manage the mega menu."
+msgstr "আপনার এই মেগা মেনু পরিচালনা করার অনুমতি নেই।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:78 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:139
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:140
+msgid "Mega Menu"
+msgstr "মেগা মেনু"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:79
+msgid "Configure the menu structure, order, links, descriptions, and image cards. Nested items can be titles that group their sub-items into a column. All menu data is saved together in one WordPress setting."
+msgstr "মেনুর গঠন, ক্রম, লিংক, বিবরণ এবং ছবি কার্ড কনফিগার করুন। নেস্টেড আইটেমগুলোকে শিরোনাম হিসেবে ব্যবহার করে সংশ্লিষ্ট উপআইটেমগুলোকে একটি কলামে সাজানো যায়। মেনুর সব ডেটা একসঙ্গে একটি WordPress সেটিংসে সংরক্ষিত হয়।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:80
+msgid "Items can be nested up to 8 levels. The menu supports up to 150 items."
+msgstr "আইটেমগুলো সর্বোচ্চ ৮ স্তরে নেস্ট করা যায়। মেনুতে সর্বোচ্চ ১৫০টি আইটেম রাখা যাবে।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:82
+msgid "Mega menu saved."
+msgstr "মেগা মেনু সংরক্ষিত হয়েছে।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:85
+msgid "Mega menu imported."
+msgstr "মেগা মেনু ইমপোর্ট করা হয়েছে।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:91
+msgid "The uploaded file could not be read. Please choose a JSON file and try again."
+msgstr "আপলোড করা ফাইলটি পড়া যায়নি। অনুগ্রহ করে একটি JSON ফাইল বেছে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:92
+msgid "The uploaded file is too large. Mega menu imports must not exceed 1 MB."
+msgstr "আপলোড করা ফাইলটি খুব বড়। মেগা মেনু ইমপোর্টের আকার ১ MB-এর বেশি হতে পারবে না।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:93
+msgid "The uploaded file is not valid JSON."
+msgstr "আপলোড করা ফাইলটি বৈধ JSON নয়।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:94
+msgid "The uploaded file is not a supported mega menu export."
+msgstr "আপলোড করা ফাইলটি সমর্থিত মেগা মেনু এক্সপোর্ট নয়।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:98
+msgid "The mega menu could not be imported."
+msgstr "মেগা মেনু ইমপোর্ট করা যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:103
+msgid "Export or Import"
+msgstr "এক্সপোর্ট বা ইমপোর্ট"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:104
+msgid "Export the current menu as a JSON file or import a previously exported mega menu. Importing replaces the current menu."
+msgstr "বর্তমান মেনুটি JSON ফাইল হিসেবে এক্সপোর্ট করুন অথবা আগে এক্সপোর্ট করা মেগা মেনু ইমপোর্ট করুন। ইমপোর্ট করলে বর্তমান মেনু প্রতিস্থাপিত হবে।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:112
+msgid "Export Mega Menu"
+msgstr "মেগা মেনু এক্সপোর্ট করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:116
+msgid "Mega menu JSON file"
+msgstr "মেগা মেনু JSON ফাইল"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:119
+msgid "Import Mega Menu"
+msgstr "মেগা মেনু ইমপোর্ট করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:127
+msgid "Add top-level item"
+msgstr "সর্বোচ্চ স্তরের আইটেম যোগ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:128
+msgid "Save Mega Menu"
+msgstr "মেগা মেনু সংরক্ষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:130
+msgid "The component is displayed wherever the theme calls mongabay_mega_menu();."
+msgstr "থিম mongabay_mega_menu(); ফাংশন কল করলে কম্পোনেন্টটি সেখানে প্রদর্শিত হবে।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:174
+msgid "New menu item"
+msgstr "নতুন মেনু আইটেম"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:175
+msgid "Collapse"
+msgstr "সংকুচিত করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:175
+msgid "Expand"
+msgstr "প্রসারিত করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:180
+msgid "Label"
+msgstr "লেবেল"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:184
+msgid "Title only (plain text; groups sub-items into a column)"
+msgstr "শিরোনাম মাত্র (সরল পাঠ্য; উপ-আইটেমগুলোকে একটি কলামে গোষ্ঠীবদ্ধ করে)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:188
+msgid "URL"
+msgstr "URL"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:191
+msgid "Description"
+msgstr "বিবরণ"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:195
+msgid "Cover image (optional; displays this item as a feature card)"
+msgstr "কভার ছবি (ঐচ্ছিক; এই আইটেমটি ফিচার কার্ড হিসেবে প্রদর্শিত হবে)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Select a cover image"
+msgstr "কভার ছবি নির্বাচন করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Use this image"
+msgstr "এই ছবি ব্যবহার করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:198
+msgid "Choose from Media Library"
+msgstr "মিডিয়া লাইব্রারি থেকে বেছে নিন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:199
+msgid "Remove image"
+msgstr "ছবি মুছে দিন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:204
+msgid "Image grid span (columns, 1-12)"
+msgstr "ছবির গ্রিড বিস্তার (কলাম, ১-১২)"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:211
+msgid "Image grid row"
+msgstr "ছবির গ্রিড সারি"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:213
+msgid "Auto"
+msgstr "স্বয়ংক্রিয়"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:221
+msgid "Add sub-item"
+msgstr "উপ-আইটেম যোগ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:222
+msgid "Duplicate item"
+msgstr "আইটেম ডুপ্লিকেট করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:223
+msgid "Move item up"
+msgstr "আইটেম উপরে সরান"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:224
+msgid "Move item down"
+msgstr "আইটেম নিচে সরান"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:225
+msgid "Remove item"
+msgstr "আইটেম মুছে দিন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:279
+msgid "The mega menu could not be exported."
+msgstr "মেগা মেনু এক্সপোর্ট করা যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:547
+msgid "Explore menu"
+msgstr "মেনু অন্বেষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:632
+msgid "Main menu"
+msgstr "প্রধান মেনু"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:635
+msgid "Open menu"
+msgstr "মেনু খুলুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:635
+msgid "Close menu"
+msgstr "মেনু বন্ধ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:665 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:677
+msgid "Settings"
+msgstr "সেটিংস"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:668
+msgid "Search"
+msgstr "অনুসন্ধান"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:680 Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:681
+msgid "Theme"
+msgstr "থিম"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:682
+msgid "Light"
+msgstr "আলো"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:683
+msgid "Dark"
+msgstr "অন্ধকার"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:684
+msgid "System"
+msgstr "সিস্টেম"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:688
+msgid "Accessibility"
+msgstr "অ্যাক্সেসিবিলিটি"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:689
+msgid "Accessibility declaration"
+msgstr "অ্যাক্সেসিবিলিটি ঘোষণা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:690
+msgid "Monochrome"
+msgstr "একরঙা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:691
+msgid "Mute media"
+msgstr "মিডিয়া নিঃশব্দ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:692
+msgid "Enlarge buttons"
+msgstr "বাটন বড় করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:695
+msgid "Language"
+msgstr "ভাষা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:23
+msgid "Latest short audio"
+msgstr "সর্বশেষ শর্ট অডিও"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:24
+msgid "All short audios"
+msgstr "সব শর্ট অডিও"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:36
+msgid "AI Voice Narration"
+msgstr "AI ভয়েস বর্ণনা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:24 Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:29
+msgid "Latest short videos"
+msgstr "সর্বশেষ শর্ট ভিডিও"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:25 Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:73
+msgid "All short videos"
+msgstr "সব শর্ট ভিডিও"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:55 Mongabay-News-Wordpress-Theme/functions.php:1347
+msgid "ago"
+msgstr "আগে"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-videos-latest.php:68 Mongabay-News-Wordpress-Theme/functions.php:1225
+msgid "Loading..."
+msgstr "লোড হচ্ছে..."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:119 Mongabay-News-Wordpress-Theme/components/lib/utils.php:123
+msgid "list/all"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:131
+msgid "https://mongabay.org/about/"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:143
+msgid "impacts"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:147
+msgid "submissions"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:151
+msgid "terms"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:155
+msgid "https://mongabay.org/donate"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:158
+msgid "Editorial standards"
+msgstr "সম্পাদনা নীতিমালা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:159
+msgid "https://mongabay.org/about/editorial-standards/"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:162
+msgid "Explore"
+msgstr "অন্বেষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/utils.php:163
+msgid "explore"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/custom-code/graphql.php:45 Mongabay-News-Wordpress-Theme/custom-code/graphql.php:56
+msgid "Whether this term uses the ocean color scheme."
+msgstr "এই শর্তটি মহাসাগর রঙের স্কিম ব্যবহার করে কি না।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/meta.php:140
+msgid "Mongabay seeks to raise interest in and appreciation of wild lands and wildlife, while examining the impact of emerging trends in climate, technology, economics,and finance on conservation and development."
+msgstr "মঙ্গাবে বন্য ভূমি ও বন্যপ্রাণির প্রতি আগ্রহ ও প্রশংসা বাড়াতে চায়, পাশাপাশি জলবায়ু, প্রযুক্তি, অর্থনীতি ও অর্থায়নের উদীয়মান ধারা সংরক্ষণ ও উন্নয়নের উপর যে প্রভাব ফেলছে তা পরীক্ষা করে।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:23
+msgid "Mapbox is unavailable. Check the map token and try again."
+msgstr "Mapbox পাওয়া যাচ্ছে না। মানচিত্র টোকেন পরীক্ষা করে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:24
+msgid "Search for a place"
+msgstr "একটি স্থান অনুসন্ধান করুন"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:25
+msgid "Search alert location"
+msgstr "সতর্কতার স্থান অনুসন্ধান করুন"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:26
+msgid "No places found."
+msgstr "কোনো স্থান পাওয়া যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:27
+msgid "Choose a Mapbox style"
+msgstr "একটি Mapbox স্টাইল বেছে নিন"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:28
+msgid "Mapbox styles could not be loaded. You can still enter the style URL manually."
+msgstr "Mapbox স্টাইল লোড করা যায়নি। আপনি এখনো স্টাইলের URL ম্যানুয়ালি লিখতে পারেন।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:38
+msgid "You are not allowed to view Mapbox styles."
+msgstr "আপনার Mapbox স্টাইল দেখার অনুমতি নেই।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:46
+msgid "A server-side Mapbox secret token with styles:list scope must be configured as MAPBOX_STYLES_TOKEN."
+msgstr "styles:list স্কোপযুক্ত সার্ভার-সাইড Mapbox সিক্রেট টোকেন MAPBOX_STYLES_TOKEN হিসেবে কনফিগার করতে হবে।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:59
+msgid "Could not connect to the Mapbox Styles API."
+msgstr "Mapbox Styles API-তে সংযোগ করা যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:65
+msgid "Mapbox rejected the styles token. Check that the server-side token is valid."
+msgstr "Mapbox এই স্টাইল টোকেনটি প্রত্যাখ্যান করেছে। সার্ভার-সাইড টোকেনটি বৈধ কি না পরীক্ষা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:67
+msgid "Mapbox denied access. The server-side token needs styles:list scope and access to the mongabay account."
+msgstr "Mapbox অ্যাক্সেস প্রত্যাখ্যান করেছে। সার্ভার-সাইড টোকেনের styles:list স্কোপ এবং mongabay অ্যাকাউন্টে অ্যাক্সেস থাকতে হবে।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:69
+msgid "Mapbox rate-limited the styles request. Try again later."
+msgstr "Mapbox স্টাইলের অনুরোধে রেট সীমা আরোপ করেছে। পরে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:71
+msgid "Mapbox Styles API returned HTTP %d."
+msgstr "Mapbox Styles API HTTP %d ফেরত দিয়েছে।"
+
+#: Mongabay-News-Wordpress-Theme/custom-code/taxonomy-shorts-format.php:80
+msgid "Mapbox returned an invalid styles response."
+msgstr "Mapbox একটি অবৈধ স্টাইল রেসপন্স দিয়েছে।"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:65
+msgid "BlueSky"
+msgstr "ব্লুস্কাই"
+
+#: Mongabay-News-Wordpress-Theme/footer.php:69
+msgid "Android App"
+msgstr "অ্যান্ড্রয়েড অ্যাপ"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+msgid "Congo Basin"
+msgstr "কঙ্গো অববাহিকা"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:267 Mongabay-News-Wordpress-Theme/functions.php:342
+msgid "congo-basin"
+msgstr ""
+
+#: Mongabay-News-Wordpress-Theme/functions.php:276
+msgid "Add a topic or location"
+msgstr "বিষয় বা স্থান যোগ করুন"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:277 Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:89
+msgid "Remove %s filter"
+msgstr "%s ফিল্টার মুছে দিন"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:278
+msgid "No matching topics or locations found."
+msgstr "মিলে যাওয়া কোনো বিষয় বা স্থান পাওয়া যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:279
+msgid "Could not load suggestions. Please try again."
+msgstr "পরামর্শ লোড করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
+msgid "Shorts: Audio"
+msgstr "শর্টস: অডিও"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:324 Mongabay-News-Wordpress-Theme/functions.php:1574
+msgid "Shorts: Video"
+msgstr "শর্টস: ভিডিও"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:325 Mongabay-News-Wordpress-Theme/functions.php:1575
+msgid "Shorts: Content"
+msgstr "শর্টস: বিষয়বস্তু"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1561
+msgid "All Alerts"
+msgstr "সকল সতর্কতা"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1564
+msgid "%s News"
+msgstr "%s সংবাদ"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1566
+msgid "%1$s and %2$s News"
+msgstr "%1$s ও %2$s সংবাদ"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1580
+msgid "alerts"
+msgstr "সতর্কতা"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1582
+msgid "Alerts %1$s/%2$s"
+msgstr "সতর্কতা %1$s/%2$s"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1584
+msgid "Could not load all map markers and filters."
+msgstr "সব মানচিত্র মার্কার এবং ফিল্টার লোড করা যায়নি।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1585
+msgid "No alerts in this batch. Load more to continue."
+msgstr "এই ব্যাচে কোনো সতর্কতা নেই। চালিয়ে যেতে আরো লোড করুন।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1587
+msgid "Retry loading alerts"
+msgstr "সতর্কতা পুনরায় লোড করুন"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1588
+msgid "No alerts found"
+msgstr "কোনো সতর্কতা পাওয়া যায়নি"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1589
+msgid "Alerts could not be loaded. Please try again later."
+msgstr "সতর্কতা লোড করা যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1590
+msgid "Additional alerts were omitted."
+msgstr "অতিরিক্ত সতর্কতা বাদ দেওয়া হয়েছে।"
+
+#: Mongabay-News-Wordpress-Theme/functions.php:1591
+msgid "The map is unavailable."
+msgstr "মানচিত্রটি অনুপলব্ধ।"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:15
+msgid "Select the newsletters you’re interested in and subscribe or follow us on social media."
+msgstr "আপনার পছন্দের নিউজলেটার বেছে সাবস্ক্রাইব করুন বা সামাজিক যোগাযোগমাধ্যমে আমাদের অনুসরণ করুন।"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:20
+msgid "First name *"
+msgstr "প্রথম নাম *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:21
+msgid "Last name *"
+msgstr "শেষ নাম *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:23
+msgid "Company / Organization / Institution"
+msgstr "কোম্পানি / সংস্থা / প্রতিষ্ঠান"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:24
+msgid "Type e-mail address *"
+msgstr "ই-মেইল ঠিকানা লিখুন *"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:26
+msgid "Marketing permissions"
+msgstr "মার্কেটিং অনুমতি"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:31
+msgid "Email newsletters"
+msgstr "ইমেইল নিউজলেটার"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:35
+msgid "Direct mail"
+msgstr "ডাইরেক্ট মেইল"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:39
+msgid "Customized online advertising"
+msgstr "নিজস্বকৃত অনলাইন বিজ্ঞাপন"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:46
+msgid "Next step"
+msgstr "পরবর্তী ধাপ"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:55
+msgid "Get all newsletters"
+msgstr "সব নিউজলেটার পান"
+
+#: Mongabay-News-Wordpress-Theme/subscribe-page.php:65
+msgid "Previous step"
+msgstr "পূর্ববর্তী ধাপ"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:20
+msgid "Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts."
+msgstr "আমাদের স্থান ও বিষয়গুলো অন্বেষণ করুন। বিস্তারিত দেখতে নিচের একটি অংশ বা শর্ত নির্বাচন করুন এবং আগের স্তরে ফিরে যেতে ব্রেডক্রাম্ব ব্যবহার করুন। প্রতিটি শেষ স্তরের শর্তের গুরুত্ব সমান; অংশের আকার নিবন্ধের সংখ্যাকে নির্দেশ করে না।"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:23
+msgid "Explore by"
+msgstr "এর মাধ্যমে অন্বেষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:33
+msgid "Retry"
+msgstr "আবার চেষ্টা করুন"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:36
+msgid "Taxonomy breadcrumb"
+msgstr "শ্রেণিবিন্যাসের ব্রেডক্রাম্ব"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:40
+msgid "Taxonomy sunburst chart. The same terms are available as buttons alongside the chart."
+msgstr "শ্রেণিবিন্যাসের সানবার্স্ট চার্ট। চার্টের পাশাপাশি থাকা বাটনেও একই শর্তগুলো পাওয়া যাবে।"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:43
+msgid "View articles"
+msgstr "নিবন্ধ দেখুন"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:44
+msgid "Explore terms"
+msgstr "শর্ত অন্বেষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:46
+msgid "This term has no narrower terms. Use the article link to explore its coverage."
+msgstr "এই শর্তের আর কোনো নিম্নস্তরের শর্ত নেই। এর সংবাদ কভারেজ দেখতে নিবন্ধ লিংক ব্যবহার করুন।"
+
+#: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:50
+msgid "Please enable JavaScript to explore locations and topics."
+msgstr "স্থান ও বিষয় অন্বেষণ করতে JavaScript চালু করুন।"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:77
+msgid "Latest news"
+msgstr "সাম্প্রতিক সংবাদ"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:82
+msgid "Change %s filter"
+msgstr "%s ফিল্টার পরিবর্তন করুন"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:88
+msgid "Search to replace %s"
+msgstr "%s প্রতিস্থাপন করতে অনুসন্ধান করুন"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:100
+msgid "Add a topic or location filter"
+msgstr "বিষয় বা স্থানের ফিল্টার যোগ করুন"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:109
+msgid "RSS"
+msgstr "RSS"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:163
+msgid "Previous stories"
+msgstr "পূর্ববর্তী স্টোরি"
+
+#: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
+msgid "Explore more"
+msgstr "আরো অন্বেষণ করুন"
