@@ -1,4 +1,11 @@
 <?php
+function mongabay_short_is_ai_generated(int $post_id): bool
+{
+  $value = get_post_meta($post_id, 'ai_generated', true);
+
+  return in_array(strtolower(trim((string) $value)), ['1', 'yes', 'true', 'on'], true);
+}
+
 function mongabay_featured_posts_query(array $args): WP_Query
 {
   $query = new WP_Query();

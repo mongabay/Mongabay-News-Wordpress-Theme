@@ -7,12 +7,14 @@ jQuery(document).ready(function ($) {
     "article-link": "#pods-form-ui-pods-meta-article-link",
     "video-link": "#pods-form-ui-pods-meta-video-link",
     "audio-link": "#pods-form-ui-pods-meta-audio-link",
+    // Yes/no fields render as a checkbox/select or as suffixed radios.
+    "ai-generated": '#pods-form-ui-pods-meta-ai-generated, [id^="pods-form-ui-pods-meta-ai-generated-"], [name="pods_meta_ai_generated"]',
   };
 
   const visibilityMap = {
     CONTENT: ["article-link"],
     VIDEO: ["video-link"],
-    AUDIO: ["audio-link"],
+    AUDIO: ["audio-link", "ai-generated"],
   };
 
 

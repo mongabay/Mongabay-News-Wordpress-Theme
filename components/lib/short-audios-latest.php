@@ -32,9 +32,11 @@ function short_audios_latest()
           <div class="article--container shorts-audio-card rounded">
             <div class="shorts-audio-top">
               <div class="shorts-audio-info">
-                <div class="shorts-audio-label">
-                  <span>&#10022;</span> <?php _e('AI Voice Narration', 'mongabay'); ?>
-                </div>
+                <?php if (mongabay_short_is_ai_generated($id)) { ?>
+                  <div class="shorts-audio-label">
+                    <span>&#10022;</span> <?php _e('AI Voice Narration', 'mongabay'); ?>
+                  </div>
+                <?php } ?>
                 <div class="title headline">
                   <h3><?php the_title(); ?></h3>
                 </div>

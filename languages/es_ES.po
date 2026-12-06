@@ -1233,3 +1233,7 @@ msgstr "https://www.mongabay.com/about/"
 #: Mongabay-News-Wordpress-Theme/functions.php:1112
 msgid "Loading..."
 msgstr "Cargando..."
+
+#: Mongabay-News-Wordpress-Theme/components/lib/short-audios-latest.php:37 Mongabay-News-Wordpress-Theme/components/lib/article/shorts-article-card.php:111
+msgid "AI Voice Narration"
+msgstr "Narración con voz de IA"
