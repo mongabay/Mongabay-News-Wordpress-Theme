@@ -1259,16 +1259,16 @@ msgid "Could not load suggestions. Please try again."
 msgstr "No se pudieron cargar las sugerencias. Inténtalo de nuevo."
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "En cortos: audio"
+msgid "Short Audio"
+msgstr "Audio corto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "En cortos: video"
+msgid "Short Video"
+msgstr "Video corto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "En cortos: contenido"
+msgid "Short Article"
+msgstr "Artículo corto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"
