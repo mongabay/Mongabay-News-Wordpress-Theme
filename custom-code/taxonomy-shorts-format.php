@@ -150,11 +150,19 @@ function mongabay_tax_register_shorts_format()
 }
 
 add_action('init', function () {
-  $terms = ['CONTENT', 'AUDIO', 'VIDEO'];
+  // Display names per fixed slug; slugs are stable identifiers used in queries/GraphQL.
+  $formats = array(
+    'content' => 'Article',
+    'audio'   => 'Audio',
+    'video'   => 'Video',
+  );
 
-  foreach ($terms as $term) {
-    if (!term_exists($term, 'shorts_format')) {
-      wp_insert_term($term, 'shorts_format');
+  foreach ($formats as $slug => $name) {
+    $term = get_term_by('slug', $slug, 'shorts_format');
+    if (!$term) {
+      wp_insert_term($name, 'shorts_format', array('slug' => $slug));
+    } elseif ($term->name !== $name) {
+      wp_update_term($term->term_id, 'shorts_format', array('name' => $name));
     }
   }
 });
@@ -197,6 +205,8 @@ add_action('admin_footer', function () {
       };
 
       const visibilityMap = {
+        ARTICLE: ["article-link"],
+        // Legacy term name kept for safety until the rename migration has run.
         CONTENT: ["article-link"],
         VIDEO: ["video-link"],
         AUDIO: ["audio-link", "ai-generated"],
