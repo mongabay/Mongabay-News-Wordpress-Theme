@@ -7,6 +7,7 @@
  *
  * CSV columns: url,latitude,longitude,Zoom level,Basemap (extra columns ignored).
  * Sets alert to 1 for each imported article.
+ * Matches short articles by URL slug, independently of domain and rewrite rules.
  * Existing values are overwritten; no articles are created.
  */
 
@@ -67,9 +68,11 @@ while (($row = fgetcsv($handle, 0, ',', '"', '')) !== false) {
     }
 
     $path = wp_parse_url($url, PHP_URL_PATH);
-    $post_id = is_string($path) && strpos($path, '/short-article/') === 0
-        ? url_to_postid(home_url($path))
-        : 0;
+    $post_id = 0;
+    if (is_string($path) && preg_match('#^/short-article/(?:[0-9]{4}/[0-9]{2}/)?([^/]+)/?$#', $path, $matches)) {
+        $post = get_page_by_path($matches[1], OBJECT, 'short-article');
+        $post_id = $post ? $post->ID : 0;
+    }
     if (!$post_id || get_post_type($post_id) !== 'short-article') {
         WP_CLI::warning("Row $row_number: short article not found: $url");
         $failed++;
