@@ -43,14 +43,45 @@
     let markerAdded = false;
     let searchTimeout;
     let coordinatesSyncTimeout;
+    let styleSyncTimeout;
     let requestNumber = 0;
     let syncingCoordinatesField = false;
+    const defaultMapStyle = "mapbox://styles/mapbox/streets-v12";
+    let currentMapStyle = defaultMapStyle;
 
     function findStyleField() {
       return (
         document.getElementById("pods-form-ui-pods-meta-styles-url") ||
         document.querySelector('[name="pods_meta[styles_url]"], [name="styles_url"]')
       );
+    }
+
+    function isMapboxStyleUrl(value) {
+      if (typeof value !== "string") return false;
+      const trimmed = value.trim();
+      return (
+        /^mapbox:\/\/styles\/\S+$/.test(trimmed) ||
+        /^https:\/\/api\.mapbox\.com\/styles\/v1\/\S+$/.test(trimmed)
+      );
+    }
+
+    function getSavedMapStyle() {
+      const styleField = findStyleField();
+      const value = styleField ? styleField.value.trim() : "";
+      return isMapboxStyleUrl(value) ? value : defaultMapStyle;
+    }
+
+    function syncMapStyleFromField() {
+      if (!map) return;
+      const style = getSavedMapStyle();
+      if (style === currentMapStyle) return;
+      currentMapStyle = style;
+      map.setStyle(style);
+    }
+
+    function scheduleStyleSync() {
+      window.clearTimeout(styleSyncTimeout);
+      styleSyncTimeout = window.setTimeout(syncMapStyleFromField, 400);
     }
 
     function setupStyleSelector(styleField) {
@@ -310,9 +341,10 @@
       window.mapboxgl.accessToken = config.mapboxToken;
       const savedCoordinates = parseCoordinates(coordinatesField.value);
       const savedZoom = Number.parseFloat((getLiveZoomField() || {}).value);
+      currentMapStyle = getSavedMapStyle();
       map = new window.mapboxgl.Map({
         container: mapContainer,
-        style: "mapbox://styles/mapbox/streets-v12",
+        style: currentMapStyle,
         center: savedCoordinates || [0, 15],
         zoom: Number.isFinite(savedZoom) && savedZoom >= 0 && savedZoom <= 22
           ? savedZoom
@@ -423,9 +455,11 @@
     });
     document.addEventListener("input", function (event) {
       if (event.target === getLiveCoordinatesField()) scheduleCoordinatesSync();
+      if (event.target === findStyleField()) scheduleStyleSync();
     });
     document.addEventListener("change", function (event) {
       if (event.target === getLiveCoordinatesField()) scheduleCoordinatesSync();
+      if (event.target === findStyleField()) scheduleStyleSync();
     });
     updateVisibility();
 

@@ -5,8 +5,10 @@
   const mobileViewport = window.matchMedia("(max-width: 768px)");
   const markerSourceId = "alerts-markers";
   const markerLayerId = "alerts-marker-circles";
+  const DEFAULT_MAP_STYLE = "mapbox://styles/mapbox/satellite-streets-v12";
 
   let map;
+  let currentMapStyle = DEFAULT_MAP_STYLE;
   let mapReady = false;
   let indexReady = false;
   let mapAlerts = [];
@@ -124,11 +126,44 @@
     ];
   }
 
+  function isMapboxStyleUrl(value) {
+    if (typeof value !== "string") return false;
+    const trimmed = value.trim();
+    return /^mapbox:\/\/styles\/\S+$/.test(trimmed) ||
+      /^https:\/\/api\.mapbox\.com\/styles\/v1\/\S+$/.test(trimmed);
+  }
+
+  function applyMapStyle(styleUrl) {
+    const nextStyle = isMapboxStyleUrl(styleUrl) ? styleUrl.trim() : DEFAULT_MAP_STYLE;
+    if (!map || nextStyle === currentMapStyle) return;
+    currentMapStyle = nextStyle;
+    map.setStyle(nextStyle);
+  }
+
+  function addMarkersLayer() {
+    if (map.getSource(markerSourceId)) return;
+    map.addSource(markerSourceId, {
+      type: "geojson",
+      data: { type: "FeatureCollection", features: [] },
+    });
+    map.addLayer({
+      id: markerLayerId,
+      type: "circle",
+      source: markerSourceId,
+      paint: {
+        "circle-color": getMarkerColorExpression(),
+        "circle-radius": ["case", ["==", ["get", "id"], selectedAlertId ?? -1], 12, 8],
+        "circle-stroke-color": getThemeColor("--theme-body-white", "#ffffff"),
+        "circle-stroke-width": 2,
+      },
+    });
+  }
+
   function initMap() {
     window.mapboxgl.accessToken = MAPBOX_TOKEN;
     map = new window.mapboxgl.Map({
       container: "alerts-globe",
-      style: "mapbox://styles/mapbox/satellite-streets-v12",
+      style: currentMapStyle,
       projection: "globe",
       center: [20, 20],
       zoom: 1.5,
@@ -147,24 +182,15 @@
         "space-color": "rgb(10, 15, 30)",
         "star-intensity": 0.6,
       });
+      // Re-add the markers after a per-alert style switch wipes sources and layers.
+      if (mapReady) {
+        addMarkersLayer();
+        renderMarkers();
+      }
     });
 
     map.on("load", function () {
-      map.addSource(markerSourceId, {
-        type: "geojson",
-        data: { type: "FeatureCollection", features: [] },
-      });
-      map.addLayer({
-        id: markerLayerId,
-        type: "circle",
-        source: markerSourceId,
-        paint: {
-          "circle-color": getMarkerColorExpression(),
-          "circle-radius": ["case", ["==", ["get", "id"], selectedAlertId ?? -1], 12, 8],
-          "circle-stroke-color": getThemeColor("--theme-body-white", "#ffffff"),
-          "circle-stroke-width": 2,
-        },
-      });
+      addMarkersLayer();
       map.on("click", markerLayerId, function (event) {
         if (!event.features?.length) return;
         const id = Number(event.features[0].properties.id);
@@ -446,6 +472,7 @@
     content.innerHTML = alert.excerpt || "";
 
     if (!dialog.open) dialog.showModal();
+    applyMapStyle(alert.mapBoxStyle);
     const coordinates = parseCoordinates(alert.alertMapCoordinates);
     if (coordinates && map) {
       map.flyTo({
@@ -479,6 +506,7 @@
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
     });
+    dialog.addEventListener("close", () => applyMapStyle(null));
   }
 
   function showMapMessage(message) {
@@ -516,7 +544,7 @@
       query AlertMapIndex($after: String) {
         shortArticles(first: 100, after: $after, where: { hasAlert: true, status: PUBLISH, orderby: { field: DATE, order: DESC } }) {
           nodes {
-            databaseId title uri date alertMapCoordinates alertMapZoom
+            databaseId title uri date alertMapCoordinates alertMapZoom mapBoxStyle
             topics { nodes { name slug } }
             locations { nodes { name slug } }
           }
