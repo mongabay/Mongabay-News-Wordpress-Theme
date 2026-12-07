@@ -6,6 +6,7 @@
  * Import:  wp eval-file wp-content/themes/YOUR_THEME/scripts/import-short-article-maps.php "/path/to/file.csv"
  *
  * CSV columns: url,latitude,longitude,Zoom level,Basemap (extra columns ignored).
+ * Sets alert to 1 for each imported article.
  * Existing values are overwritten; no articles are created.
  */
 
@@ -76,6 +77,7 @@ while (($row = fgetcsv($handle, 0, ',', '"', '')) !== false) {
     }
 
     $meta = array(
+        'alert' => 1,
         'alert_map_source' => 'mapbox',
         'alert_map_coordinates' => "$latitude, $longitude",
         'alert_map_zoom_level' => (float) $zoom,
