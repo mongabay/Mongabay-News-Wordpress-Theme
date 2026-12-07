@@ -12,6 +12,8 @@ jQuery(document).ready(function ($) {
   };
 
   const visibilityMap = {
+    ARTICLE: ["article-link"],
+    // Legacy term name kept for safety until the rename migration has run.
     CONTENT: ["article-link"],
     VIDEO: ["video-link"],
     AUDIO: ["audio-link", "ai-generated"],
