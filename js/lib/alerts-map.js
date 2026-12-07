@@ -257,6 +257,7 @@
       format === "all"
     );
     selectedAlertId = null;
+    applyMapStyle(null);
     renderMarkers();
     resetArticles();
   }
@@ -475,9 +476,10 @@
     applyMapStyle(alert.mapBoxStyle);
     const coordinates = parseCoordinates(alert.alertMapCoordinates);
     if (coordinates && map) {
+      const savedZoom = Number.parseFloat(alert.alertMapZoom);
       map.flyTo({
         center: coordinates,
-        zoom: alert.alertMapZoom ? Number.parseFloat(alert.alertMapZoom) : 4,
+        zoom: Number.isFinite(savedZoom) && savedZoom >= 0 && savedZoom <= 22 ? savedZoom : 4,
         duration: 1000,
       });
     }
