@@ -1259,16 +1259,16 @@ msgid "Could not load suggestions. Please try again."
 msgstr "পরামর্শ লোড করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "শর্টস: অডিও"
+msgid "Short Audio"
+msgstr "শর্ট অডিও"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "শর্টস: ভিডিও"
+msgid "Short Video"
+msgstr "শর্ট ভিডিও"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "শর্টস: বিষয়বস্তু"
+msgid "Short Article"
+msgstr "শর্ট আর্টিকেল"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"

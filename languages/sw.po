@@ -1263,16 +1263,16 @@ msgid "Could not load suggestions. Please try again."
 msgstr "Imeshindwa kupakia mapendekezo. Tafadhali jaribu tena."
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "Vipande vifupi: Sauti"
+msgid "Short Audio"
+msgstr "Sauti fupi"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "Vipande vifupi: Video"
+msgid "Short Video"
+msgstr "Video fupi"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "Vipande vifupi: Maudhui"
+msgid "Short Article"
+msgstr "Makala fupi"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"

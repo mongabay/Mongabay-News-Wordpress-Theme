@@ -1258,16 +1258,16 @@ msgid "Custom Story"
 msgstr "Artikel Custom"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "Video singkat: Audio"
+msgid "Short Audio"
+msgstr "Audio singkat"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "Video singkat: Video"
+msgid "Short Video"
+msgstr "Video singkat"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "Video singkat: Konten"
+msgid "Short Article"
+msgstr "Artikel singkat"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"

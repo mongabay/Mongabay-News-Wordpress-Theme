@@ -1263,16 +1263,16 @@ msgid "Could not load suggestions. Please try again."
 msgstr "सुझाव लोड नहीं हो सके। कृपया फिर कोशिश करें।"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "शॉर्ट्स: ऑडियो"
+msgid "Short Audio"
+msgstr "शॉर्ट ऑडियो"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "शॉर्ट्स: वीडियो"
+msgid "Short Video"
+msgstr "शॉर्ट वीडियो"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "शॉर्ट्स: कंटेंट"
+msgid "Short Article"
+msgstr "शॉर्ट आर्टिकल"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"

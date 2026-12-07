@@ -1251,16 +1251,16 @@ msgid "Custom Story"
 msgstr "Matéria personalizada"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:321 Mongabay-News-Wordpress-Theme/functions.php:1571
-msgid "Shorts: Audio"
-msgstr "Curtas: áudio"
+msgid "Short Audio"
+msgstr "Áudio curto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:322 Mongabay-News-Wordpress-Theme/functions.php:1572
-msgid "Shorts: Video"
-msgstr "Curtas: vídeo"
+msgid "Short Video"
+msgstr "Vídeo curto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:323 Mongabay-News-Wordpress-Theme/functions.php:1573
-msgid "Shorts: Content"
-msgstr "Curtas: conteúdo"
+msgid "Short Article"
+msgstr "Artigo curto"
 
 #: Mongabay-News-Wordpress-Theme/functions.php:1559
 msgid "All Alerts"
