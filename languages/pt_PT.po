@@ -1430,7 +1430,7 @@ msgstr "Sugira uma pauta"
 msgid "iOS App"
 msgstr "Aplicativo iOS"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529
 msgid "Republish our stories"
 msgstr "Republique nossas matérias"
 
@@ -1438,6 +1438,6 @@ msgstr "Republique nossas matérias"
 msgid "Editorial Standards"
 msgstr "Normas Editoriais"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532
 msgid "Annual Reports"
 msgstr "Relatórios anuais"
