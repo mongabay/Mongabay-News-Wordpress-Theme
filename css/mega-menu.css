@@ -492,7 +492,7 @@ a.mongabay-mega-menu__navbar-card:focus-visible {
 
 .dark-mode .mongabay-mega-menu__navbar-card {
   background: var(--theme-dark-green);
-  color: var(--theme-off-white);
+  color: var(--theme-off-white)!important;
 }
 
 .dark-mode .mongabay-mega-menu__navbar-languages a.is-current {
