@@ -1371,8 +1371,8 @@ msgid "Previous step"
 msgstr "Hatua iliyotangulia"
 
 #: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:20
-msgid "Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts."
-msgstr "Chunguza maeneo na mada zetu. Chagua sehemu au istilahi iliyo hapa chini ili kuchunguza kwa undani, na utumie viungo vya mfuatano kurejea nyuma. Kila istilahi ya mwisho ina uzito sawa; ukubwa wa sehemu hauwakilishi idadi ya makala."
+msgid "Explore the locations and topics included in Mongabay's journalism. Select a segment or a term in the chart below to explore details of Mongabay's taxonomy, and use the breadcrumbs to go back. Each term has equal weight so segment sizes do not represent article counts.\n\nSelect a segment or a term to explore the hierarchy of. Click the \"view articles\" button to see all the stories tagged to the topics and locations you're interested in."
+msgstr "Chunguza maeneo na mada zinazohusika katika uandishi wa Mongabay. Chagua sehemu au istilahi kwenye chati iliyo hapa chini ili kuchunguza maelezo ya uainishaji wa Mongabay, na utumie viungo vya mfuatano kurejea nyuma. Kila istilahi ina uzito sawa, hivyo ukubwa wa sehemu hauwakilishi idadi ya makala.\n\nChagua sehemu au istilahi ili kuchunguza mpangilio wa . Bofya kitufe cha \"tazama makala\" ili kuona habari zote zilizopewa lebo za mada na maeneo yanayokuvutia."
 
 #: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:23
 msgid "Explore by"

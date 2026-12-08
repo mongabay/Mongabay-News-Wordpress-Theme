@@ -1367,8 +1367,8 @@ msgid "Previous step"
 msgstr "পূর্ববর্তী ধাপ"
 
 #: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:20
-msgid "Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts."
-msgstr "আমাদের স্থান ও বিষয়গুলো অন্বেষণ করুন। বিস্তারিত দেখতে নিচের একটি অংশ বা শর্ত নির্বাচন করুন এবং আগের স্তরে ফিরে যেতে ব্রেডক্রাম্ব ব্যবহার করুন। প্রতিটি শেষ স্তরের শর্তের গুরুত্ব সমান; অংশের আকার নিবন্ধের সংখ্যাকে নির্দেশ করে না।"
+msgid "Explore the locations and topics included in Mongabay's journalism. Select a segment or a term in the chart below to explore details of Mongabay's taxonomy, and use the breadcrumbs to go back. Each term has equal weight so segment sizes do not represent article counts.\n\nSelect a segment or a term to explore the hierarchy of. Click the \"view articles\" button to see all the stories tagged to the topics and locations you're interested in."
+msgstr "মঙ্গাবের সাংবাদিকতায় অন্তর্ভুক্ত স্থান ও বিষয়গুলো অন্বেষণ করুন। মঙ্গাবের শ্রেণিবিন্যাসের বিস্তারিত দেখতে নিচের চার্টে একটি অংশ বা পরিভাষা নির্বাচন করুন এবং ফিরে যেতে ব্রেডক্রাম্ব ব্যবহার করুন। প্রতিটি পরিভাষার গুরুত্ব সমান, তাই অংশের আকার নিবন্ধের সংখ্যা নির্দেশ করে না।\n\nএর শ্রেণিবিন্যাস অন্বেষণ করতে একটি অংশ বা পরিভাষা নির্বাচন করুন। আপনার আগ্রহের বিষয় ও স্থানের সঙ্গে যুক্ত সব প্রতিবেদন দেখতে \"নিবন্ধ দেখুন\" বোতামে ক্লিক করুন।"
 
 #: Mongabay-News-Wordpress-Theme/taxonomy-explorer-page.php:23
 msgid "Explore by"
