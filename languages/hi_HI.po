@@ -1433,3 +1433,23 @@ msgstr "पिछली खबरें"
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
 msgid "Explore more"
 msgstr "और एक्सप्लोर करें"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519
+msgid "Pitch a story"
+msgstr "खबर का प्रस्ताव भेजें"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524
+msgid "iOS App"
+msgstr "आईओएस एप"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+msgid "Republish our stories"
+msgstr "हमारी खबरें दोबारा प्रकाशित करें"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530
+msgid "Editorial Standards"
+msgstr "संपादकीय मानक"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+msgid "Annual Reports"
+msgstr "वार्षिक रिपोर्ट"

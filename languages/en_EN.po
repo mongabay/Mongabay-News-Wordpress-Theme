@@ -606,7 +606,7 @@ msgstr " Noticias"
 #: Mongabay-News-Wordpress-Theme/components/lib/videos-latest.php:72 Mongabay-News-Wordpress-Theme/header.php:78
 #: Mongabay-News-Wordpress-Theme/shorts-page.php:32 Mongabay-News-Wordpress-Theme/subscribe-page.php:66
 msgid "Subscribe"
-msgstr "Suscríbete"
+msgstr "Subscribe"
 
 #: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
 #: Mongabay-News-Wordpress-Theme/single.php:57
@@ -1429,3 +1429,23 @@ msgstr "Previous stories"
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
 msgid "Explore more"
 msgstr "Explore more"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519
+msgid "Pitch a story"
+msgstr "Pitch a story"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524
+msgid "iOS App"
+msgstr "iOS App"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+msgid "Republish our stories"
+msgstr "Republish our stories"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530
+msgid "Editorial Standards"
+msgstr "Editorial Standards"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+msgid "Annual Reports"
+msgstr "Annual Reports"

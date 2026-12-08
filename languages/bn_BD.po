@@ -1429,3 +1429,23 @@ msgstr "পূর্ববর্তী স্টোরি"
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
 msgid "Explore more"
 msgstr "আরো অন্বেষণ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519
+msgid "Pitch a story"
+msgstr "প্রতিবেদনের প্রস্তাব পাঠান"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524
+msgid "iOS App"
+msgstr "আইওএস অ্যাপ"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+msgid "Republish our stories"
+msgstr "আমাদের প্রতিবেদন পুনঃপ্রকাশ করুন"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530
+msgid "Editorial Standards"
+msgstr "সম্পাদনা নীতিমালা"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+msgid "Annual Reports"
+msgstr "বার্ষিক প্রতিবেদন"
