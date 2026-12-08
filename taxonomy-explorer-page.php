@@ -17,7 +17,7 @@ get_header(); ?>
 <main class="taxonomy-explorer" id="taxonomy-explorer">
   <header class="taxonomy-explorer-header">
     <h1><?php the_title(); ?></h1>
-    <p id="taxonomy-explorer-instructions"><?php esc_html_e('Explore our locations and topics. Select a segment or a term below to drill down, and use the breadcrumbs to go back. Each leaf term has equal weight; segment sizes do not represent article counts.', 'mongabay'); ?></p>
+    <p id="taxonomy-explorer-instructions"><?php esc_html_e("Explore the locations and topics included in Mongabay's journalism. Select a segment or a term in the chart below to explore details of Mongabay's taxonomy, and use the breadcrumbs to go back. Each term has equal weight so segment sizes do not represent article counts.\n\nSelect a segment or a term to explore the hierarchy of. Click the \"view articles\" button to see all the stories tagged to the topics and locations you're interested in.", "mongabay"); ?></p>
     <?php if (!$taxonomy) : ?>
     <label class="taxonomy-explorer-switch">
       <span><?php esc_html_e('Explore by', 'mongabay'); ?></span>
