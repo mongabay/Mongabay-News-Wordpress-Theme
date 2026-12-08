@@ -1104,6 +1104,10 @@ ul.main-menu:not(.off-canvas) li a.active:before {
   overflow: hidden;
 }
 
+.dark-mode .shorts .article--container.shorts-audio-card {
+  background: var(--theme-pine-green-alpha);
+}
+
 .shorts .article--container.shorts-audio-card .shorts-audio-top {
   display: flex;
   flex-direction: row;

@@ -57,5 +57,5 @@ $banner = '
 </div>
 
 <?php app_banner(1); ?>
-<?php inspiration_banner(); ?>
+<?php // inspiration_banner(); ?>
 <?php get_footer(); ?>
