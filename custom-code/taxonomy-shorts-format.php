@@ -149,6 +149,19 @@ function mongabay_tax_register_shorts_format()
   register_taxonomy('shorts_format', array('short-article'), $args);
 }
 
+function mongabay_short_audio_template($template)
+{
+  if (is_singular('short-article') && has_term('audio', 'shorts_format', get_queried_object_id())) {
+    $audio_template = locate_template('templates/single-short-audio.php');
+    if ($audio_template) {
+      return $audio_template;
+    }
+  }
+
+  return $template;
+}
+add_filter('single_template', 'mongabay_short_audio_template');
+
 add_action('init', function () {
   // Display names per fixed slug; slugs are stable identifiers used in queries/GraphQL.
   $formats = array(
