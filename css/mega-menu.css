@@ -243,6 +243,15 @@
   text-decoration: none;
 }
 
+.dark-mode .mongabay-mega-menu__settings-card > a,
+.dark-mode .mongabay-mega-menu__settings-card > button,
+.dark-mode .mongabay-mega-menu__languages a,
+.dark-mode .mongabay-mega-menu__theme-options button,
+.dark-mode .mongabay-mega-menu__link-item > a,
+.dark-mode .mongabay-mega-menu__title-column h2 {
+  color: var(--theme-off-white);
+}
+
 .mongabay-mega-menu__settings-card > a:hover,
 .mongabay-mega-menu__languages a:hover {
   text-decoration: underline;

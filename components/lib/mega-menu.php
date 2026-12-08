@@ -503,7 +503,7 @@ function mongabay_mega_menu_render_panel_items($items)
 <?php
 }
 
-function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
+function mongabay_mega_menu_render_navbar_panel($items, $panel_id, $languages)
 {
   $donate_url = get_enabled_features('donate') ? get_donate_link() : get_subscribe_link_local(get_current_blog_id());
   $link_columns = array(
@@ -534,16 +534,6 @@ function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
     ),
   );
   $current_host = wp_parse_url(home_url('/'), PHP_URL_HOST);
-  $languages = array(
-    array('https://news.mongabay.com', 'news.mongabay.com', 'English'),
-    array('https://es.mongabay.com', 'es.mongabay.com', 'Español'),
-    array('https://fr.mongabay.com', 'fr.mongabay.com', 'Français'),
-    array('https://www.mongabay.co.id', 'www.mongabay.co.id', 'Bahasa Indonesia'),
-    array('https://india.mongabay.com', 'india.mongabay.com', 'India (English)'),
-    array('https://hindi.mongabay.com', 'hindi.mongabay.com', 'हिंदी'),
-    array('https://bengali.mongabay.com', 'bengali.mongabay.com', 'বাংলা'),
-    array('https://swahili.mongabay.com', 'swahili.mongabay.com', 'Swahili'),
-  );
 ?>
   <section class="mongabay-mega-menu__navbar-panel" id="<?php echo esc_attr($panel_id); ?>" aria-label="<?php esc_attr_e('Explore menu', 'mongabay'); ?>" hidden>
     <div class="mongabay-mega-menu__navbar-cards">
@@ -603,10 +593,10 @@ function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
     <div class="mongabay-mega-menu__navbar-languages">
       <span class="icon icon-globe" aria-hidden="true"></span>
       <ul>
-        <?php foreach ($languages as $language) :
-          $is_current_language = $current_host === $language[1];
+        <?php foreach ($languages as $host => $language) :
+          $is_current_language = $current_host === $host;
         ?>
-          <li><a href="<?php echo esc_url($language[0]); ?>"<?php echo $is_current_language ? ' class="is-current" aria-current="page"' : ''; ?>><?php echo esc_html($language[2]); ?></a></li>
+          <li><a href="<?php echo esc_url($language[0]); ?>"<?php echo $is_current_language ? ' class="is-current" aria-current="page"' : ''; ?>><?php echo esc_html($language[1]); ?></a></li>
         <?php endforeach; ?>
       </ul>
     </div>
@@ -616,6 +606,17 @@ function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
 
 function mongabay_mega_menu()
 {
+  $languages = array(
+    'news.mongabay.com' => array('https://news.mongabay.com', 'English'),
+    'india.mongabay.com' => array('https://india.mongabay.com', 'India (English)'),
+    'es.mongabay.com' => array('https://es.mongabay.com', 'Español'),
+    'hindi.mongabay.com' => array('https://hindi.mongabay.com', 'हिंदी'),
+    'fr.mongabay.com' => array('https://fr.mongabay.com', 'Français'),
+    'bengali.mongabay.com' => array('https://bengali.mongabay.com', 'বাংলা'),
+    'brasil.mongabay.com' => array('https://brasil.mongabay.com', 'Brasil (Portuguese)'),
+    'swahili.mongabay.com' => array('https://swahili.mongabay.com', 'Swahili'),
+    'www.mongabay.co.id' => array('https://www.mongabay.co.id', 'Bahasa Indonesia'),
+  );
   $items = get_option(MONGABAY_MEGA_MENU_OPTION, array());
   if (!is_array($items)) {
     $items = array();
@@ -697,17 +698,6 @@ function mongabay_mega_menu()
           <div class="mongabay-mega-menu__languages">
             <?php
             $current_host = wp_parse_url(home_url('/'), PHP_URL_HOST);
-            $languages = array(
-              'news.mongabay.com' => array('https://news.mongabay.com', 'English'),
-              'india.mongabay.com' => array('https://india.mongabay.com', 'India (English)'),
-              'es.mongabay.com' => array('https://es.mongabay.com', 'Español'),
-              'hindi.mongabay.com' => array('https://hindi.mongabay.com', 'हिंदी'),
-              'fr.mongabay.com' => array('https://fr.mongabay.com', 'Français'),
-              'bengali.mongabay.com' => array('https://bengali.mongabay.com', 'বাংলা'),
-              'brasil.mongabay.com' => array('https://brasil.mongabay.com', 'Brasil (Portuguese)'),
-              'swahili.mongabay.com' => array('https://swahili.mongabay.com', 'Swahili'),
-              'www.mongabay.co.id' => array('https://www.mongabay.co.id', 'Bahasa Indonesia'),
-            );
             foreach ($languages as $host => $language) :
               $is_current_language = $current_host === $host;
             ?>
@@ -720,7 +710,7 @@ function mongabay_mega_menu()
 
     <button type="button" id="theme-switch" class="mongabay-mega-menu__theme-switch" tabindex="-1" aria-hidden="true"></button>
 
-    <?php mongabay_mega_menu_render_navbar_panel($items, $menu_id . '-navbar-panel'); ?>
+    <?php mongabay_mega_menu_render_navbar_panel($items, $menu_id . '-navbar-panel', $languages); ?>
 
     <?php foreach ($items as $index => $item) : ?>
       <?php if (empty($item['children'])) continue; ?>
