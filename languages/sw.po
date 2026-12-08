@@ -1433,3 +1433,23 @@ msgstr "Makala yaliyotangulia"
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
 msgid "Explore more"
 msgstr "Chunguza zaidi"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519
+msgid "Pitch a story"
+msgstr "Pendekeza habari"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524
+msgid "iOS App"
+msgstr "Programu ya iOS"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+msgid "Republish our stories"
+msgstr "Chapisha upya habari zetu"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530
+msgid "Editorial Standards"
+msgstr "Viwango vya uhariri"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+msgid "Annual Reports"
+msgstr "Ripoti za mwaka"

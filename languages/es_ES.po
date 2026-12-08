@@ -1429,3 +1429,23 @@ msgstr "Historias anteriores"
 #: Mongabay-News-Wordpress-Theme/templates/taxonomy-custom.php:166
 msgid "Explore more"
 msgstr "Explorar más"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:519
+msgid "Pitch a story"
+msgstr "Propón una historia"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:524
+msgid "iOS App"
+msgstr "Aplicación para iOS"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+msgid "Republish our stories"
+msgstr "Republica nuestras historias"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:530
+msgid "Editorial Standards"
+msgstr "Normas editoriales"
+
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+msgid "Annual Reports"
+msgstr "Informes anuales"

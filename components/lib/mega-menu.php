@@ -509,27 +509,30 @@ function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
   $link_columns = array(
     array(
       array(get_menu_item('footerabout', 'url'), get_menu_item('footerabout', 'title')),
-      array(get_subscribe_link_local(get_current_blog_id()), __('Subscribe page', 'mongabay')),
-      array('https://www.mongabay.com/advertising', __('Advertising', 'mongabay')),
-      array('https://reforestation.app/', __('Reforestation App', 'mongabay')),
-    ),
-    array(
       array(home_url('/' . ltrim((string) get_menu_item('footerteam', 'slug'), '/')), get_menu_item('footerteam', 'title')),
-      array(home_url('/' . ltrim((string) get_menu_item('submissions', 'slug'), '/')), __('Submissions', 'mongabay')),
-      array('https://www.wildmadagascar.org/', __('Wild Madagascar', 'mongabay')),
-      array('https://www.planetaryhealthcheck.org/', __('Planetary Health Check', 'mongabay')),
-    ),
+      array('https://mongabay.org/about/impacts/', __('Impacts', 'mongabay')),
+      ),
     array(
-      array(home_url('/' . ltrim((string) get_menu_item('footercontact', 'slug'), '/')), get_menu_item('footercontact', 'title')),
-      array('https://www.mongabay.com/privacy', __('Privacy Policy', 'mongabay')),
-      array('https://kids.mongabay.com/', __('For Kids', 'mongabay')),
-      array('https://www.conservationeffectiveness.org/', __('Conservation Effectiveness', 'mongabay')),
-    ),
-    array(
-      array($donate_url, get_enabled_features('donate') ? __('Donate', 'mongabay') : __('Subscribe', 'mongabay')),
-      array('https://www.mongabay.com/terms', __('Terms of Use', 'mongabay')),
       array('https://mongabay.org/', __('Mongabay.org', 'mongabay')),
+      array(get_subscribe_link_local(get_current_blog_id()), __('Subscribe', 'mongabay')),
+      array($donate_url, get_enabled_features('donate') ? __('Donate', 'mongabay') : __('Subscribe', 'mongabay')),
+      array('https://mongabay.org/opportunities/pitch-mongabay-a-story/', __('Pitch a story', 'mongabay')),
+    ),
+    array(
+      array('https://news.mongabay.com/contact/', __('Contact', 'mongabay')),
+      array('https://play.google.com/store/apps/details?id=com.newsmongabay&hl=en ', __('Android App', 'mongabay')),
+      array('https://apps.apple.com/us/app/mongabay-environmental-news/id6802597016', __('iOS App', 'mongabay')),
       array('https://studio.mongabay.com/', __('Mongabay Data Studio', 'mongabay')),
+    ),
+    array(
+      array('https://news.mongabay.com/copyright/creative-commons/', __('Republish our stories', 'mongabay')),
+      array('https://kids.mongabay.com/', __('For Kids', 'mongabay')),
+      array('https://mongabay.org/about/editorial-standards/', __('Editorial Standards', 'mongabay')),
+      array('https://www.mongabay.com/terms', __('Terms of Use', 'mongabay')),
+    ),
+    array(
+      array('https://www.mongabay.com/accessibility', __('Accessibility', 'mongabay')),
+      array('https://mongabay.org/about/#section-5', __('Annual Reports', 'mongabay')),
     ),
   );
   $current_host = wp_parse_url(home_url('/'), PHP_URL_HOST);
