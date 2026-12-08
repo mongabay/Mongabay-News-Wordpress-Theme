@@ -511,28 +511,26 @@ function mongabay_mega_menu_render_navbar_panel($items, $panel_id)
       array(get_menu_item('footerabout', 'url'), get_menu_item('footerabout', 'title')),
       array(home_url('/' . ltrim((string) get_menu_item('footerteam', 'slug'), '/')), get_menu_item('footerteam', 'title')),
       array('https://mongabay.org/about/impacts/', __('Impacts', 'mongabay')),
+      array('https://mongabay.org/', __('Mongabay.org', 'mongabay')),
       ),
     array(
-      array('https://mongabay.org/', __('Mongabay.org', 'mongabay')),
       array(get_subscribe_link_local(get_current_blog_id()), __('Subscribe', 'mongabay')),
       array($donate_url, get_enabled_features('donate') ? __('Donate', 'mongabay') : __('Subscribe', 'mongabay')),
       array('https://mongabay.org/opportunities/pitch-mongabay-a-story/', __('Pitch a story', 'mongabay')),
+      array('https://news.mongabay.com/contact/', __('Contact', 'mongabay')),
     ),
     array(
-      array('https://news.mongabay.com/contact/', __('Contact', 'mongabay')),
       array('https://play.google.com/store/apps/details?id=com.newsmongabay&hl=en ', __('Android App', 'mongabay')),
       array('https://apps.apple.com/us/app/mongabay-environmental-news/id6802597016', __('iOS App', 'mongabay')),
       array('https://studio.mongabay.com/', __('Mongabay Data Studio', 'mongabay')),
+      array('https://kids.mongabay.com/', __('For Kids', 'mongabay')),
     ),
     array(
       array('https://news.mongabay.com/copyright/creative-commons/', __('Republish our stories', 'mongabay')),
-      array('https://kids.mongabay.com/', __('For Kids', 'mongabay')),
       array('https://mongabay.org/about/editorial-standards/', __('Editorial Standards', 'mongabay')),
       array('https://www.mongabay.com/terms', __('Terms of Use', 'mongabay')),
-    ),
-    array(
-      array('https://www.mongabay.com/accessibility', __('Accessibility', 'mongabay')),
       array('https://mongabay.org/about/#section-5', __('Annual Reports', 'mongabay')),
+      array('https://www.mongabay.com/accessibility', __('Accessibility', 'mongabay')),
     ),
   );
   $current_host = wp_parse_url(home_url('/'), PHP_URL_HOST);

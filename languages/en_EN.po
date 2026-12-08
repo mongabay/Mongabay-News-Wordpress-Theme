@@ -1438,7 +1438,7 @@ msgstr "Pitch a story"
 msgid "iOS App"
 msgstr "iOS App"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529
 msgid "Republish our stories"
 msgstr "Republish our stories"
 
@@ -1446,6 +1446,6 @@ msgstr "Republish our stories"
 msgid "Editorial Standards"
 msgstr "Editorial Standards"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532
 msgid "Annual Reports"
 msgstr "Annual Reports"

@@ -1442,7 +1442,7 @@ msgstr "Pendekeza habari"
 msgid "iOS App"
 msgstr "Programu ya iOS"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529
 msgid "Republish our stories"
 msgstr "Chapisha upya habari zetu"
 
@@ -1450,6 +1450,6 @@ msgstr "Chapisha upya habari zetu"
 msgid "Editorial Standards"
 msgstr "Viwango vya uhariri"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532
 msgid "Annual Reports"
 msgstr "Ripoti za mwaka"

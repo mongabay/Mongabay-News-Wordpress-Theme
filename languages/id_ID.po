@@ -1437,7 +1437,7 @@ msgstr "Ajukan ide liputan"
 msgid "iOS App"
 msgstr "Aplikasi iOS"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:528
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:529
 msgid "Republish our stories"
 msgstr "Terbitkan ulang artikel kami"
 
@@ -1445,6 +1445,6 @@ msgstr "Terbitkan ulang artikel kami"
 msgid "Editorial Standards"
 msgstr "Standar redaksi"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:535
+#: Mongabay-News-Wordpress-Theme/components/lib/mega-menu.php:532
 msgid "Annual Reports"
 msgstr "Laporan tahunan"
