@@ -506,7 +506,7 @@ a.mongabay-mega-menu__navbar-card:focus-visible {
 }
 
 .dark-mode .mongabay-mega-menu__navbar-card {
-  background: var(--theme-dark-green);
+  background: var(--theme-off-white-alpha);
   color: var(--theme-off-white)!important;
 }
 
