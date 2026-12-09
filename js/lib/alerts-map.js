@@ -24,6 +24,7 @@
   let articleRequest;
   let nearPageEnd = false;
   let nearPaneEnd = false;
+  let mobileFocusFrame = null;
 
   function buildQuery(location, topic) {
     const taxFilters = [];
@@ -49,6 +50,7 @@
             alertMapSource
             mapBoxStyle
             articleLink
+            byline { nodes { name } }
             featuredImage {
               node {
                 sourceUrl(size: MEDIUM)
@@ -206,6 +208,7 @@
 
       mapReady = true;
       renderMarkers();
+      focusVisibleMobileAlert();
     });
   }
 
@@ -289,6 +292,8 @@
   function createArticleCard(alert) {
     const card = document.createElement("div");
     card.classList.add("article--container", "pv--8");
+    card.dataset.alertId = String(alert.databaseId);
+    const byline = alert.byline?.nodes?.map((author) => author.name).filter(Boolean).join(", ") || "";
     const link = document.createElement("a");
     link.href = alert.articleLink || alert.uri || "#";
 
@@ -311,6 +316,12 @@
 
     const meta = document.createElement("div");
     meta.classList.add("post-meta", "pv--8");
+    if (byline) {
+      const author = document.createElement("span");
+      author.classList.add("byline");
+      author.textContent = byline;
+      meta.appendChild(author);
+    }
     const date = document.createElement("span");
     date.classList.add("date");
     date.textContent = formatDate(alert.date);
@@ -357,10 +368,19 @@
       topicLabel.textContent = getTermLabel(topic);
       cardMeta.appendChild(topicLabel);
     }
+    const authorDate = document.createElement("span");
+    authorDate.classList.add("alerts-card-author-date");
+    if (byline) {
+      const cardByline = document.createElement("span");
+      cardByline.classList.add("alerts-card-byline");
+      cardByline.textContent = byline;
+      authorDate.appendChild(cardByline);
+    }
     const cardDate = document.createElement("span");
     cardDate.classList.add("alerts-card-date");
     cardDate.textContent = formatDate(alert.date);
-    cardMeta.appendChild(cardDate);
+    authorDate.appendChild(cardDate);
+    cardMeta.appendChild(authorDate);
     inner.appendChild(cardMeta);
 
     const cardTitle = document.createElement("h3");
@@ -447,9 +467,43 @@
     return result.data.shortArticle;
   }
 
-  async function openArticle(alert) {
+  function focusAlertOnMap(alert) {
     selectedAlertId = alert.databaseId;
     renderMarkers();
+    applyMapStyle(alert.mapBoxStyle);
+    const coordinates = parseCoordinates(alert.alertMapCoordinates);
+    if (coordinates && map) {
+      const savedZoom = Number.parseFloat(alert.alertMapZoom);
+      map.flyTo({
+        center: coordinates,
+        zoom: Number.isFinite(savedZoom) && savedZoom >= 0 && savedZoom <= 22 ? savedZoom : 4,
+        duration: 1000,
+      });
+    }
+  }
+
+  function focusVisibleMobileAlert(force = false) {
+    if (!mobileViewport.matches || !mapReady || document.getElementById("alerts-article-dialog").open) return;
+    const grid = document.getElementById("alerts-article-grid");
+    const bounds = grid.getBoundingClientRect();
+    const center = (bounds.left + bounds.right) / 2;
+    let closestCard = null;
+    let closestDistance = Infinity;
+    grid.querySelectorAll(".article--container:not(.alerts-loading-card)").forEach((card) => {
+      const cardBounds = card.getBoundingClientRect();
+      const distance = Math.abs((cardBounds.left + cardBounds.right) / 2 - center);
+      if (distance < closestDistance) {
+        closestCard = card;
+        closestDistance = distance;
+      }
+    });
+    const alert = closestCard && filteredAlerts.find((item) => String(item.databaseId) === closestCard.dataset.alertId);
+    if (alert && (force || alert.databaseId !== selectedAlertId)) {
+      focusAlertOnMap(alert);
+    }
+  }
+
+  async function openArticle(alert) {
     const requestId = ++articleDetailsRequest;
 
     const dialog = document.getElementById("alerts-article-dialog");
@@ -473,16 +527,7 @@
     content.innerHTML = alert.excerpt || "";
 
     if (!dialog.open) dialog.showModal();
-    applyMapStyle(alert.mapBoxStyle);
-    const coordinates = parseCoordinates(alert.alertMapCoordinates);
-    if (coordinates && map) {
-      const savedZoom = Number.parseFloat(alert.alertMapZoom);
-      map.flyTo({
-        center: coordinates,
-        zoom: Number.isFinite(savedZoom) && savedZoom >= 0 && savedZoom <= 22 ? savedZoom : 4,
-        duration: 1000,
-      });
-    }
+    focusAlertOnMap(alert);
 
     try {
       const details = await fetchArticleDetails(alert.databaseId);
@@ -508,7 +553,13 @@
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
     });
-    dialog.addEventListener("close", () => applyMapStyle(null));
+    dialog.addEventListener("close", () => {
+      if (mobileViewport.matches) {
+        focusVisibleMobileAlert(true);
+      } else {
+        applyMapStyle(null);
+      }
+    });
   }
 
   function showMapMessage(message) {
@@ -702,6 +753,7 @@
         grid.removeAttribute("aria-busy");
         updateResultsStatus();
         updateSliderNavigation();
+        focusVisibleMobileAlert();
         loadMoreIfSliderCannotScroll(emptyBatch);
       }
     }
@@ -764,6 +816,7 @@
     const grid = document.getElementById("alerts-article-grid");
     const prevBtn = document.getElementById("alerts-slider-prev");
     const nextBtn = document.getElementById("alerts-slider-next");
+    let wasMobile = mobileViewport.matches;
 
     function scroll(direction) {
       const card = grid.querySelector(".article--container");
@@ -778,8 +831,26 @@
 
     prevBtn.addEventListener("click", () => scroll("prev"));
     nextBtn.addEventListener("click", () => scroll("next"));
-    grid.addEventListener("scroll", updateSliderNavigation);
-    window.addEventListener("resize", updateSliderNavigation);
+    grid.addEventListener("scroll", () => {
+      updateSliderNavigation();
+      if (mobileFocusFrame !== null) return;
+      mobileFocusFrame = window.requestAnimationFrame(() => {
+        mobileFocusFrame = null;
+        focusVisibleMobileAlert();
+      });
+    });
+    window.addEventListener("resize", () => {
+      updateSliderNavigation();
+      const changedViewport = wasMobile !== mobileViewport.matches;
+      wasMobile = mobileViewport.matches;
+      if (mobileViewport.matches) {
+        focusVisibleMobileAlert(changedViewport);
+      } else if (changedViewport && !document.getElementById("alerts-article-dialog").open) {
+        selectedAlertId = null;
+        applyMapStyle(null);
+        renderMarkers();
+      }
+    });
     updateSliderNavigation();
   }
 
