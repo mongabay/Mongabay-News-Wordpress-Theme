@@ -1,0 +1,702 @@
+term_id,name,taxonomy,term_count,,translation
+33948,30x30 conservation target,topic,104,,जैविक विविधता संरक्षणको ३०x३० लक्ष्य
+10174,Acoustic,topic,65,,ध्वनि सम्बन्धी
+2491,Activism,topic,1983,,अभियान
+3323,Adaptation,topic,90,,अनुकूलन
+3194,Adaptation To Climate Change,topic,716,,जलवायु परिवर्तन अनुकूलन
+35926,Aerosol Pollution,topic,14,,एरोसोल प्रदूषण
+3745,Afforestation,topic,79,,वृक्षारोपण
+5766,agribusiness,topic,432,,कृषि व्यवसाय
+2114,Agriculture,topic,3943,,कृषि
+3525,Agrochemicals,topic,111,,कृषि रसायन
+33877,Agroecology,topic,253,,कृषि क्षेत्रको पारिस्थितिक प्रणाली
+2300,Agroforestry,topic,404,,कृषि वन
+2914,Air Pollution,topic,588,,वायु प्रदूषण
+10867,algae,topic,25,,लेउ
+3500,Alternative Energy,topic,351,,वैकल्पिक ऊर्जा
+36545,Alternative proteins,topic,9,,वैकल्पिक प्रोटिन
+2217,Amphibians,topic,623,,उभयचर
+8374,Analysis,topic,95,,विश्लेषण
+2724,Ancient Civilizations,topic,49,,प्राचीन सभ्यता
+2324,Animal Behavior,topic,979,,वन्यजन्तुको आनीबानी
+2966,Animal Intelligence,topic,80,,वन्यजन्तु्को बुद्धिमत्ता
+2842,Animal Rights,topic,76,,पशु अधिकार
+9520,Animal Welfare,topic,158,,पशु कल्याण
+2204,Animals,topic,9602,,जनावरहरू
+10427,Anonymous Companies,topic,41,,बेनामी कम्पनीहरू
+2273,Antelope,topic,27,,मृग प्रजातिको वन्यजन्तु 
+2969,Anthropocene,topic,9,,एन्थ्रोपोसिन (मानव प्रवाभित युग)
+2958,Anthropology,topic,99,,मानवशास्त्र
+3260,Ants,topic,34,,कमिला
+2353,Apes,topic,751,,बाँदर प्रजाति
+2720,Aquaculture,topic,217,,मत्स्यपालन
+3252,Aquariums,topic,38,,मत्स्य्यालयहरू 
+3438,Arachnids,topic,32,,माकुरा वर्ग
+2723,Archeology,topic,60,,पुरातत्वशास्त्र
+10806,Artificial Intelligence,topic,176,,कृत्रिम बुद्धिमत्ता (एआई)
+3223,Arts,topic,82,,कलाहरू
+4113,Astroturfing,topic,5,,प्रायोजित जनसमर्थन अभियान
+2862,Avoided Deforestation,topic,597,,वन विनाश रोकथाम / वन फँडानी न्यूनीकरण
+3528,Baby Animals,topic,18,,जनावरका बच्चाहरू
+3192,Bacteria,topic,16,,ब्याक्टेरिया 
+4164,Baiji,topic,7,,बाइजी (याङ्त्से नदीको डल्फिन)
+9491,Bamboo,topic,12,,बाँस
+10573,Banking,topic,49,,बैंकिङ
+2347,Bats,topic,188,,चमेराहरू
+10700,Batteries,topic,34,,ब्याट्रीहरू
+2996,Bears,topic,121,,भालुहरू
+10182,Beef,topic,98,,गाई/गोरूको मासु
+3037,Bees,topic,99,,मौरीहरू
+2839,Beetles,topic,56,,खपटे किराहरू
+33937,Belt and Road Initiative,topic,5,,बेल्ट एन्ड रोड इनिसिएटिभ (बीआरआई)
+2296,Big Cats,topic,755,,ठूला बिराला प्रजातिहरू 
+9483,Bioacoustics,topic,132,,जैविक ध्वनिविज्ञान 
+3743,Biochar,topic,13,,बायोचार (जैविक कोइला)
+11567,Biocultural Diversity,topic,15,,जैविक सांस्कृतिक विविधता
+3299,Biodiesel,topic,142,,बायोडिजेल
+2218,Biodiversity,topic,9750,,जैविक विविधता
+34738,Biodiversity credits,topic,35,,जैविक विविधता संंरक्षण प्रमाणपत्र (बायोडाइभर्सिटी क्रेडिट)
+2941,Biodiversity Hotspots,topic,479,,जैविक विविधता प्रचुर रहेका स्थलहरू
+35861,Bioeconomy,topic,32,,जैविक स्रोतमा आधारित अर्थतन्त्र
+3022,Bioenergy,topic,351,,जैविक ऊर्जा
+2783,Biofuels,topic,392,,जैविक इन्धन
+3407,Biogeography,topic,18,,जैवभूगोल (वनस्पति तथा वन्यजन्तुको भौगोलिक वितरण
+2570,Biology,topic,105,,जीव विज्ञान
+3566,Bioluminescence,topic,7,,जीवको प्राकृतिक चमक
+3774,Biomimicry,topic,44,,प्रकृतिको अनुकरण
+2690,Birding,topic,75,,चरा अवलोकन
+2284,Birds,topic,1731,,चराहरू
+9655,Bison,topic,15,,बाइसन
+3331,Black Carbon,topic,12,,ब्ल्याक कार्बन (कालो धुवाँका सूक्ष्म कण)
+9362,Black Rhino,topic,40,,कालो गैँडा
+34279,Blockchain,topic,5,,ब्लकचेन
+3913,Blue Carbon,topic,41,,ब्लू कार्बन (समुद्र र तटीय क्षेत्रका पारिस्थितिक प्रणालीले सोसेर सञ्चित गर्ने कार्बन)
+34228,blue economy,topic,11,,समुद्री स्रोतमा आधारित अर्थतन्त्र
+2884,Bonobos,topic,50,,बोनोबोहरू (चिम्पान्जीहरूको एक प्रजाति)
+3195,Books,topic,188,,किताबहरू
+9114,boreal forests,topic,112,,बोरियल वन (उत्तरी गोलार्द्धका चिसा क्षेत्रमा पाइने शंकुधारी वन)
+3006,Botany,topic,192,,वनस्पति विज्ञान
+3806,Buddhism,topic,6,,बौद्धधर्म
+3753,Buffer Zones,topic,5,,मध्यवर्ती क्षेत्रहरू
+2250,Bushmeat,topic,298,,जङ्गली जनावारको मासु
+33833,Business,topic,942,,व्यापार
+2514,Butterflies,topic,66,,पुतलीहरू
+2361,Bycatch,topic,99,,माछा मार्दा संयोगवश पर्ने अन्य जलचर (बाइक्याच)
+2600,Cacao,topic,117,,कोकाओ 
+2316,Camera Trapping,topic,415,,क्यामेरा ट्र्यापिङ
+10484,cameras,topic,93,,क्यामेराहरू
+2788,Canals,topic,14,,नहरहरू
+3119,Canids,topic,44,,कुकुर प्रजातिहरू
+2548,Captive Breeding,topic,190,,नियन्त्रित प्रजनन्
+10889,carbon,topic,894,,कार्बन
+3050,Carbon Credits,topic,289,,कार्बन क्रेडिट
+2699,Carbon Dioxide,topic,695,,कार्बन डाइअक्साइड
+2391,Carbon Emissions,topic,1334,,कार्बन उत्सर्जन
+3880,Carbon Footprint,topic,79,,कार्बन पदचिन्ह (फुटप्रिन्ट)
+3532,Carbon Market,topic,424,,कार्बन बजार
+3531,Carbon Offsets,topic,393,,कार्बन अफसेट
+2392,Carbon Sequestration,topic,735,,कार्बन सञ्चिति
+2930,Carbon Tax,topic,26,,कार्बन कर
+2293,Carnivores,topic,497,,मांसहारी
+2295,Cats,topic,756,,बिरालाहरू
+2571,Cattle,topic,849,,चौपाया
+2937,Caves,topic,29,,ओढारहरू
+3272,Celebrities,topic,32,,सेलिब्रेटिज
+2228,Certification,topic,542,,प्रमाणीकरण
+2360,Cetaceans,topic,216,,जलीय स्तनधारी प्राणीहरू
+9115,charcoal,topic,84,,"गोल (काठ, दाउरा वा सुकेका जैविक पदार्थबाट बनेको कोइला)"
+3315,Charismatic Animals,topic,196,,आकर्षक वन्यजन्तु
+3000,Cheetahs,topic,44,,चिता
+3354,Chemicals,topic,186,,रसायन
+2354,Chimpanzees,topic,219,,चिपाञ्जी
+3356,Christianity,topic,15,,इसाइधर्म
+2991,Chytridiomycosis,topic,58,,उभयचरमा लाग्ने ढुसीरोग
+11558,Circular Economy,topic,59,,चक्रिय अर्थतन्त्र
+2848,Cities,topic,282,,सहरहरू
+2974,Citizen Science,topic,114,,नागरिक विज्ञान
+3641,Civil Disobedience,topic,21,,सविनय अवज्ञा
+3066,Clean Energy,topic,379,,हरित ऊर्जा
+10886,Climate,topic,808,,जलवायु
+2430,Climate Change,topic,6156,,जलवायु परिवर्तन
+3589,Climate Change Denial,topic,78,,जलवायु परिवर्तन नकार्ने प्रवृत्ति
+10365,climate finance,topic,800,,जलवायु वित्त
+11699,Climate Justice,topic,237,,जलवायु न्याय
+2919,Climate Science,topic,1202,,जलवायुु विज्ञान
+2520,Cloud Forests,topic,82,,हुस्सुले ढाकिने वन
+2980,Coal,topic,503,,कोइला
+3005,Coastal Ecosystems,topic,602,,समुद्री तटीय पारिस्थितिकिय प्रणाली
+35624,cobalt,topic,14,,कोबाल्ट
+10857,coca plantations,topic,27,,कोका खेती
+2577,Coffee,topic,87,,कफी
+33907,Colonialism,topic,22,,उपनिवेशवाद
+3282,Colonization,topic,26,,उपनिवेशीकरण (नयाँ बासस्थान विस्तार)
+3217,Colony Collapse Disorder,topic,12,,मौरीको गोलो रित्तिने समस्या
+36240,comic,topic,10,,कमिक
+2116,Commentary,topic,1241,,टिप्पणी
+35797,Commodity agriculture,topic,71,,व्यावसायिक वस्तु कृषि
+2802,Commodity Roundtables,topic,50,,कृषि वस्तु सरोकारवाला संवाद
+9103,Communication,topic,64,,सञ्चार
+2860,Community Development,topic,594,,समुदायिक विकास
+9513,Community Forests,topic,567,,सामुदायिक वनहरू
+2305,Community-based Conservation,topic,1279,,समुदायमा आधरित संरक्षण
+2543,Conflict,topic,1027,,द्वन्द्व
+2100,Conservation,topic,15581,,संरक्षण
+2253,Conservation Finance,topic,618,,संरक्षण वित्त
+34000,Conservation leadership,topic,147,,संरक्षण नेतृत्व
+2971,Conservation Philosophy,topic,120,,संरक्षण दर्शन
+11045,Conservation Solutions,topic,924,,संरक्षण समाधानहरू
+2542,Conservation Technology,topic,688,,संरक्षण प्रविधि
+2578,Consumer Action,topic,31,,उपभोक्ता सक्रियता
+2206,Consumption,topic,222,,उपभोग
+2714,Controversial,topic,551,,विवादमा पर्नु
+2833,Copper,topic,55,,तामा
+3487,Coral Bleaching,topic,154,,मुगाको विरञ्‍जन (कोरल सेतो हुने प्रक्रिया)
+2399,Coral Reefs,topic,730,,मुगाको चट्टान 
+2822,Corn,topic,56,,मकै
+11910,Coronavirus,topic,128,,कोराना भाइरस
+2583,Corporate Environmental Transgressors,topic,870,,वातावरणीय नियम उल्लंघन गर्ने कर्पोरेट संस्थाहरू
+10598,Corporate Social Responsibility,topic,537,,संस्थागत सामाजिक उत्तरदायित्व 
+3242,Corporations,topic,720,,निगमहरू (कर्पोरेसन)
+2584,Corruption,topic,763,,भ्रष्ट्राचार
+11909,COVID-19,topic,336,,कोभिड-१९
+2138,Crime,topic,1609,,अपराध
+36024,Critical Minerals,topic,117,,रणनीतिक खनिजहरू
+2249,Critically Endangered Species,topic,1272,,अति संकटापन्‍न प्रजातिहरू
+10421,Crops,topic,167,,बाली
+9579,Crowdsourcing,topic,5,,जनसहयोगबाट संकलन गरिएको तथ्याङ्क (क्राउडसोर्सिङ)
+2409,Cryptic Species,topic,67,,एउटै ठानिएका भिन्न प्रजातिहरू (क्रिप्टिक प्रजातिहरू)
+2910,Cryptozoology,topic,55,,रहस्यमय जीवहरूको अध्ययन (क्रिप्टोजुलोजी)
+2818,Culture,topic,1138,,संस्कार
+2757,Cute,topic,22,,मनमोहक
+2192,Dams,topic,754,,बाँध
+9630,data,topic,457,,तथ्याङ्क
+37454,Data centers,topic,11,,डेटा सेन्टर
+3486,Dead Zone,topic,35,,अक्सिजन नभएको क्षेत्र (जलचर बाँच्न नसक्ने क्षेत्र)
+3692,Debt-for-nature,topic,19,,संरक्षण सर्तमा वैदेशिक ऋण मिनाहा
+37360,Decarbonization,topic,2,,कार्बन न्यूनीकरण
+3339,Deep Sea,topic,212,,गहिरो समुद्र
+3910,Deep Sea Mining,topic,127,,समुद्री पिँधबाट खनिज उत्खनन् गर्नु
+3080,Defaunation,topic,30,,वन्यजन्तुको विनाश हुनु
+2099,Deforestation,topic,8067,,वन फडाँनी
+4059,Deforestation Alert System,topic,34,,वन विनाश पूर्व सूचना प्रणाली
+2663,Degraded Lands,topic,236,,क्षयीकरण भएको भूमि
+3043,Desertification,topic,52,,मरुभूमीकरण
+2993,Deserts,topic,87,,मरुभूमीहरू
+2231,Developing Countries,topic,128,,विकासोन्मुख देशहरू
+2711,Development,topic,764,,विकास 
+4142,Dinosaurs,topic,48,,डायनासोरहरू
+33876,Disability rights and inclusion,topic,6,,अपाङ्गता अधिकार र समावेशीकरण
+2460,Disasters,topic,538,,विपद्हरू
+2275,Diseases,topic,495,,रोगहरू
+3035,Divestment,topic,24,,लगानी फिर्ता
+2222,DNA,topic,151,,डीएनए
+2829,Dolphins,topic,156,,सोंसहरू (डल्फिनहरू)
+10451,Dredging,topic,22,,ड्रेजिङ (समुद्रको पिँध खन्ने कार्य )
+10422,Drinking Water,topic,152,,खानेपानी
+2134,Drivers Of Deforestation,topic,1214,,वन विनाशका कारणहरू
+2540,Drones,topic,126,,ड्रोनहरू
+2459,Drought,topic,575,,खडेरी (सुक्खा)
+3017,Drug Trade,topic,102,,लागूऔषध व्यापार
+2887,Dry Forests,topic,188,,सुक्खा वन
+3569,Dugong,topic,17,,एक प्रकारको समुद्री गाई (डुगोङ)
+3771,E-waste,topic,28,,विद्युतीय फोहोर
+10494,early warning,topic,19,,पूर्व सूचना
+3288,Earth Science,topic,645,,पृथ्वी विज्ञान
+3805,Earthquakes,topic,48,,भूकम्पहरू
+2709,Ebola,topic,21,,इबोला
+3007,Ecological Beauty,topic,121,,पारिस्थितिक सौन्दर्य
+2321,Ecology,topic,1100,,पारिस्थितिकी विज्ञान
+2710,Economics,topic,1011,,अर्थशास्त्र
+3425,Ecosystem Engineers,topic,53,,पारिस्थितिक प्रणालीको निर्माण गर्ने जीवहरू (बासस्थान निर्माण वा रूपान्तरण गर्ने जीवहरू )
+2335,Ecosystem Services,topic,672,,पारिस्थितिक सेवाहरू
+10447,Ecosystems,topic,2702,,पारिस्थितिक प्रणालीहरू
+2323,Ecotourism,topic,374,,पर्यापर्यटन
+2498,Education,topic,295,,शिक्षा
+3416,El Nino,topic,119,,एल निनो
+10075,Elasmobranchs,topic,131,,सार्क तथा रे प्रजातिका माछा
+3740,Electric Cars,topic,76,,विद्यु्तीय कारहरू
+2123,Elephants,topic,834,,हात्तीहरू
+3226,Emission Reduction,topic,197,,उत्सर्जन न्यूनीकरण
+3491,Encroachment,topic,31,,अतिक्रमण
+2173,Endangered Environmentalists,topic,292,,प्रकृति जोगाउँदा ज्यान जोखिममा परेका अभियान्ता वा वातावरणविद्हरू
+2248,Endangered Species,topic,5522,,संकटापन्न प्रजातिहरू
+10528,Endangered Species Act,topic,56,,संकटापन्न प्र्रजाति ऐन
+2135,Energy,topic,2188,,ऊर्जा
+3350,Energy Efficiency,topic,216,,ऊर्जा दक्षता
+37363,Energy Security,topic,9,,ऊर्जा सुरक्षा
+37364,Energy Transition,topic,37,,ऊर्जा रूपान्तरण
+2088,Environment,topic,24317,,वातावरण (पर्यावरण)
+2492,Environmental Heroes,topic,292,,वातावरणीय नायकहरू (प्रकृति संरक्षणमा असाधारण योगदान दिने व्यक्तिहरू)
+2775,Environmental Law,topic,3459,,वातावरणीय कानुन
+2810,Environmental Policy,topic,1420,,वातावरणीय नीति
+3650,Environmental Refugees,topic,43,,वातावरणीय शरणार्थीहरू (जलवायु विपद्ले विस्थापित भएका नागरिक )
+2649,Environmental Services,topic,368,,वातावरणीय सेवाहरू
+2987,Erosion,topic,66,,भू-क्षय
+10400,Estuaries,topic,25,,नदी र समुद्र मिसिने तटीय जलक्षेत्र
+2909,Ethanol,topic,118,,इथानोल
+3140,Ethics,topic,154,,नैतिकता
+10722,Ethnocide,topic,105,,जातीय संस्कृतिको विनाश
+37437,EUDR,topic,26,,युरोपेली संघको वन विनाश नियमन
+3321,Eutrophication,topic,12,,जलस्रोतमा पोषक तत्वको अत्याधिक वृद्धि
+2944,Evolution,topic,236,,उद्विकास
+2547,Ex-situ Conservation,topic,285,,पर-स्थानीय संरक्षण
+3141,Exploration,topic,33,,अन्वेषण
+2200,Extinction,topic,1543,,लोप (विलुप्त) हुनु
+35625,extractives,topic,90,,"खनिज,तेल तथा ग्यास निकाल्ने उद्योगहरू"
+3289,Extreme Weather,topic,745,,चरम मौसम
+3530,Extremophiles,topic,6,,चरम वातावरणमा बाँच्ने जीवहरू
+2311,Farming,topic,1038,,खेतीपाती
+37455,Fashion industry,topic,8,,फेसन उद्योग
+2774,Fellows,topic,254,,अध्येताहरू (फेलोहरू)
+3747,Fences,topic,21,,तारबार
+3312,Fertilizers,topic,65,,रासायनिक मल
+2772,Film,topic,87,,चलचित्र
+2405,Finance,topic,395,,वित्त
+2641,Fires,topic,1171,,डढेलो
+2267,Fish,topic,1944,,माछा
+2227,Fisheries,topic,1028,,मत्स्य उद्योग
+2230,Fishing,topic,1590,,माछा मार्नु
+9654,flagship species,topic,9,,फ्ल्यागसिप प्रजाति (प्रमुख सूचक प्रजाति)
+2112,Flooding,topic,425,,बाढी
+3271,Flowers,topic,57,,फूलहरू
+2301,Food,topic,1009,,खाना
+5877,Food Industry,topic,340,,खाद्य उद्योग
+3142,Food Prices,topic,61,,खाद्य मूल्य
+9479,food security,topic,437,,खाद्य सुरक्षा
+2303,Food Vs Forests Debate,topic,41,,कृषि विस्तार र वन जोगाउने द्वन्द्व
+2449,Food Waste,topic,44,,खाद्य फोहोर (उपभोग नगरी खेर जाने खाद्यान्न)
+7870,Forced labor,topic,58,,बाध्यकारी श्रम
+3338,Foreign Aid,topic,30,,वैदेशिक सहायता
+2428,Forest Carbon,topic,767,,वन क्षेत्रमा सञ्चित कार्बन भण्डार
+9355,forest degradation,topic,320,,वन क्षयीकरण
+3015,Forest Destruction,topic,1021,,वन विनाश
+9559,Forest Fragmentation,topic,196,,वन खण्डीकरण
+2156,Forest Loss,topic,832,,वन क्षति
+4074,Forest Products,topic,104,,वन पैदावार
+2834,Forest Recovery,topic,101,,वन क्षेत्रको पुनर्स्थापना
+5470,Forest Regeneration,topic,80,,वन पुनरुत्पादन
+2091,Forestry,topic,2414,,वन विज्ञान
+2090,Forests,topic,10946,,वनजङ्गल
+37440,forever chemicals,topic,4,,कहिल्यै नष्ट नहुने रसायन
+2436,Fossil Fuels,topic,932,,जीवाश्म इन्धन
+3413,Fossils,topic,158,,जीवाश्म
+10600,founder's blog,topic,30,,संस्थापकको ब्लग
+9650,FPIC,topic,41,,परियोजनाअघि आदिवासी समुदायको अनिवार्य सहमति
+2214,Fracking,topic,26,,चट्टान फुटाएर ग्यास निकाल्ने प्रविधि
+2685,Fragmentation,topic,273,,खण्डीकरण
+10708,Freedom of Information,topic,17,,सूचनाको स्वतन्त्रता
+35802,Freshwater,topic,577,,स्वच्छ पानी
+9819,Freshwater Fish,topic,235,,स्वच्छ पानीका माछा
+2216,Frogs,topic,413,,भ्यागुताहरू
+4879,Fuel Cells,topic,6,,इन्धन सेलहरू
+2984,Fuelwood,topic,39,,दाउरा
+2756,Funding,topic,193,,आर्थिक सहयोग
+3219,Fungi,topic,89,,ढुसी (च्याउ प्रजाति)
+20650,Gender,topic,154,,लैङ्गिकता
+3318,Genetic Engineering,topic,26,,आनुवांशिक इन्जिनियरिङ
+2221,Genetics,topic,148,,वंशानुक्रम विज्ञान
+3545,Geoengineering,topic,59,,भू-इन्जिनियरिङ
+2970,Geology,topic,25,,भूगर्भशास्त्र
+4224,Geothermal Energy,topic,39,,भू-तापीय ऊर्जा
+3127,Gibbons,topic,48,,गिबन
+3143,Gillnets,topic,23,,माछा मार्ने जाली (गिलनेट)
+3581,Giraffes,topic,37,,जिराफहरू
+3269,Glaciers,topic,101,,हिमनदीहरू
+2456,Global Environmental Crisis,topic,2467,,विश्वव्यापी वातावरणीय संकट
+2434,Global Warming,topic,914,,विश्वव्यापी तापमान वृद्धि
+3724,Globalization,topic,137,,भूमण्डलीकरण
+2832,Gold Mining,topic,515,,सुन उत्खनन
+2951,Gorillas,topic,260,,गोरिल्लाहरू
+2093,Governance,topic,4403,,सुशासन
+9549,GPS,topic,63,,भू-उपग्रह स्थान प्रणाली (जीपीएस)
+2908,Grasslands,topic,219,,घाँसे मैदानहरू
+2352,Great Apes,topic,467,,ठूला वन मान्छे प्रजाति
+2087,Green,topic,14037,,हरियो/हरित
+4035,Green Design,topic,94,,हरित डिजाइन
+2708,Greenhouse Gas Emissions,topic,1345,,हरितगृह ग्यास उत्सर्जन
+2630,Greenwashing,topic,199,,हरित भ्रम (वातावरणमैत्री भएको झुटो प्रचार गर्ने प्रवृत्ति)
+10417,Habitat,topic,574,,बासस्थान
+2988,Habitat Degradation,topic,593,,बासस्थान क्षयीकरण
+2157,Habitat Loss,topic,1413,,बासस्थान विनाश
+2243,Happy-upbeat Environmental,topic,3042,,संरक्षणका उत्साहजनक वातावरणीय समाचार
+2901,Health,topic,926,,स्वास्थ्य
+3524,Heatwave,topic,117,,तातो हावा (लू)
+3062,Herbicides,topic,20,,झारनाशक विषादी
+2554,Herps,topic,921,,उभयचर तथा सरीसृप
+4170,Hippos,topic,16,,हिप्पोज (जलगैँडा)
+2938,History,topic,59,,इतिहास
+36686,Hope and optimism,topic,57,,आशा र सकारात्मकता
+4711,Human Migration,topic,77,,मानिसको बसाइँसराइ
+2169,Human Rights,topic,1089,,मानव अधिकार
+2541,Human-wildlife Conflict,topic,660,,मानव-वन्यजन्तु द्वन्द्व
+2302,Hunger,topic,100,,भोक
+2205,Hunting,topic,869,,वन्यजन्तुको शिकार
+2193,Hydroelectric Power,topic,605,,जलविद्युत ऊर्जा
+3661,Hypoxia,topic,12,,पानीमा अक्सिजनको कमी हुनु
+3270,Ice Shelves,topic,42,,समुद्रीमा तैरिरहेका हिमचट्टान
+2146,Illegal Fishing,topic,439,,अवैध माछा मार्ने कार्य
+2145,Illegal Logging,topic,1282,,अवैध काठ कटानी
+2997,Illegal Mining,topic,500,,अवैध उत्खनन
+9428,Illegal Trade,topic,621,,अवैध व्यापार
+2113,Impact Of Climate Change,topic,1807,,जलवायु परिवर्तनको असर
+2207,In-situ Conservation,topic,866,,स्व-स्थानीय संरक्षण
+2167,Indigenous Peoples,topic,4348,,आदिवासी जनजाति समुदाय
+2726,Indigenous Reserves,topic,609,,आदिवासी आरक्षित क्षेत्र
+2168,Indigenous Rights,topic,2654,,आदिवासी अधिकार
+2673,Indonesia^s Forest Moratorium,topic,86,,इन्डोनेसियाको वन फँडानी रोक नीति
+10272,Industrial Agriculture,topic,698,,औद्योगिक कृषि
+2355,Industry,topic,636,,उद्योग
+37061,information ecosystem,topic,16,,सूचना प्रवाहको समग्र सञ्जाल
+2160,Infrastructure,topic,1193,,पूर्वाधार
+2734,Innovation,topic,156,,नवप्रवर्तन
+2740,Insects,topic,553,,कीराफट्याङ्ग्रा
+2213,International Trade,topic,486,,अन्तर्राष्ट्रिय व्यापार
+2497,Interviews,topic,1241,,अन्तर्वार्ताहरू
+10644,Interviews with conservation players,topic,275,,संरक्षण क्षेत्रका अगुवाहरूसँगको अन्तर्वार्ता
+3630,Interviews With Environmental Journalists,topic,81,,वातावरण पत्रकारहरूसँगको अन्तर्वार्ता
+3295,Interviews With Young Scientists,topic,32,,युुवा वैज्ञानिकहरूसँगको अन्तर्वार्ता
+2472,Invasive Species,topic,313,,मिचाहा प्रजाति
+2621,Invertebrates,topic,316,,ढाड नभएका जीवहरू
+2345,Islands,topic,620,,टापुहरू
+2126,Ivory,topic,257,,हात्तीको दाह्रा
+2283,Jaguars,topic,139,,ज्यागुअर
+3047,Jane Goodall,topic,31,,जेन गुडअल
+10685,Javan Rhinos,topic,45,,जाभान गैँडा
+3343,Jellyfish,topic,8,,जैलीफिस
+3104,Journalism,topic,202,,पत्रकारिता
+2505,Jurisdictional Approaches,topic,10,,क्षेत्राधिकारमा आधारित संरक्षण प्रणाली
+33921,Just Transition,topic,53,,न्यायोचित ऊर्जा रूपान्तरण
+10007,Karst,topic,12,,गुफामा हुने चुनढुङ्गायुक्त भू-बनोट
+2610,Lacey Act,topic,35,,लेसी ऐन
+2469,Lakes,topic,167,,तालतलैयाहरू
+2374,Land Conflict,topic,1381,,भूमि द्वन्द्व
+2372,Land Grabbing,topic,916,,भूमि कब्जा
+10206,Land Reform,topic,100,,भूमिसुधार
+2373,Land Rights,topic,1789,,भूमि अधिकार
+10444,Land Speculation,topic,43,,नाफा कमाउन जग्गा ओगट्ने प्रवृत्ति
+2418,Land Use Change,topic,731,,भू-उपयोग परिवर्तन
+11275,Landscape Restoration,topic,302,,भू-परिधि पुनर्स्थापना
+3830,Landslides,topic,17,,पहिरो
+4126,Language,topic,19,,भाषा
+2853,Law,topic,1378,,कानुन
+2140,Law Enforcement,topic,1297,,कानुन कार्यान्वयन
+37441,leather,topic,6,,छाला
+2859,Lemurs,topic,212,,लेमुर
+2488,Leopards,topic,113,,चितुवाहरू
+33980,LGBTQIA+,topic,4,,लैङ्गिक तथा यौनिक अल्पसङ्ख्यक
+9547,LiDAR,topic,20,,लिडार प्रविधि
+2487,Lions,topic,142,,सिंहहरू
+11351,Lithium,topic,38,,लिथियम
+3001,Livestock,topic,142,,पशुचौपाया
+2553,Lizards,topic,159,,छेपारा प्रजाति
+2317,Logging,topic,2685,,काठ कटानी
+10491,low-tech,topic,22,,सरल प्रविधि
+3207,Malaria,topic,34,,औलो रोग (मलेरिया)
+2198,Mammals,topic,4331,,स्तनधारीहरू
+2346,Mangroves,topic,441,,समुद्री तटीय वनहरू
+2510,Mapping,topic,236,,नक्साङ्कन
+10906,Marine,topic,2432,,समुद्र सम्बन्धी वा सामुद्रिक
+2581,Marine Animals,topic,1451,,सामुद्रिक जीवजन्तु
+37362,Marine Carbon Dioxide Removal,topic,2,,समुद्रबाट वायुमण्डलीय कार्बन सोस्ने उपाय
+2363,Marine Conservation,topic,2037,,सामुद्रिक संरक्षण
+2362,Marine Mammals,topic,546,,सामुद्रिक स्तनधारी प्राणीहरू
+2400,Marine Protected Areas,topic,539,,सामुद्रिक संरक्षित क्षेत्र
+2631,Marketing,topic,133,,बजारीकरण
+2749,Marsupials,topic,74,,पेटको थैलीमा बच्चा हुर्काउने स्तनधारी जीव (वा थैलीदार स्तनधारी जीव)
+2201,Mass Extinction,topic,204,,प्रजातिहरूको सामूहिक विलुप्ति
+3301,Meat,topic,60,,मासु
+2496,Media,topic,86,,सञ्चारमाध्यम
+3038,Medicinal Plants,topic,119,,जडिबुटी (वा औषधिजन्य वनस्पति)
+3418,Medicine,topic,88,,चिकित्सा
+2199,Megafauna,topic,211,,ठूला आकारका वन्यजन्तु (मेगाफाउना)
+2900,Mercury,topic,80,,पारो (सुन खानीबाट नदीमा मिसिने विषाक्त धातु)
+3087,Methane,topic,67,,मिथेन ग्यास
+3193,Microorganisms,topic,37,,सूक्ष्म जीवहरू
+7850,Microplastics,topic,174,,सूक्ष्म प्लास्टिक (माइक्रोप्लास्टिक)
+2348,Migration,topic,252,,बसाइँसराइ
+2903,Military,topic,61,,सैन्य
+2166,Mining,topic,2022,,खानी उत्खनन गर्नु
+2931,Mitigation,topic,878,,न्यूनीकरण
+7909,Mobile,topic,39,,मोबाइल 
+3238,Molluscs,topic,34,,शङ्खेकीरा वर्ग
+3956,Mongabay Conservation Award,topic,8,,मोङ्गाबे संरक्षण पुरस्कार
+35100,Mongabay Data Studio,topic,139,,मोङ्गाबे डाटा स्टुडियो
+33855,Mongabay investigation,topic,105,,मोङ्गाबे खोजमूलक रिपोर्ट
+2257,Mongabay.org,topic,169,,मोङ्गाबे डट ओआरजी (Mongabay.org)
+7855,Monitoring,topic,409,,अनुगमन वा निगरानी
+2246,Monkeys,topic,365,,बाँदरहरू
+2585,Monocultures,topic,109,,एकल बाली प्रणाली
+2523,Montane Forests,topic,106,,उच्च पहाडी तथा हिमाली भेगमा पाइने वनजङ्गल
+3682,Mosquitoes,topic,24,,लामखुट्टे
+3149,Moths,topic,23,,पुतली वर्गका रात्रिचर कीरा
+2289,Mountains,topic,231,,पर्वत तथा हिमश्रृंखला
+2618,Murdered Activists,topic,128,,हत्या गरिएका अभियान्ताहरू
+4004,Murdered Journalists,topic,27,,हत्या गरिएकाा पत्रकारहरू
+3472,Mutualism,topic,12,,दुई प्रजातिले एकअर्कालाई फाइदा पुर्‍याउने सम्बन्ध
+3554,National Parks,topic,456,,राष्ट्रिय निकुञ्जहरू
+3063,Natural Capital,topic,41,,प्राकृतिक पुँजी
+2683,Natural Gas,topic,200,,प्राकृतिक ग्यास
+9523,Natural Resources,topic,636,,प्राकृतिक स्रोतहरू
+34014,Nature-based climate solutions,topic,194,,प्रकृतिमा आधारित जलवायु समाधान
+10919,New Discovery,topic,146,,नयाँ खोज
+9556,NGOs,topic,208,,गैरसरकारी संस्थाहरू
+37453,Nikel,topic,7,,निकल
+3490,Nitrogen Cycle,topic,28,,नाइट्रोजन चक्र
+3430,Nitrous Oxide,topic,10,,नाइट्रस अक्साइड
+2686,Noise Pollution,topic,44,,ध्वनि प्रदूषण
+3182,Nonviolence,topic,11,,अहिंसा
+7874,Northern White Rhino,topic,18,,उत्तरी सेतो गैँडा प्रजाति
+35925,Novel Entities,topic,8,,नवनिर्मित कृत्रिम पदार्थ
+3071,Nuclear Power,topic,47,,आणविक ऊर्जा
+3358,Nutrient Pollution,topic,72,,पोषक तत्व प्रदूषण
+3405,Nutrition,topic,20,,पोषण
+11179,Obituary,topic,183,,दिवङ्गतहरूको योगदान स्मरण ( वा स्मृति लेख)
+3052,Ocean Acidification,topic,150,,महासागरको अम्लीयकरण
+10572,Ocean Warming,topic,212,,महासागर तात्ने प्रक्रिया
+2517,Oceans,topic,3753,,महासागरहरू
+37361,Offshore Wind,topic,14,,समुद्रमा जडान गरिएका वायु टर्बाइन ऊर्जा
+2132,Oil,topic,821,,खनिज तेल
+2638,Oil Drilling,topic,280,,तेल उत्खनन
+3034,Oil Sands,topic,38,,आयल स्यान्ड्स 
+2398,Oil Spills,topic,287,,तेल चुहावट
+2414,Old Growth Forests,topic,284,,शताब्दीयौँ पुराना वन
+37293,One Health,topic,26,,वन हेल्थ
+10643,One-horned Rhinos,topic,83,,एक सिङ्गे गैँडा
+10141,Open-source,topic,21,,खुला स्रोत
+2315,Orangutans,topic,444,,ओराङ्गुटान
+2589,Orchids,topic,34,,सुनाखरी
+3325,Organized Crime,topic,191,,सङ्गठित अपराध
+34095,Other effective conservation measures (OECMs),topic,19,,अन्य प्रभावकारी संरक्षण क्षेत्रहरू
+10187,Over-hunting,topic,124,,अत्यधिक शिकार
+2989,Overconsumption,topic,122,,अत्यधिक उपभोग
+10449,Overexploitation,topic,45,,अत्यधिक दोहन
+2622,Overfishing,topic,836,,अत्यधिक माछा मार्नु
+2759,Overpopulation,topic,53,,अत्यधिक रूपमा जनसङ्ख्या वृद्धि हुनु
+3116,Owls,topic,24,,लाटोकोसेरो (हुचिल वा उल्लु)
+2915,Ozone Layer,topic,32,,ओजोन तह
+2203,Paleontology,topic,108,,जीवाश्म विज्ञान
+2110,Palm Oil,topic,2218,,पाम तेल
+2493,Pandas,topic,21,,हाब्रेहरू
+11911,Pandemics,topic,127,,महामारी
+2754,Pangolins,topic,156,,सालकहरू
+3357,Parasites,topic,19,,परजीवीहरू
+2102,Parks,topic,817,,निकुञ्जहरू
+2507,Parrots,topic,66,,सुगाहरू
+2880,Pasture,topic,247,,चरिचरन क्षेत्र
+2419,Payments For Ecosystem Services,topic,271,,पारिस्थितिक सेवा बापत भुक्तानी
+2118,Peatlands,topic,760,,कार्बन सञ्चित गर्ने दलदल क्षेत्र
+3353,Penguins,topic,70,,पेन्गुइन
+3204,Permafrost,topic,24,,वर्षौँदेखि जमेर बसेको जमिन (पर्माफोस्ट)
+3061,Pesticides,topic,156,,कीटनाशक विषादी
+2144,Pet Trade,topic,323,,घरपालुवा वन्यजन्तु व्यापार
+2647,Pets,topic,52,,घरपालुवा जनावर
+8064,philanthropy,topic,96,,परोपकार
+2494,Philosophy,topic,55,,दर्शन
+2349,Photos,topic,818,,तस्बिरहरू
+3816,Picture Of The Day,topic,174,,आजको तस्बिर
+35794,Planetary Boundaries,topic,74,,पृथ्वीको वातावरणीय सीमा
+36022,Planetary Health,topic,279,,पृथ्वीको स्वास्थ्य
+2115,Plantations,topic,2152,,वृक्षारोपण
+2597,Plants,topic,737,,बोटबिरुवाहरू
+3008,Plastic,topic,267,,प्लास्टिक
+2124,Poaching,topic,1505,,चोरीशिकार
+3212,Poisoning,topic,93,,विष खुवाउनु
+2946,Polar Bears,topic,60,,आर्कटिक क्षेत्रमा पाइने ध्रुवीय भालु
+2443,Politics,topic,4536,,राजनीति
+3036,Pollinators,topic,82,,परागसेचक जीवहरू
+2470,Pollution,topic,2119,,प्रदूषण
+3355,Pope,topic,28,,पोप
+2758,Population,topic,211,,जनसङ्ख्या
+10482,Portable,topic,15,,सहजै बोक्न सकिने (पोर्टेबल)
+24454,Ports,topic,31,,बन्दरगाहरू
+2786,Poverty,topic,577,,गरिबी
+2787,Poverty Alleviation,topic,383,,गरिबी निवारण
+2288,Prairie,topic,7,,उत्तरी अमेरिकामा पाइने घाँसे मैदान
+2648,Precipitation,topic,86,,वर्षा तथा हिमपात
+2292,Predators,topic,461,,शिकारी जीवहरू
+2415,Primary Forests,topic,427,,प्राथमिक वन
+2245,Primates,topic,1209,,बादर तथा वनमान्छे प्रजाति
+3902,Private Reserves,topic,17,,निजी आरक्षित क्षेत्रहरू
+3105,Prizes,topic,30,,पुरस्कारहरू
+2101,Protected Areas,topic,3964,,संरक्षित क्षेत्रहरू
+2567,Protests,topic,288,,विरोध प्रदर्शनहरू
+3286,Psychology,topic,15,,मनोविज्ञान
+10369,Public Health,topic,405,,जनस्वास्थ्य
+11030,public lands,topic,40,,सार्वजनिक जमिन
+2447,Pulp And Paper,topic,443,,पल्प तथा कागज
+33906,Racism,topic,14,,जातीय विभेद
+2423,Rainforest Destruction,topic,2919,,वर्षावनको विनाश
+2092,Rainforests,topic,9671,,वर्षावन
+2185,Ranching,topic,730,,वन मासेर गरिने पशुपालन
+2627,Raptors,topic,111,,शिकारी चरा प्रजातीहरू
+2719,Rays,topic,56,,रे माछा प्रजाति
+3078,Records,topic,24,,रेकर्ड
+3283,Recycling,topic,98,,रिसाइक्लिङ
+2694,Redd,topic,929,,रेड कार्यक्रम
+2242,Rediscovered Species,topic,85,,पुनःफेला परेका प्रजाति
+2412,Reduced Impact Logging,topic,31,,कम क्षति पुर्‍याउने काठ कटानी
+2644,Reforestation,topic,684,,पुनःवृक्षारोपण
+34844,Regenerative production landscapes,topic,10,,पुनरुत्पादक उत्पादन भू-परिधि क्षेत्र
+2990,Regulations,topic,333,,नियमनहरू
+3362,Rehabilitation,topic,71,,पुनःस्थापना
+2184,Reintroductions,topic,117,,लोप भएका ठाउँमा वन्यजन्तुलाई पुनः छाड्नु
+2981,Religions,topic,178,,धर्म
+2262,Remote Sensing,topic,783,,रिमोट सेन्सिङ
+3072,Renewable Energy,topic,829,,नवीकरणीय ऊर्जा
+2555,Reptiles,topic,727,,सरीसृप जीव
+7856,Research,topic,3099,,अनुसन्धान
+3450,Resource Conflict,topic,230,,प्राकृतिक स्रोत द्वन्द्व
+3748,Resource Curse,topic,22,,प्राकृतिक स्रोतको अभिशाप
+2645,Restoration,topic,675,,पारिस्थितिक पुनर्स्थापना  (बिग्रिएको प्रकृतिलाई पुरानै अवस्थामा फर्काउनु)
+2325,Rewilding,topic,147,,रिवाइल्डिङ (लोप भएका प्रजाति फर्काएर प्रकृतिमा स्वतः चल्न दिनु )
+2147,Rhinos,topic,550,,गैँडाहरू
+10017,Rice,topic,39,,धान
+3452,Rio Summit,topic,16,,रियो पृथ्वी शिखर सम्मेलन
+2196,Rivers,topic,1147,,नदीनालाहरू
+3284,Roadkill,topic,37,,सडक दुर्घटनामा वन्यजन्तुको मृत्यु
+2522,Roads,topic,617,,सडक
+7974,Robots,topic,16,,रोबोट
+2979,Rodents,topic,91,,मुसा तथा लोखर्के प्रजातिहरू
+10148,Rosewood,topic,38,,सिसौ प्रजातिको काठ
+2604,Rubber,topic,111,,रबर
+2272,Saiga,topic,6,,मध्य एसियाका घाँसे मैदानमा पाइने अनौठो नाक भएको मृग प्रजाति
+11101,Salamanders,topic,35,,छेपाराजस्तो देखिने उभयचर जीव
+9839,Saltwater Fish,topic,370,,समुद्री माछा
+2103,Satellite Imagery,topic,731,,भू-उपग्रह तस्बिर
+2888,Savannas,topic,177,,सभाना घाँसे मैदान
+2421,Saving Rainforests,topic,1568,,वर्षावन बचाऊ अभियान
+2274,Saving Species From Extinction,topic,1041,,प्रजातिहरूलाई लोप हुनबाट जोगाउने प्रयास
+3213,Scavengers,topic,40,,सिनो खाने जीव
+2247,Science,topic,724,,विज्ञान
+2945,Sea Ice,topic,206,,समुद्री हिउँ
+2111,Sea Levels,topic,198,,समुद्री सतह
+2797,Sea Turtles,topic,226,,समुद्री कछुवा
+2799,Seabirds,topic,110,,समुद्री चराहरू
+3322,Seagrass,topic,76,,समुद्री घाँस
+3603,Seahorses,topic,7,,समुद्री घोडा
+3383,Secondary Forests,topic,34,,पुनःपलाएको वन
+2790,Sedimentation,topic,34,,थेग्रिने प्रक्रिया
+2594,Seed Dispersal,topic,71,,बिउको प्रसारण
+2782,Selective Logging,topic,44,,छनोट गरेर गरिने काठ कटानी
+10617,Sensors,topic,72,,सेन्सर
+9580,shark finning,topic,52,,सार्कको पखेटा काट्नु
+2669,Sharks,topic,358,,सार्क माछा
+2954,Shifting Baselines,topic,11,,घट्दो प्राकृतिक मानक
+24455,Shipping,topic,47,,समुद्री जहाज ढुवानी
+10097,Slash-and-burn,topic,51,,खोरिया फँडानी गर्नु
+2809,Slavery,topic,32,,माछा मार्ने र खानी क्षेत्रमा हुने जबरजस्ती श्रम (दासता)
+2814,Sloths,topic,26,,मध्य तथा दक्षिण अमेरिकी जंगलका रूखमा बस्ने सुस्त स्तनधारी जीव
+3227,Slow Loris,topic,19,,स्लो लोरिस
+9817,Small Cats,topic,87,,साना बिरालो प्रजाति
+3024,Snakes,topic,170,,सर्प प्रजाति
+2596,Snares,topic,37,,पासो
+3397,Snow Leopards,topic,55,,हिउँ चितुवाहरू
+2538,Social Conflict,topic,368,,सामाजिक द्वन्द्व
+3187,Social Justice,topic,804,,सामाजिक न्याय
+2692,Social Media,topic,58,,सामाजिक सञ्जाल
+10476,Software,topic,38,,सफ्टवेयर
+2968,Soil Carbon,topic,160,,माटोमा सञ्चित कार्बन
+3385,Solar Power,topic,162,,सौर्य ऊर्जा
+37187,Solutions,topic,3105,,समाधानका उपायहरू
+2526,Soy,topic,564,,भटमास
+4658,Space,topic,20,,अन्तरिक्ष
+2746,Species,topic,209,,प्रजातिहरू
+2501,Species Discovery,topic,1065,,नयाँ प्रजातिको खोज
+36873,Species recovery,topic,27,,प्रजातिको पुनरुत्थान
+3139,Spiders,topic,51,,माकुरा प्रजाति
+3912,Squid,topic,28,,स्क्विड
+3268,Storms,topic,300,,आँधीबेहरी
+2410,Strange,topic,597,,अनौठो
+2917,Subsidies,topic,53,,सरकारी अनुदान
+3510,Subsistence Agriculture,topic,109,,निर्वाहमुखी कृषि
+2528,Sugar,topic,24,,चिनी
+9390,Sumatran Rhino,topic,111,,सुमात्रन गैँडा
+9799,Sun Bears,topic,14,,दक्षिण पूर्वी एसियाका जङ्गलमा पाइने एक प्रकारको रूख चढ्ने साना भालु
+2232,Supply Chain,topic,264,,आपूर्ति श्रृङ्खला
+10477,Surveillance,topic,27,,निगरानी
+9215,Surveying,topic,91,,सर्वेक्षण
+2229,Sustainability,topic,1280,,दिगोपना
+2698,Sustainable Development,topic,795,,दिगो विकास
+2413,Sustainable Forest Management,topic,453,,दिगो वन व्यवस्थापन
+2893,Swamps,topic,82,,दलदले सिमसार क्षेत्र
+3536,Symbiotic Relationships,topic,21,,दुई फरक प्रजातिबीचको पारस्परिक निर्भरता
+2674,Tapirs,topic,20,,ट्यापिर (सुँडजस्तो नाक भएको एक शाकाहारी वन्यजन्तु)
+3033,Tar Sands,topic,33,,वन मासेर निकालिने प्रदूषक तेल (टार स्यान्ड्स)
+3562,Taxonomy,topic,27,,वर्गीकरण विज्ञान
+2219,Technology,topic,1432,,प्रविधि
+2326,Temperate Forests,topic,269,,समशीतोष्ण वन
+2661,Temperatures,topic,263,,तापक्रम
+2895,Terrorism,topic,13,,आतङ्कवाद
+37438,Threatened species,topic,28,,जोखिममा परेका प्रजातिहरू
+2454,Threats To Rainforests,topic,2981,,वर्षा वनमाथिका खतराहरू
+2291,Tigers,topic,512,,बाघहरू
+2637,Timber,topic,691,,काठ
+10666,Timber Laws,topic,138,,काठसम्बन्धी कानुन
+10406,timber trade,topic,335,,काठ व्यापार
+11913,Tipping points,topic,36,,अपरिवर्तनीय मोड
+2294,Top Predators,topic,194,,शीर्ष शिकारी जीवहरू
+2322,Tourism,topic,316,,पर्यटन
+2133,Toxicology,topic,35,,विषविज्ञान
+7857,Tracking,topic,146,,निगरानी
+2212,Trade,topic,491,,व्यापार
+2870,Traditional Chinese Medicine,topic,156,,परम्परागत चिनियाँ चिकित्सा
+11055,Traditional Knowledge,topic,314,,परम्परागत ज्ञान
+2871,Traditional Medicine,topic,157,,परम्परागत उपचार पद्धति
+10450,Traditional People,topic,1438,,परम्परागत समुदाय
+9652,trafficking,topic,107,,अवैध ओसारपसार
+16936,transforming conservation,topic,43,,संरक्षण रूपान्तरण
+7901,Transmigration,topic,13,,स्थानान्तरण बस्ती कार्यक्रम
+10709,Transparency,topic,103,,पारदर्शिता
+24456,Transportation,topic,124,,यातायात क्षेत्र
+2595,Trapping,topic,19,,पासो थाप्नु
+2344,Travel,topic,104,,यात्रा
+2318,Trees,topic,746,,रूखहरू
+2489,Trophy Hunting,topic,64,,सोखिन शिकार (ट्रफि हन्डिङ)
+2388,Tropical Conservation Science,topic,305,,उष्णकटिबन्धीय संरक्षण विज्ञान
+10419,Tropical Deforestation,topic,1210,,उष्णकटिबन्धीय वन विनाश
+2155,Tropical Forests,topic,5949,,उष्णकटिबन्धीय वन
+10149,Tropical hardwoods,topic,38,,उष्णकटिबन्धीय क्षेत्रमा पाइने काठ
+2511,Tropics,topic,181,,भूमध्ये रेखा वरपरको जलवायु क्षेत्र
+4269,Tsunami,topic,43,,सुनामी
+3211,Tuna,topic,93,,टुना माछा
+37436,Tundra,topic,7,,हिमाली तथा ध्रुवीय बुट्यान क्षेत्र
+2739,Turtles,topic,201,,कछुवा प्रजाति
+9838,Turtles And Tortoises,topic,105,,जल तथा स्थल कछुवा
+2261,Uncontacted Tribes,topic,107,,आधुनिक समाजबाट अलग रही जङ्गलमा बस्ने आदिवासी समुदाय
+10469,UNESCO World Heritage Site,topic,60,,युनेस्को विश्व सम्पदा क्षेत्र
+2572,Ungulates,topic,72,,खुर भएका स्तनधारी जीव
+34199,urban ecology,topic,68,,सहरी पारिस्थितिकी
+2516,Vaquita,topic,35,,मेक्सिकोमा मात्र पाइने दुर्लभ समुद्री स्तनधारी
+2529,Videos,topic,283,,भिडियोहरू
+2992,Violence,topic,253,,हिंसा
+3783,Volcanoes,topic,30,,ज्वालामुखी
+3261,Vultures,topic,47,,गिद्धहरू
+3146,War,topic,109,,युद्ध
+2482,Waste,topic,246,,फोहोर
+2651,Water,topic,929,,पानी
+2471,Water Pollution,topic,796,,जल प्रदूषण
+2850,Water Scarcity,topic,229,,जल सङ्कट (पानीको अभाव)
+2660,Weather,topic,285,,मौसम
+2119,Wetlands,topic,454,,सिमसार
+3673,Whale Sharks,topic,37,,ह्वेल सार्क
+2857,Whales,topic,370,,ह्वेल माछा
+2856,Whaling,topic,58,,ह्वेलको शिकार
+7873,White Rhino,topic,46,,सेतो गैँडा
+2127,Wildlife,topic,10223,,वन्यजन्तु
+8524,Wildlife consumption,topic,117,,वन्यजन्तुका मासु तथा अङ्ग उपभोग
+3379,Wildlife Corridors,topic,226,,जैविक मार्ग
+2383,Wildlife Rangers,topic,134,,सशस्त्र वन रक्षक
+10064,Wildlife Rehabilitation,topic,109,,वन्यजन्तुको पुनःस्थापना
+3725,Wildlife Rescues,topic,156,,वन्यजन्तुको उद्धार
+2142,Wildlife Trade,topic,1733,,वन्यजन्तुको व्यापार
+2143,Wildlife Trafficking,topic,1587,,वन्यजन्तुको तस्करी
+2183,Wildtech,topic,1228,,वाइल्डटेक
+3965,Wind,topic,40,,वायु
+2684,Wind Power,topic,115,,वायु ऊर्जा
+2182,Wolves,topic,81,,ब्वाँसोहरू
+3200,Women In Science,topic,198,,विज्ञानमा महिला
+9644,World Heritage Convention,topic,5,,विश्व सम्पदा महासन्धि
+33856,Year-end review,topic,30,,वर्ष समीक्षा
+2525,Zero Deforestation Commitments,topic,340,,शून्य वन विनाश प्रतिबद्धता
+3208,Zoonotic Diseases,topic,233,,वन्यजन्तु तथा घरपालुवा जनावारबाट मानिसमा सर्ने रोग
+2549,Zoos,topic,207,,चिडियाखानाहरू
