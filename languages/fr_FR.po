@@ -795,31 +795,31 @@ msgstr "Chargement de la carte et des filtres..."
 msgid "Retry loading map and filters"
 msgstr "Réessayer de charger la carte et les filtres"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:53
 msgid "Previous articles"
 msgstr "Articles précédents"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:56
 msgid "Next articles"
 msgstr "Articles suivants"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:64
 msgid "Loading alerts..."
 msgstr "Chargement des alertes..."
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1584
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:65 Mongabay-News-Wordpress-Theme/functions.php:1584
 msgid "Load more alerts"
 msgstr "Voir plus d’alertes"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:69
 msgid "Map of news alerts"
 msgstr "Carte des alertes d’actualité"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:75
 msgid "Close article"
 msgstr "Fermer l’article"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1590
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:86 Mongabay-News-Wordpress-Theme/functions.php:1590
 msgid "Read full article"
 msgstr "Lire l’article en entier"
 

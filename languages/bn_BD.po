@@ -796,31 +796,31 @@ msgstr "মানচিত্র ও ফিল্টার লোড হচ্�
 msgid "Retry loading map and filters"
 msgstr "মানচিত্র ও ফিল্টার পুনরায় লোড করুন"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:53
 msgid "Previous articles"
 msgstr "পূর্ববর্তী নিবন্ধ"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:56
 msgid "Next articles"
 msgstr "পরবর্তী নিবন্ধ"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:64
 msgid "Loading alerts..."
 msgstr "সতর্কতা লোড হচ্ছে..."
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1584
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:65 Mongabay-News-Wordpress-Theme/functions.php:1584
 msgid "Load more alerts"
 msgstr "আরো সতর্কতা দেখুন"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:69
 msgid "Map of news alerts"
 msgstr "সংবাদ সতর্কতার মানচিত্র"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:75
 msgid "Close article"
 msgstr "নিবন্ধ বন্ধ করুন"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1590
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:86 Mongabay-News-Wordpress-Theme/functions.php:1590
 msgid "Read full article"
 msgstr "পুরো নিবন্ধ পড়ুন"
 

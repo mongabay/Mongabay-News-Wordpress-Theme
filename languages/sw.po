@@ -760,31 +760,31 @@ msgstr "Inapakia ramani na vichujio..."
 msgid "Retry loading map and filters"
 msgstr "Jaribu tena kupakia ramani na vichujio"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:53
 msgid "Previous articles"
 msgstr "Makala yaliyotangulia"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:56
 msgid "Next articles"
 msgstr "Makala yanayofuata"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:64
 msgid "Loading alerts..."
 msgstr "Inapakia arifa..."
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1584
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:65 Mongabay-News-Wordpress-Theme/functions.php:1584
 msgid "Load more alerts"
 msgstr "Pakia arifa zaidi"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:69
 msgid "Map of news alerts"
 msgstr "Ramani ya arifa za habari"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:75
 msgid "Close article"
 msgstr "Funga makala"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1590
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:86 Mongabay-News-Wordpress-Theme/functions.php:1590
 msgid "Read full article"
 msgstr "Soma makala kamili"
 
