@@ -225,6 +225,10 @@
   background: var(--theme-off-white);
 }
 
+.dark-mode .mongabay-mega-menu__settings-card {
+  background: var(--theme-off-white-alpha);
+}
+
 .mongabay-mega-menu__settings-card h2 {
   display: flex;
   align-items: center;
@@ -1003,10 +1007,6 @@ a.mongabay-mega-menu__navbar-card:focus-visible {
   .mongabay-mega-menu__mobile-items summary:focus-visible {
     outline: 2px solid var(--theme-emerald-green);
     outline-offset: -2px;
-  }
-
-  .mongabay-mega-menu__navbar-links {
-    grid-template-columns: 1fr;
   }
 
   .mongabay-mega-menu__navbar-links {
