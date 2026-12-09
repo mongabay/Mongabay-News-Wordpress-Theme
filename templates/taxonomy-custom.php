@@ -105,7 +105,7 @@ $render_card = static function ($listing_post, $thumbnail_size = 'thumbnail-medi
       <?php endif; ?>
     </div>
   </div>
-  <div class="container in-row space-between align-center gap--16">
+  <div class="taxonomy-rss container in-row space-between align-center gap--16">
     <a href="<?php echo esc_url($rss_url); ?>" target="_blank" rel="noopener noreferrer" class="theme--button simple"><?php esc_html_e('RSS', 'mongabay'); ?></a>
     <span><?php echo esc_html(number_format_i18n($total)); ?> <?php echo esc_html(_n('story', 'stories', $total, 'mongabay')); ?></span>
   </div>

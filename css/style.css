@@ -2906,7 +2906,7 @@ button.clear-button:after {
 }
 
 .search[data-listing-filters] .tax-wrapper {
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: var(--spacing-5);
   justify-content: flex-start;
   display: flex;
@@ -3302,6 +3302,11 @@ body:not(.has-ocean-primary-color) .search[data-listing-filters] {
 
   .listing-filter-pill {
     font-size: 1.5rem !important;
+  }
+
+  .taxonomy-rss {
+    flex-direction: row !important;
+    align-items: center;
   }
 }
 
