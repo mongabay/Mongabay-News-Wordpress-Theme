@@ -707,31 +707,31 @@ msgstr "Memuat peta dan filter..."
 msgid "Retry loading map and filters"
 msgstr "Coba muat ulang peta dan filter"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:52
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:53
 msgid "Previous articles"
 msgstr "Artikel sebelumnya"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:55
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:56
 msgid "Next articles"
 msgstr "Artikel berikutnya"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:62
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:64
 msgid "Loading alerts..."
 msgstr "Memuat notifikasi..."
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:63 Mongabay-News-Wordpress-Theme/functions.php:1584
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:65 Mongabay-News-Wordpress-Theme/functions.php:1584
 msgid "Load more alerts"
 msgstr "Muat lebih banyak notifikasi"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:67
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:69
 msgid "Map of news alerts"
 msgstr "Peta notifikasi berita"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:73
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:75
 msgid "Close article"
 msgstr "Tutup artikel"
 
-#: Mongabay-News-Wordpress-Theme/alerts-page.php:84 Mongabay-News-Wordpress-Theme/functions.php:1590
+#: Mongabay-News-Wordpress-Theme/alerts-page.php:86 Mongabay-News-Wordpress-Theme/functions.php:1590
 msgid "Read full article"
 msgstr "Baca artikel lengkap"
 
