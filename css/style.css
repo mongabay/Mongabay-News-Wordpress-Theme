@@ -2066,7 +2066,7 @@ ul.main-menu:not(.off-canvas) li a.active:before {
 }
 
 .dark-mode .section--inspiration {
-  background: var(--theme-accent);
+  background: var(--theme-dark-green);
 }
 
 .section--inspiration .title {
@@ -3009,7 +3009,7 @@ button.clear-button:after {
   line-height: 1 !important;
   margin: 0 !important;
   min-height: 52px;
-  max-width: 300px;
+  max-width: 400px;
   min-width: 0;
   padding: 10px 20px 10px 24px !important;
   text-transform: none !important;
@@ -5326,6 +5326,10 @@ footer .grid--4 {
   overflow-y: auto;
   padding: clamp(24px, 4vw, 56px);
   background: var(--theme-body-white);
+}
+
+.dark-mode .alerts-content-pane {
+  background: var(--theme-dark-green);
 }
 
 .alerts-content-header {
