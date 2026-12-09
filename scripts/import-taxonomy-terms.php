@@ -8,6 +8,7 @@
  * On multisite, --url selects the site the terms are imported into.
  * CSV columns used: taxonomy, translation (other columns ignored).
  * Terms that already exist in the taxonomy are skipped.
+ * The theme's mongabay_prevent_terms guard is disabled while this script runs.
  */
 
 if (!defined('WP_CLI') || !WP_CLI) {
@@ -22,6 +23,9 @@ if (count($args) > 2 || (isset($args[1]) && !$dry_run)) {
 if (!is_file($csv_path) || !is_readable($csv_path)) {
     WP_CLI::error('Provide a readable CSV file path.');
 }
+
+// The theme blocks new topic/tag/location terms for non-admins; allow them for this import only.
+remove_action('pre_insert_term', 'mongabay_prevent_terms', 1);
 
 $handle = fopen($csv_path, 'r');
 if ($handle === false) {
