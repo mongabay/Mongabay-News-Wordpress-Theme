@@ -48,13 +48,15 @@ get_header(); ?>
       </p>
       <button class="theme--button outlined" id="alerts-index-retry" type="button" hidden><?php esc_html_e('Retry loading map and filters', 'mongabay'); ?></button>
       <div class="alerts-article-viewport">
-        <div class="alerts-slider-navigation" hidden>
-          <button class="alerts-slider-nav alerts-slider-nav-prev" id="alerts-slider-prev" aria-label="<?php esc_attr_e('Previous articles', 'mongabay'); ?>" type="button">
-            <span class="icon icon-left" aria-hidden="true"></span>
-          </button>
-          <button class="alerts-slider-nav alerts-slider-nav-next" id="alerts-slider-next" aria-label="<?php esc_attr_e('Next articles', 'mongabay'); ?>" type="button">
-            <span class="icon icon-right" aria-hidden="true"></span>
-          </button>
+        <div class="alerts-slider-navigation-track">
+          <div class="alerts-slider-navigation" hidden>
+            <button class="alerts-slider-nav alerts-slider-nav-prev" id="alerts-slider-prev" aria-label="<?php esc_attr_e('Previous articles', 'mongabay'); ?>" type="button">
+              <span class="icon icon-left" aria-hidden="true"></span>
+            </button>
+            <button class="alerts-slider-nav alerts-slider-nav-next" id="alerts-slider-next" aria-label="<?php esc_attr_e('Next articles', 'mongabay'); ?>" type="button">
+              <span class="icon icon-right" aria-hidden="true"></span>
+            </button>
+          </div>
         </div>
         <div class="alerts-article-grid" id="alerts-article-grid"></div>
       </div>
