@@ -5607,6 +5607,18 @@ footer .grid--4 {
   background: linear-gradient(to top, var(--theme-body-white), transparent);
 }
 
+.dark-mode .alerts-article-dialog {
+  background: var(--theme-accent);
+}
+
+.dark-mode .alerts-article-dialog::before {
+  background: linear-gradient(to bottom, var(--theme-accent) 60%, transparent);
+}
+
+.dark-mode .alerts-article-dialog::after {
+  background: linear-gradient(to top, var(--theme-accent), transparent);
+}
+
 .alerts-article-dialog::backdrop {
   background: transparent;
 }
@@ -5681,6 +5693,7 @@ footer .grid--4 {
   margin-top: 24px;
   align-items: center;
   gap: 8px;
+  text-decoration: none;
 }
 
 @media only screen and (max-width: 768px) {
