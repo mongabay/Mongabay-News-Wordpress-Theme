@@ -365,11 +365,11 @@ msgstr "Matangazo"
 msgid "Impact"
 msgstr "Athari"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:52
+#: Mongabay-News-Wordpress-Theme/landing-page.php:53
 msgid "Watch unique <span class=\"icon icon-play\">videos</span> that cut through the noise"
 msgstr "Tazama video <span class=”icon icon-play”>videos</span> maalum"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:70
+#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:71
 msgid "Quickly stay updated with our news <span class=\"icon icon-shorts\">shorts</span>"
 msgstr "Pata habari zetu punde zinapochapishwa"
 
@@ -572,7 +572,7 @@ msgstr " Habari"
 msgid "Subscribe"
 msgstr "Jisajili"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
+#: Mongabay-News-Wordpress-Theme/landing-page.php:44 Mongabay-News-Wordpress-Theme/single-specials_.php:57
 #: Mongabay-News-Wordpress-Theme/single.php:57
 msgid "Free and open access to credible information"
 msgstr " Hakuna gharama yoyote kupakua na kujipatia taarifa za kuaminika"

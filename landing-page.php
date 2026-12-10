@@ -31,6 +31,7 @@ get_header();
 	<div class="column--20 gap--40 pv--40 latest-banners" style="padding-top: 26px">
 		<?php banner(get_subscribe_link_local(get_current_blog_id()), 'Subscribe', 'Stay informed with news and inspiration from nature’s frontline.', 'Newsletter', 'outlined ph--20 pv--20 gap--16 full-width', 'lh--tightest', 'full-width'); ?>
 		<?php banner(get_donate_link(), 'We’re a nonprofit', 'Help us tell impactful stories of biodiversity loss, climate change, and more', 'Donate', 'bg-theme-emerald-green ph--20 pv--20 full-width gap--16', 'lh--tightest', 'full-width bg-theme-white'); ?>
+		<?php app_banner(0); ?>
 	</div>
 </div>
 
