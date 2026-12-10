@@ -765,11 +765,11 @@ msgstr "Kutip artikel"
 msgid "Close player"
 msgstr "Tutup pemutar"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:7
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:8 Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:22
 msgid "Get the Mongabay App"
 msgstr "Dapatkan aplikasi Mongabay"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:8
+#: Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:10 Mongabay-News-Wordpress-Theme/components/lib/banners/app-banner.php:23
 msgid "Personalise your news feed and follow the environmental topics and regions that matter most to you."
 msgstr "Personalisasikan umpan berita Anda dan ikuti topik lingkungan serta kawasan yang paling penting bagi Anda."
 
