@@ -1,9 +1,9 @@
 <?php
 function app_banner($number_of_phones = 1)
 { ?>
-  <div id="app-banner" class="full-width <?php echo $number_of_phones === 1 ? 'bg-theme-accent' : 'bg-theme-secondary'; ?>">
+  <div id="app-banner" class="<?php echo $number_of_phones === 0 ? '' : 'full-width '; ?><?php echo $number_of_phones <= 1 ? 'bg-theme-accent' : 'bg-theme-secondary'; ?>">
     <div class="container">
-      <div class="title column--40 in-column pv--80 ph--40 gap--16 justify-center">
+      <div class="title <?php echo $number_of_phones === 0 ? 'pv--40 ph--20' : 'column--40 pv--80 ph--40'; ?> in-column gap--16 justify-center">
         <h1><? echo __('Get the Mongabay App', 'mongabay'); ?></h1>
         <p><? echo __('Personalise your news feed and follow the environmental topics and regions that matter most to you.', 'mongabay'); ?></p>
         <div class="container gap--20 in-row actions">
@@ -11,6 +11,7 @@ function app_banner($number_of_phones = 1)
           <a href="https://apps.apple.com/us/app/mongabay-environmental-news/id6802597016" target="_blank"><img class="app-banner-store-badge" src="<?php echo get_stylesheet_directory_uri(); ?>/img/appstore.svg" alt="Download on the App Store"></a>
         </div>
       </div>
+      <?php if ($number_of_phones > 0) { ?>
       <div class="column--60 align-self-end">
         <?php if ($number_of_phones === 1) { ?>
           <div class="container centered phones mt--40">
@@ -23,6 +24,7 @@ function app_banner($number_of_phones = 1)
         </div>
         <?php } ?>
       </div>
+      <?php } ?>
     </div>
   </div>
 <?php }

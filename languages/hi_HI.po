@@ -385,11 +385,11 @@ msgstr "विज्ञापन"
 msgid "Impact"
 msgstr "खबर का असर"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:52
+#: Mongabay-News-Wordpress-Theme/landing-page.php:53
 msgid "Watch unique <span class=\"icon icon-play\">videos</span> that cut through the noise"
 msgstr "खास <span class=”icon icon-play”>वीडियो</span> जो दूसरों से हटकर हैं"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:70
+#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:71
 msgid "Quickly stay updated with our news <span class=\"icon icon-shorts\">shorts</span>"
 msgstr "हमारी खबरों से जुड़े रहें <span class=\"icon icon-shorts\"> शॉर्ट्स </span> द्वारा"
 
@@ -592,7 +592,7 @@ msgstr "खबरें"
 msgid "Subscribe"
 msgstr "सब्सक्राइब"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
+#: Mongabay-News-Wordpress-Theme/landing-page.php:44 Mongabay-News-Wordpress-Theme/single-specials_.php:57
 #: Mongabay-News-Wordpress-Theme/single.php:57
 msgid "Free and open access to credible information"
 msgstr "प्रामाणिक जानकारी तक स्वतंत्र और नि:शुल्क पहुंच"

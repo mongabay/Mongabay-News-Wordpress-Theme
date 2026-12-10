@@ -401,11 +401,11 @@ msgstr "বিজ্ঞাপন"
 msgid "Impacts"
 msgstr "প্রভাবসমূহ"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:52
+#: Mongabay-News-Wordpress-Theme/landing-page.php:53
 msgid "Watch unique <span class=\"icon icon-play\">videos</span> that cut through the noise"
 msgstr "দেখুন ব্যতিক্রমী কিছু"
 
-#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:70
+#: Mongabay-News-Wordpress-Theme/articles-page.php:48 Mongabay-News-Wordpress-Theme/landing-page.php:71
 msgid "Quickly stay updated with our news <span class=\"icon icon-shorts\">shorts</span>"
 msgstr "দ্রুত জানুন, আমাদের সংবাদ"
 
@@ -608,7 +608,7 @@ msgstr "সংবাদ"
 msgid "Subscribe"
 msgstr "সাবস্ক্রাইব"
 
-#: Mongabay-News-Wordpress-Theme/landing-page.php:43 Mongabay-News-Wordpress-Theme/single-specials_.php:57
+#: Mongabay-News-Wordpress-Theme/landing-page.php:44 Mongabay-News-Wordpress-Theme/single-specials_.php:57
 #: Mongabay-News-Wordpress-Theme/single.php:57
 msgid "Free and open access to credible information"
 msgstr "বিশ্বস্ত তথ্যের জন্য উন্মুক্ত ও অবাধ প্রবেশাধিকার"
