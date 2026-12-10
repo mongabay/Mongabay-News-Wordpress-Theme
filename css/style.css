@@ -5648,7 +5648,7 @@ footer .grid--4 {
   margin: 0 48px 12px 0;
   flex-wrap: wrap;
   gap: 8px 16px;
-  color: var(--theme-emerald-green);
+  color: var(--theme-body);
   font-size: 0.7rem;
   text-transform: uppercase;
 }
