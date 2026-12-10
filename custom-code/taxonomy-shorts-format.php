@@ -184,10 +184,8 @@ add_action('save_post', function ($post_id) {
 
   if (get_post_type($post_id) !== 'short-article') return;
 
-  if (empty($_POST['tax_input']['shorts_format'])) {
-    wp_set_object_terms($post_id, [], 'shorts_format');
-    return;
-  }
+  // Only handle saves that submit the format box; other saves keep their format.
+  if (!isset($_POST['tax_input']['shorts_format'])) return;
 
   // Flatten and sanitize
   $terms = array_map('intval', (array) $_POST['tax_input']['shorts_format']);
@@ -195,11 +193,31 @@ add_action('save_post', function ($post_id) {
   // Remove the "0" placeholder WP adds
   $terms = array_filter($terms);
 
+  // Format is mandatory; fall back to "content" when none is selected.
+  if (empty($terms)) {
+    $content_term = get_term_by('slug', 'content', 'shorts_format');
+    $terms = $content_term ? array((int) $content_term->term_id) : array();
+  }
+
   // Keep ONLY the first selected checkbox
   $terms = array_slice($terms, 0, 1);
 
   wp_set_object_terms($post_id, $terms, 'shorts_format', false);
 });
+
+// Pre-check "content" in the editor for new short articles.
+add_filter('wp_terms_checklist_args', function ($args, $post_id) {
+  if (($args['taxonomy'] ?? '') !== 'shorts_format' || get_post_type($post_id) !== 'short-article' || get_post_status($post_id) !== 'auto-draft') {
+    return $args;
+  }
+
+  $content_term = get_term_by('slug', 'content', 'shorts_format');
+  if ($content_term) {
+    $args['selected_cats'] = array((int) $content_term->term_id);
+  }
+
+  return $args;
+}, 10, 2);
 
 
 add_action('admin_footer', function () {
@@ -273,12 +291,22 @@ add_action('admin_footer', function () {
         });
       }
 
-      // Enforce single-selection and update fields
+      // Enforce a single, mandatory selection and update fields
       checkboxes.on("change", function() {
         if ($(this).is(":checked")) {
           checkboxes.not(this).prop("checked", false);
+        } else {
+          $(this).prop("checked", true);
         }
         applyVisibilityFromSelection();
+      });
+
+      $("#post").on("submit", function(event) {
+        if (!checkboxes.filter(":checked").length) {
+          event.preventDefault();
+          alert("Please select a Shorts Format.");
+          $("#shorts_format-all").get(0)?.scrollIntoView({ block: "center" });
+        }
       });
 
       setTimeout(applyVisibilityFromSelection, 50);
