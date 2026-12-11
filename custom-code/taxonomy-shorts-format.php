@@ -149,6 +149,30 @@ function mongabay_tax_register_shorts_format()
   register_taxonomy('shorts_format', array('short-article'), $args);
 }
 
+function mongabay_shorts_format_tax_query($formats, $include_other_types)
+{
+  $format_query = array(
+    'taxonomy' => 'shorts_format',
+    'field' => 'slug',
+    'terms' => $formats,
+    'operator' => 'IN',
+  );
+
+  if (!$include_other_types) {
+    return $format_query;
+  }
+
+  // Other post types have no shorts_format terms; all shorts have one.
+  return array(
+    'relation' => 'OR',
+    $format_query,
+    array(
+      'taxonomy' => 'shorts_format',
+      'operator' => 'NOT EXISTS',
+    ),
+  );
+}
+
 function mongabay_short_audio_template($template)
 {
   if (is_singular('short-article') && has_term('audio', 'shorts_format', get_queried_object_id())) {
@@ -327,6 +351,11 @@ add_action('pre_get_posts', function ($query) {
   }
 
   if (!$query->is_tax()) {
+    return;
+  }
+
+  if ($query->is_tax('byline')) {
+    $query->set('post_type', array('post', 'custom-story', 'videos', 'podcasts', 'short-article', 'specials'));
     return;
   }
 

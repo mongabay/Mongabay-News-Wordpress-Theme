@@ -147,7 +147,7 @@ function createDefaultList(type, data) {
 createDefaultList("articles", articlesData);
 createDefaultList("topics", topicsData);
 createDefaultList("locations", locationsData);
-// Format suggestions are generated dynamically in the focus handler to support disabled states
+// Format suggestions are generated dynamically in the focus handler.
 
 function isValueString(value) {
   return typeof value === "string" || value instanceof String;
@@ -609,7 +609,7 @@ function createFormatTag(name, slug, showResults = false) {
       fetchArticles(true);
     }
 
-    // Refresh format suggestions to update disabled states
+    // Refresh format suggestions.
     const searchFormat = document.getElementById("searchFormat");
     if (searchFormat.value.length > 0) {
       formatFilter();
@@ -621,7 +621,7 @@ function createFormatTag(name, slug, showResults = false) {
   }
   document.getElementById("searchFormat").value = "";
 
-  // Refresh format suggestions to update disabled states after adding a tag
+  // Refresh format suggestions after adding a tag.
   const formatInput = document.getElementById("searchFormat");
   if (formatInput.value.length > 0) {
     formatFilter();
@@ -757,11 +757,6 @@ document.getElementById("searchLocation").addEventListener("focus", () => {
 document.getElementById("searchFormat").addEventListener("focus", () => {
   const suggestionsFormat = document.getElementById("formats-suggestions");
 
-  // Regenerate suggestions with current disabled states
-  const hasShorts = selectedFormats.some((f) => shortsFormatKeys.includes(f));
-  const hasNonShorts = selectedFormats.some((f) => !shortsFormatKeys.includes(f));
-
-  // Clear and rebuild suggestions
   suggestionsFormat.innerHTML = "";
 
   Object.values(formatOptions).forEach((format) => {
@@ -769,21 +764,12 @@ document.getElementById("searchFormat").addEventListener("focus", () => {
     formatSpan.textContent = format[0];
 
     const formatSlug = format[1];
-    const isShorts = shortsFormatKeys.includes(formatSlug);
-    const isDisabled = (hasShorts && !isShorts) || (hasNonShorts && isShorts);
-
-    if (isDisabled) {
-      formatSpan.classList.add("disabled");
-      formatSpan.style.opacity = "0.5";
-      formatSpan.style.cursor = "not-allowed";
-    } else {
-      formatSpan.addEventListener("click", () => {
-        if (!selectedFormats.includes(formatSlug)) {
-          createFormatTag(format[0], formatSlug, true);
-          fetchArticles(true);
-        }
-      });
-    }
+    formatSpan.addEventListener("click", () => {
+      if (!selectedFormats.includes(formatSlug)) {
+        createFormatTag(format[0], formatSlug, true);
+        fetchArticles(true);
+      }
+    });
 
     suggestionsFormat.appendChild(formatSpan);
   });
@@ -1145,28 +1131,17 @@ async function fetchArticles(fromStart = false) {
     contentTypes = defaultFormatsList;
   }
 
-  // Add shorts_format taxonomy filter when specific sub-types are selected
-  // IMPORTANT LIMITATION: Taxonomy filters apply to ALL content types in the query.
-  // When mixing shorts with other post types (POST, CUSTOM_STORY, etc.), we CANNOT use
-  // the shorts_format taxonomy filter because it would exclude those other post types.
-  //
-  // UI Solution: The format dropdown disables incompatible options to prevent mixing:
-  // - Selecting any shorts format disables other post types (Articles, Videos, etc.)
-  // - Selecting any other post type disables shorts formats
-  //
-  // This prevents pagination issues from client-side filtering while making the
-  // limitation clear to users through the UI.
-
+  const formatsToInclude = selectedShortsFormats.map((format) => shortsFormatMap[format]);
   if (selectedShortsFormats.length > 0 && selectedNonShortsFormats.length === 0) {
-    const formatsToInclude = selectedShortsFormats.map((format) => shortsFormatMap[format]);
     const shortsFormatGql = `{taxonomy:SHORTSFORMAT,terms:${JSON.stringify(formatsToInclude)},field:SLUG,operator:IN}`;
     taxArray.push(shortsFormatGql);
   }
-  // Note: Mixing shorts with other post types is prevented by the UI
-  // (format dropdown disables incompatible options)
 
   const keyWordQuery = `search:\"${searchValue}\",`;
   const taxQuery = `taxQuery:{taxArray:[${taxArray.join(",")}]},`;
+  const mixedShortsQuery = selectedShortsFormats.length && selectedNonShortsFormats.length
+    ? `mixedShortsFormats:${JSON.stringify(formatsToInclude)},`
+    : "";
   const metaArray = [];
   const featuredMetaQuery = {
     key: "featured_as",
@@ -1188,6 +1163,7 @@ async function fetchArticles(fromStart = false) {
       status:PUBLISH,
       ${searchValue.length > 0 ? keyWordQuery : ""}
       ${taxArray.length > 0 ? taxQuery : ""}
+      ${mixedShortsQuery}
       ${
         metaArray.length
           ? `metaQuery:{relation: AND,metaArray:[${metaArray.map(toGraphQLInput).join(", ")}]},`
@@ -1370,9 +1346,7 @@ async function fetchArticles(fromStart = false) {
     const hasShortsFormat = shortsSlugs.length > 0;
 
     resultsRSS.href = `${domain}/feed/?s=${searchValue}&type=${
-      uniqueRssFormats.includes("SPECIALS")
-        ? "post"
-        : uniqueRssFormats.join(",").toLowerCase().replace(/_/g, "-")
+      uniqueRssFormats.join(",").toLowerCase().replace(/_/g, "-")
     }${hasTopics ? `&topic=${selectedTopics.join(",")}` : ""}${
       hasLocations ? `&location=${selectedLocations.join(",")}` : ""
     }${hasShortsFormat ? `&shorts_format=${shortsSlugs.join(",")}` : ""}`;
@@ -1786,29 +1760,18 @@ function formatFilter() {
     return;
   }
 
-  // Check what types of formats are already selected
-  const hasShorts = selectedFormats.some((f) => shortsFormatKeys.includes(f));
-  const hasNonShorts = selectedFormats.some((f) => !shortsFormatKeys.includes(f));
-
   formatResults.innerHTML = "";
 
   Object.values(filteredOptions).forEach((format) => {
     const formatSpan = document.createElement("span");
     formatSpan.textContent = format[0];
 
-    const formatSlug = format[1];
-    const isShorts = shortsFormatKeys.includes(formatSlug);
-    const isDisabled = (hasShorts && !isShorts) || (hasNonShorts && isShorts);
-
-    if (isDisabled) {
-      formatSpan.classList.add("disabled");
-      formatSpan.style.opacity = "0.5";
-      formatSpan.style.cursor = "not-allowed";
-    } else {
-      formatSpan.addEventListener("click", () => {
+    formatSpan.addEventListener("click", () => {
+      if (!selectedFormats.includes(format[1])) {
         createFormatTag(format[0], format[1]);
-      });
-    }
+        fetchArticles(true);
+      }
+    });
 
     highlightResults(searchValue, formatSpan);
     formatResults.appendChild(formatSpan);

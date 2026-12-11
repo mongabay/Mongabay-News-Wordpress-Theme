@@ -249,9 +249,26 @@ add_filter('graphql_map_input_fields_to_wp_query', function ($query_args, $where
   return $query_args;
 }, 10, 7);
 
+// Apply after WPGraphQL Tax Query has mapped the other taxonomy filters.
+add_filter('graphql_map_input_fields_to_wp_query', function ($query_args, $where_args) {
+  if (!empty($where_args['mixedShortsFormats'])) {
+    $shorts_query = mongabay_shorts_format_tax_query($where_args['mixedShortsFormats'], true);
+    if (!empty($query_args['tax_query'])) {
+      $query_args['tax_query'] = array('relation' => 'AND', $query_args['tax_query'], $shorts_query);
+    } else {
+      $query_args['tax_query'] = array($shorts_query);
+    }
+  }
+  return $query_args;
+}, 20, 2);
+
 add_action('graphql_register_types', function () {
   register_graphql_field('RootQueryToShortArticleConnectionWhereArgs', 'hasAlert', [
     'type' => 'Boolean',
     'description' => __('Filter to only show alert articles', 'wp-graphql'),
+  ]);
+  register_graphql_field('RootQueryToContentNodeConnectionWhereArgs', 'mixedShortsFormats', [
+    'type' => ['list_of' => 'String'],
+    'description' => __('Filter short formats while retaining other content types', 'mongabay'),
   ]);
 });
