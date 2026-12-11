@@ -1477,6 +1477,10 @@ ul.main-menu:not(.off-canvas) li a.active:before {
   line-height: 1.3;
 }
 
+.search #post-results .article--container.shorts-audio-card .shorts-audio-info .title h3 {
+  font-size: var(--font-s);
+}
+
 #post-results .article--container.shorts-audio-card .shorts-audio-info .post-meta {
   font-size: var(--font-xs);
 }
@@ -2865,7 +2869,7 @@ button.clear-button:after {
   flex-wrap: wrap;
   position: absolute;
   background: #eff1f0;
-  z-index: 1;
+  z-index: 3;
   width: 100%;
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
   min-height: max-content;
