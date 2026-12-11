@@ -56,7 +56,7 @@ function mongabay_taxonomy_explorer_taxonomy(): ?string
 
 function get_default_formats()
 {
-  return array('post', 'custom-story', 'videos', 'podcasts', 'specials', 'short-article');
+  return array('post', 'custom-story', 'videos', 'podcasts', 'specials', 'short-audio', 'short-content', 'short-video');
 }
 
 function get_default_search_formats($formats)
