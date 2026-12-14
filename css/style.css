@@ -2317,6 +2317,10 @@ ul.main-menu:not(.off-canvas) li a.active:before {
   position: relative !important;
 }
 
+.section--series-more .grid--3 {
+  max-height: 375px;
+}
+
 .section--series-more h3 {
   font-size: var(--font-m);
   color: var(--theme-off-white);
@@ -4776,6 +4780,7 @@ footer .grid--4 {
 
   .section--series-more .grid--3 {
     grid-template-columns: 1fr;
+    max-height: none;
   }
 
   #series--description-container .series--browse {
