@@ -1765,6 +1765,10 @@ ul.main-menu:not(.off-canvas) li a.active:before {
   position: relative;
 }
 
+.shorts.archive-shorts-context {
+  display: contents;
+}
+
 .shorts .shorts-thumbnail-wrapper .post-icon {
   height: var(--spacing-9);
   width: var(--spacing-9);
