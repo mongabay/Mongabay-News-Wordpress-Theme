@@ -19,7 +19,7 @@ function short_audios_latest()
 
   if ($query->have_posts()) { ?>
     <div id="section-short-audios-latest" class="container pv--40 gap--20 in-column">
-      <div class="container in-row full-width section--headline" style="<?php echo !wp_is_mobile() ? 'align-items: center; justify-content: space-between;' : ''; ?>">
+      <div class="container in-row full-width section--headline desktop-section-headline">
         <h1><?php _e('Latest short audio', 'mongabay'); ?></h1>
         <a href="<?php echo esc_url(home_url('/?s=&formats=short_audio')); ?>" class="theme--button primary md-hide"><?php _e('All short audios', 'mongabay'); ?><span class="icon icon-right"></span></a>
       </div>

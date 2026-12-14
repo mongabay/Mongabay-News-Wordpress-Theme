@@ -57,7 +57,7 @@
             <?php banner(home_url() . '/' . get_menu_item('about', 'slug'), 'Free and open access to credible information', '', 'Learn more', 'accent full-width ph--56 pv--56', 'extra-large'); ?>
         </div>
         <div id="section-post-latest" class="container pv--40 gap--20 in-column">
-            <div class="container in-row full-width section--headline" style="<?php echo !wp_is_mobile() ? 'align-items: center; justify-content: space-between;' : ''; ?>">
+            <div class="container in-row full-width section--headline desktop-section-headline">
                 <h1><?php _e('Latest articles', 'mongabay'); ?></h1>
                 <a href="<?php echo home_url(); ?>/<?php echo get_menu_item('articles', 'slug'); ?>" class="theme--button primary md-hide"><?php _e('All articles', 'mongabay'); ?><span class="icon icon-right"></span></a>
             </div>

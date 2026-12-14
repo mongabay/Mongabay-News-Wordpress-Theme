@@ -6,11 +6,12 @@ function specials_latest(array $series_array = null)
   echo '</h1>';
 
   $counter = 0;
+  $group_open = false;
 
   if (!$series_array) {
     $args_specials = array(
       'post_type' => 'specials',
-      'posts_per_page' => wp_is_mobile() ? 3 : 8,
+      'posts_per_page' => 8,
       'cache_results' => true,
     );
 
@@ -28,6 +29,7 @@ function specials_latest(array $series_array = null)
 
         if ($counter === 1) {
           echo '<div class="grid--2 gap--40">';
+          $group_open = true;
         }
 
         if ($counter === 3) {
@@ -35,10 +37,11 @@ function specials_latest(array $series_array = null)
         }
 
         if ($counter === 6) {
-          echo '<div class="grid--3 gap--40">';
+          echo '<div class="grid--3 gap--40 md-hide">';
+          $group_open = true;
         }
 ?>
-        <div class="article--container <?php echo $counter; ?>">
+        <div class="article--container <?php echo $counter; ?> <?php echo $counter > 3 ? 'md-hide' : ''; ?>">
           <a href="<?php the_permalink(); ?>">
             <div class="featured-image full-height">
               <div class="img-overlay"></div>
@@ -57,26 +60,22 @@ function specials_latest(array $series_array = null)
         <?php
         if ($counter === 5) {
           echo '</div>';
+          $group_open = false;
         }
 
-        if ($counter === 5 || (wp_is_mobile() && $counter === 2)) {
-          echo '<div class="container ';
-          echo !wp_is_mobile() ? 'pv--56' : '';
-          echo ' full-width">';
+        if ($counter === 2 || $counter === 5) {
+          echo '<div class="container full-width ' . ($counter === 2 ? 'desktop-hide' : 'pv--56 md-hide') . '">';
           banner(get_donate_link(), 'We’re a nonprofit', 'Help us tell impactful stories of biodiversity loss, climate change, and more', 'Donate', 'accent ph--56 pv--56 full-width', 'extra-large');
           echo '</div>';
         }
 
-        if ($counter === 8 || (wp_is_mobile() && $counter === 3)) {
+        if ($counter === 8) {
           echo '</div>';
+          $group_open = false;
         }
       }
     }
   } else {
-    if (wp_is_mobile()) {
-      $series_array = array_slice($series_array, 0, 3);
-    }
-
     foreach ($series_array as $name) {
       $args = array(
         'post_type' => 'specials',
@@ -91,12 +90,13 @@ function specials_latest(array $series_array = null)
         )
       );
 
-      $counter++;
       $query = new WP_Query($args);
 
       if ($query->have_posts()) {
+        $counter++;
         if ($counter === 1) {
           echo '<div class="grid--2 gap--40">';
+          $group_open = true;
         }
 
         if ($counter === 3) {
@@ -104,7 +104,8 @@ function specials_latest(array $series_array = null)
         }
 
         if ($counter === 6) {
-          echo '<div class="grid--3 gap--40">';
+          echo '<div class="grid--3 gap--40 md-hide">';
+          $group_open = true;
         }
 
         while ($query->have_posts()) {
@@ -113,7 +114,7 @@ function specials_latest(array $series_array = null)
           $tax_name = $tax_obj->name;
           $stories_count = $tax_obj->count;
         ?>
-          <div class="article--container">
+          <div class="article--container <?php echo $counter > 3 ? 'md-hide' : ''; ?>">
             <a href="<?php the_permalink(); ?>">
               <div class="featured-image full-height">
                 <div class="img-overlay"></div>
@@ -132,18 +133,18 @@ function specials_latest(array $series_array = null)
           <?php
           if ($counter === 5) {
             echo '</div>';
+            $group_open = false;
           }
 
-          if ($counter === 5 || (wp_is_mobile() && $counter === 2)) {
-            echo '<div class="container ';
-            echo !wp_is_mobile() ? 'pv--56' : '';
-            echo ' full-width">';
+          if ($counter === 2 || $counter === 5) {
+            echo '<div class="container full-width ' . ($counter === 2 ? 'desktop-hide' : 'pv--56 md-hide') . '">';
             banner(get_donate_link(), 'We’re a nonprofit', 'Help us tell impactful stories of biodiversity loss, climate change, and more', 'Donate', 'accent ph--20 pv--56 full-width', 'extra-large');
             echo '</div>';
           }
 
-          if ($counter === 8 || (wp_is_mobile() && $counter === 3)) {
+          if ($counter === 8) {
             echo '</div>';
+            $group_open = false;
           }
           ?>
 <?php }
@@ -153,6 +154,9 @@ function specials_latest(array $series_array = null)
   }
 
 
+  if ($group_open) {
+    echo '</div>';
+  }
   echo "</div>";
 }
 ?>

@@ -61,8 +61,9 @@ function articles_listing_in_columns(
             </div>
           <?php }; ?>
           <div class="title headline left">
-            <?php if ($post_counter < 3 && !wp_is_mobile()) { ?>
-              <h1><?php the_title(); ?></h1>
+            <?php if ($post_counter < 3) { ?>
+              <h1 class="md-hide"><?php the_title(); ?></h1>
+              <h3 class="desktop-hide"><?php the_title(); ?></h3>
             <?php } else { ?>
               <h3><?php the_title(); ?></h3>
             <?php }; ?>

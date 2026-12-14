@@ -350,8 +350,8 @@ function mongabay_conditional_scripts()
         wp_localize_script('search-js', 'storiesLocal', __('stories', 'mongabay'));
         wp_localize_script('search-js', 'storyLocal', __('story', 'mongabay'));
     }
-    if (is_page(['contact', 'terms']) && !wp_is_mobile()) {
-        wp_register_script('highlighter', get_template_directory_uri() . '/js/lib/sidebar-highlighter.js', array(), '1.0.0', true);
+    if (is_page(['contact', 'terms'])) {
+        wp_register_script('highlighter', get_template_directory_uri() . '/js/lib/sidebar-highlighter.js', array(), filemtime(get_template_directory() . '/js/lib/sidebar-highlighter.js'), true);
         wp_enqueue_script('highlighter');
     }
     $shared_short_slug = sanitize_title((string) get_query_var('short'));

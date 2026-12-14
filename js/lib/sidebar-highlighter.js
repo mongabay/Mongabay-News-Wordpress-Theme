@@ -1,15 +1,22 @@
 const sidebarMenu = document.querySelector("ul.no-bullets");
 const targetsArray = [];
+const desktopSidebar = window.matchMedia("(min-width: 769px)");
 
-sidebarMenu.childNodes.forEach((el) => {
-  if (el.nodeName === "LI") {
-    const link = el.querySelector("a");
-    const target = link.getAttribute("href");
-    targetsArray.push(target);
-  }
-});
+if (sidebarMenu) {
+  sidebarMenu.childNodes.forEach((el) => {
+    if (el.nodeName === "LI") {
+      const link = el.querySelector("a");
+      const target = link.getAttribute("href");
+      targetsArray.push(target);
+    }
+  });
+}
 
 window.addEventListener("scroll", function () {
+  if (!desktopSidebar.matches) {
+    return;
+  }
+
   const scroll = window.scrollY;
 
   targetsArray.forEach((target, index) => {

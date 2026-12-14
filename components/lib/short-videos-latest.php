@@ -20,7 +20,7 @@ function short_videos_latest($is_landing_page = false)
   if ($query->have_posts()) { ?>
     <div id="section-short-videos-latest" class="container pv--40 gap--20 in-column">
       <?php if (!$is_landing_page) { ?>
-        <div class="container in-row full-width section--headline" style="<?php echo !wp_is_mobile() ? 'align-items: center; justify-content: space-between;' : ''; ?>">
+        <div class="container in-row full-width section--headline desktop-section-headline">
           <h1><?php _e('Latest short videos', 'mongabay'); ?></h1>
           <a href="<?php echo esc_url(home_url('?s=&formats=short_video')); ?>" class="theme--button primary md-hide"><?php _e('All short videos', 'mongabay'); ?><span class="icon icon-right"></span></a>
         </div>
