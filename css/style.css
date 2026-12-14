@@ -1889,6 +1889,10 @@ ul.main-menu:not(.off-canvas) li a.active:before {
   line-height: 133.333%;
 }
 
+.featured-listing-mobile-title {
+  display: none;
+}
+
 .article--container .post-meta,
 .article--container .post-meta a,
 .single-custom-story .wp-block-quote cite {
@@ -4453,6 +4457,14 @@ footer .grid--4 {
 }
 
 @media (min-width: 769px) {
+  .desktop-hide {
+    display: none !important;
+  }
+
+  .featured-listing-taxonomy-title {
+    text-align: center;
+  }
+
   .desktop-section-headline {
     align-items: center;
     justify-content: space-between;
@@ -4605,6 +4617,15 @@ footer .grid--4 {
 
   .md-hide {
     display: none !important;
+  }
+
+  .responsive-slider-headline {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .featured-listing-mobile-title {
+    display: block;
   }
 
   header .container {

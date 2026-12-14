@@ -3,7 +3,7 @@ function specials_slider(string $headline, array $terms_array = [], string $extr
 { ?>
   <div id="formats-slider" class="section--highlight slider full-width">
     <div class="container in-column gap--40 pv--40 ph--40">
-      <h1 class="extra-large <?php echo wp_is_mobile() ? 'ph--20' : ''; ?> <?php echo $extra_class ? $extra_class : ''; ?>"><?php _e($headline, 'mongabay'); ?></h1>
+      <h1 class="extra-large responsive-slider-headline <?php echo $extra_class ? $extra_class : ''; ?>"><?php _e($headline, 'mongabay'); ?></h1>
     </div>
     <div class="slider-formats">
       <?php

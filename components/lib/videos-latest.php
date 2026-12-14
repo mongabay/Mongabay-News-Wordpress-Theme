@@ -10,7 +10,7 @@ function videos_latest()
   $counter = 0;
   $query = new WP_Query($args);
 
-  function get_article_card($id, $is_large = false)
+  function get_article_card($id, $is_large = false, $extra_class = '')
   {
     $headline = '
     <div class="title headline pv--8">
@@ -21,10 +21,9 @@ function videos_latest()
       <span class="date">' . get_the_time('j M Y') . '</span>
     </div>
     ';
-    $extra_class = !wp_is_mobile() ? '' : '';
     $headline_large = '
     <div class="article--container-headline">
-      <div class="title headline gap--8 ' . $extra_class . '">
+      <div class="title headline gap--8">
         <h1>' . get_the_title() . '</h1>
           <div class="meta">
             <span class="byline">' . getPostBylines($id) . '</span>
@@ -34,7 +33,7 @@ function videos_latest()
     </div>';
 
     return '
-      <div class="article--container">
+      <div class="article--container ' . $extra_class . '">
         <a href="' . get_the_permalink($id) . '">
           <div class="featured-image">'
       . ($is_large ? '<div class="img-overlay"></div>' : '')
@@ -55,7 +54,7 @@ function videos_latest()
       $first_grid = '';
       $second_grid = '';
       $banner_nonprofit = '
-      <div class="banner gap--20 accent ph--20 pv--20">
+      <div class="banner gap--20 accent ph--20 pv--20 md-hide">
         <div class="inner">
           <div class="title">
             <h1 class="lh--tight">' . (get_enabled_features('donate') ? __('We’re a nonprofit', 'mongabay') : __('Free and Open', 'mongabay')) . '</h1>
@@ -66,7 +65,7 @@ function videos_latest()
         </div>
       </div>';
       $banner_newsletter = '
-      <div class="banner gap--20 accent ph--20 pv--20">
+      <div class="banner gap--20 accent ph--20 pv--20 desktop-hide">
         <div class="inner">
           <div class="title">
             <h1>' . __('Subscribe', 'mongabay') . '</h1>
@@ -101,22 +100,18 @@ function videos_latest()
 
         if ($counter === 4) {
           $second_column .= '<div class="container in-column gap--40">';
-          $grid_class = !wp_is_mobile() ? 'grid--2' : 'container';
-          $second_grid .= '<div class="' . $grid_class . ' gap--20">';
-          $second_grid .= !wp_is_mobile() ? get_article_card(get_the_ID(), false) : $banner_newsletter;
-          if (wp_is_mobile()) {
-            ///close second grid on mobile
-            $second_grid .= '</div>';
-            $second_grid .= '<div class="grid--2 gap--20">' . get_article_card(get_the_ID(), false);
-          }
+          $second_column .= $banner_newsletter;
+          $second_grid .= '<div class="grid--2 gap--20">';
+          $second_grid .= get_article_card(get_the_ID(), false);
         }
 
         if ($counter === 5) {
-          $second_grid .= !wp_is_mobile() ? $banner_nonprofit : get_article_card(get_the_ID(), false);
+          $second_grid .= $banner_nonprofit;
+          $second_grid .= get_article_card(get_the_ID(), false, 'desktop-hide');
           //close second grid
           $second_grid .= '</div>';
           $second_column .= $second_grid;
-          $second_column .= !wp_is_mobile() ? get_article_card(get_the_ID(), !wp_is_mobile()) : '';
+          $second_column .= get_article_card(get_the_ID(), true, 'md-hide');
           //close second column
           $second_column .= '</div>';
         }

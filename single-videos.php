@@ -93,17 +93,15 @@
         <a href="<?php echo home_url(); ?>/?s=&formats=videos" class="theme--button primary"><?php _e('All videos', 'mongabay'); ?><span class="icon icon-right"></span></a>
       </div>
       <?php videos_latest(); ?>
-      <?php if (!wp_is_mobile()) {
-        banner(get_subscribe_link_local(get_current_blog_id()), 'Subscribe', 'Stay informed with news and inspiration from nature’s frontline.', 'Newsletter', 'accent ph--56 pv--56 full-width', 'extra-large');
-      } ?>
-    </div>
-    <?php if (!wp_is_mobile()) { ?>
-      <div class="container pv--40 gap--20 in-column">
-        <div class="grid--4 gap--20 repeat">
-          <?php articles_listing(array('videos'), 4, 8, true, 'medium', null, null, null); ?>
-        </div>
+      <div class="md-hide">
+        <?php banner(get_subscribe_link_local(get_current_blog_id()), 'Subscribe', 'Stay informed with news and inspiration from nature’s frontline.', 'Newsletter', 'accent ph--56 pv--56 full-width', 'extra-large'); ?>
       </div>
-    <?php } ?>
+    </div>
+    <div class="container pv--40 gap--20 in-column md-hide">
+      <div class="grid--4 gap--20 repeat">
+        <?php articles_listing(array('videos'), 4, 8, true, 'medium', null, null, null); ?>
+      </div>
+    </div>
     <div class="container centered">
       <a href="<?php echo home_url(); ?>/?s=&formats=videos" class="theme--button primary"><?php _e('All videos', 'mongabay'); ?><span class="icon icon-right"></span></a>
     </div>
