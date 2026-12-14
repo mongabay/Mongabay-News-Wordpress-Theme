@@ -2459,6 +2459,12 @@ a.slider-link img {
   font-size: 1.2rem;
 }
 
+@media (max-width: 768px) {
+  #shorts-video-dialog .close {
+    right: calc(-4px - var(--spacing-4));
+  }
+}
+
 #shorts-video-dialog .shorts-video-modal-body {
   width: 100%;
   height: 100%;
@@ -2487,6 +2493,12 @@ a.slider-link img {
   color: var(--theme-secondary);
   cursor: pointer;
   font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  #shorts-video-dialog .shorts-video-nav {
+    right: calc(-4px - var(--spacing-4));
+  }
 }
 
 #shorts-video-dialog .shorts-video-prev {
