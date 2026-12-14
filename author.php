@@ -94,6 +94,14 @@ $author_role = get_the_author_meta('job_title');
 				// Start the Loop
 				while (have_posts()) :
 					the_post();
+					$post_id = get_the_ID();
+					if (get_post_type($post_id) === 'short-article') {
+						$shorts_format_terms = get_the_terms($post_id, 'shorts_format');
+						$shorts_format = is_array($shorts_format_terms) && isset($shorts_format_terms[0]->slug)
+							? $shorts_format_terms[0]->slug
+							: '';
+						shorts_article_card($post_id, false, '', 0, $shorts_format);
+					} else {
 				?>
 					<div class="article--container pv--8">
 						<a href="<?php the_permalink(); ?>">
@@ -112,8 +120,11 @@ $author_role = get_the_author_meta('job_title');
 							</div>
 						</a>
 					</div>
-				<?php endwhile; ?>
+				<?php
+					}
+				endwhile; ?>
 			</div>
+			<?php get_shorts_dialog(); ?>
 			<script>
 				const gridViewButton = document.getElementById("grid-view");
 				const listViewButton = document.getElementById("list-view");
