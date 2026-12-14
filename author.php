@@ -92,6 +92,7 @@ $author_role = get_the_author_meta('job_title');
 			<div id="post-results" class="container grid--4 gap--20 grid-view">
 				<?php
 				// Start the Loop
+				$shorts_card_index = 0;
 				while (have_posts()) :
 					the_post();
 					$post_id = get_the_ID();
@@ -100,7 +101,10 @@ $author_role = get_the_author_meta('job_title');
 						$shorts_format = is_array($shorts_format_terms) && isset($shorts_format_terms[0]->slug)
 							? $shorts_format_terms[0]->slug
 							: '';
-						shorts_article_card($post_id, false, '', 0, $shorts_format);
+						$shorts_card_index = ($shorts_card_index % 9) + 1;
+						echo '<div class="shorts archive-shorts-context">';
+						shorts_article_card($post_id, false, '', $shorts_card_index, $shorts_format);
+						echo '</div>';
 					} else {
 				?>
 					<div class="article--container pv--8">
