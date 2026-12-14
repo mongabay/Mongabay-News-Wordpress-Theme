@@ -73,10 +73,6 @@ function get_shorts_dialog($show_more = false)
       if (newSrc.includes('youtube.com') || newSrc.includes('youtu.be')) {
         const sep = newSrc.includes('?') ? '&' : '?';
         newSrc = newSrc + sep + 'cc_load_policy=0&cc_lang_pref=off';
-
-        if (format === 'video' && !newSrc.includes('playsinline=1')) {
-          newSrc += '&playsinline=1';
-        }
       }
 
       iframe.src = newSrc;
