@@ -2487,6 +2487,13 @@ a.slider-link img {
   margin: 0;
 }
 
+#shorts-video-dialog .shorts-video-modal-body iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
 #shorts-video-dialog .shorts-video-nav {
   position: absolute;
   right: calc(-44px - var(--spacing-4));
@@ -4694,9 +4701,9 @@ footer .grid--4 {
   }
 
   .article--container .featured-image .title {
-    width: 100%;
+    width: calc(100% - var(--spacing-6));
     bottom: 0;
-    left: 0;
+    left: var(--spacing-4);
     gap: 0;
   }
 
