@@ -4924,13 +4924,6 @@ footer .grid--4 {
     flex-wrap: wrap;
   }
 
-  #post-results .article--container img {
-    width: 100%;
-    border-radius: 5px;
-    height: 75px;
-    object-fit: cover;
-  }
-
   .pagination {
     flex-direction: row;
   }
