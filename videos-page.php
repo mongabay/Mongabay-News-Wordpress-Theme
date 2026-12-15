@@ -39,5 +39,5 @@ formats_slider(array('videos'), 'Watch unique videos that cut through the noise'
 </div>
 <?php app_banner(1); ?>
 <?php inspiration_banner(); ?>
-<?php get_shorts_dialog(true); ?>
+<?php get_shorts_dialog(); ?>
 <?php get_footer(); ?>
