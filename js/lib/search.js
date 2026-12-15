@@ -1307,8 +1307,7 @@ async function fetchArticles(fromStart = false) {
     const resultsList = document.createElement("div");
     resultsList.id = "post-results";
 
-    // Always use masonry layout for search results
-    resultsList.classList.add("shorts-masonry");
+    resultsList.classList.add(selectedFormats.length === 1 ? "grid-view" : "shorts-masonry");
 
     const listViewButton = document.createElement("button");
     listViewButton.id = "list-view";
@@ -1577,7 +1576,7 @@ async function fetchArticles(fromStart = false) {
   const MasonryConstructor =
     window.MasonryGrid || window.Masonry || window.masonryGrid || window.masonry;
 
-  if (postResults && MasonryConstructor) {
+  if (postResults && postResults.classList.contains("shorts-masonry") && MasonryConstructor) {
     // Wait for images to load and DOM to be ready
     setTimeout(() => {
       if (!postResults.dataset.masonryInit) {
