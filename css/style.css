@@ -3734,7 +3734,8 @@ input#featured[type="checkbox"] {
 }
 
 /* Single post */
-.single-videos .video iframe {
+.single-videos .video iframe,
+.single-short-article .video iframe {
   width: 100%;
   height: max-content;
   aspect-ratio: 16 / 9;
