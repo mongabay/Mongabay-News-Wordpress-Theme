@@ -234,7 +234,6 @@ function get_shorts_dialog($show_more = false)
     }
 
     function initDialog() {
-      const shortsTriggers = document.querySelectorAll('.shorts-trigger');
       const shortsAudioCards = document.querySelectorAll('.shorts-audio-card');
       const shortsDialog = document.querySelector('#shorts-dialog');
       const shortsVideoDialog = document.querySelector('#shorts-video-dialog');
@@ -342,7 +341,11 @@ function get_shorts_dialog($show_more = false)
         });
       });
 
-      shortsTriggers.forEach(trigger => {
+      function bindShortsDialogTriggers() {
+        document.querySelectorAll('.shorts-trigger').forEach(bindShortsDialogTrigger);
+      }
+
+      function bindShortsDialogTrigger(trigger) {
         if (trigger.dataset.dialogBound === '1') {
           return;
         }
@@ -420,7 +423,10 @@ function get_shorts_dialog($show_more = false)
           shortsShare.innerHTML = shortsShare.innerHTML.replace(/{{postUrl}}/g, postUrl);
           shortsShare.innerHTML = shortsShare.innerHTML.replace(/{{shareUrl}}/g, shareUrl);
         });
-      });
+      }
+
+      window.bindShortsDialogTriggers = bindShortsDialogTriggers;
+      bindShortsDialogTriggers();
 
       function close() {
         document.getElementById("copy-url").value = '{{shareUrl}}';
