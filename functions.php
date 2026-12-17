@@ -303,7 +303,7 @@ function mongabay_conditional_scripts()
         wp_enqueue_script('masonry-init');
 
         // Short videos horizontal scroll loading
-        wp_register_script('short-videos-scroll', get_template_directory_uri() . '/js/lib/short-videos-scroll.js', array(), '1.0.0', true);
+        wp_register_script('short-videos-scroll', get_template_directory_uri() . '/js/lib/short-videos-scroll.js', array(), '1.0.1', true);
         wp_enqueue_script('short-videos-scroll');
         wp_localize_script('short-videos-scroll', 'shortVideosScrollConfig', array(
             'ajaxurl' => admin_url('admin-ajax.php')

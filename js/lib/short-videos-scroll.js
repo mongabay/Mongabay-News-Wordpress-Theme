@@ -52,6 +52,10 @@
             }
           }
 
+          if (typeof window.bindShortsDialogTriggers === 'function') {
+            window.bindShortsDialogTriggers();
+          }
+
           currentPage = nextPage;
           hasMore = data.data.has_more;
           container.setAttribute('data-page', currentPage);
