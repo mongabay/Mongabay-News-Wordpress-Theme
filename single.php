@@ -4,13 +4,21 @@
     $post_id = get_the_ID();
     $img_url = wp_get_attachment_url(get_post_thumbnail_id());
     $cover_image_16_9 = get_post_meta($post_id, 'cover_image_169', true);
+    $short_video_url = '';
+    if (get_post_type($post_id) === 'short-article' && has_term('video', 'shorts_format', $post_id)) {
+        $short_video_url = trim((string) get_post_meta($post_id, 'video_link', true));
+    }
     ?>
     <div class="container in-column ph--40">
         <div class="single">
             <?php
             article_headline();
             ?>
-            <?php if (!empty($img_url)) : ?>
+            <?php if (!empty($short_video_url)) : ?>
+                <div class="container full-width video pv--24">
+                    <?php mongabay_render_embed_url($short_video_url); ?>
+                </div>
+            <?php elseif (!empty($img_url)) : ?>
                 <div role="img" class="article-cover-image <?php echo $cover_image_16_9 === '1' ? 'cover-image-16-9' : ''; ?>" aria-label="<?php echo get_post_meta(get_post_thumbnail_id(), '_wp_attachment_image_alt', true) ?: wp_get_attachment_caption(get_post_thumbnail_id()) ?: get_the_title($post_id); ?>">
                     <div
                         class="article-cover-image__bg"
