@@ -8,7 +8,7 @@ function article_credits(int $post_id)
   $is_video_type = get_post_type($post_id) === 'videos';
   $string_title = '';
   $translator_adaptor = null;
-  $$translator_adaptor_slug = null;
+  $translator_adaptor_slug = null;
   $translator_adaptor_name = null;
   $translator_adaptor_id = null;
 ?>

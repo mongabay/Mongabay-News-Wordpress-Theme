@@ -3,7 +3,15 @@ function article_headline()
 {
   $post_id = get_the_ID();
   $byline_terms = wp_get_post_terms($post_id, 'byline');
-  $series_term = get_post_type($post_id) === 'specials' ? pods('specials', $post_id)->field('specials_series') : wp_get_post_terms($post_id, 'serial')[0];
+  $series_term = null;
+  if (get_post_type($post_id) === 'specials') {
+    $series_term = pods('specials', $post_id)->field('specials_series');
+  } else {
+    $series_terms = wp_get_post_terms($post_id, 'serial');
+    if (!is_wp_error($series_terms) && isset($series_terms[0])) {
+      $series_term = $series_terms[0];
+    }
+  }
   $series_name = '';
   $series_slug = '';
 

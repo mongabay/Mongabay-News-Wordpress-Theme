@@ -10,18 +10,22 @@
 
 	if ($section === 'list' && !empty($firstvar) && empty($secondvar) && $firstvar !== 'specials') {
 		$item1 = get_terms(array('topic', 'location'), array('slug' => $firstvar));
-		$title = $item1[0]->name;
-		$description = $item1[0]->description;
-		$line_end = ' News';
+		if (!is_wp_error($item1) && isset($item1[0])) {
+			$title = $item1[0]->name;
+			$description = $item1[0]->description;
+			$line_end = ' News';
+		}
 	}
 
 	if ($section === 'list' && !empty($firstvar) && !empty($secondvar) && $firstvar !== 'specials') {
 		$item1 = get_terms(array('topic', 'location'), array('slug' => $firstvar));
 		$item2 = get_terms(array('topic', 'location'), array('slug' => $secondvar));
-		$title1 = $item1[0]->name;
-		$title2 = $item2[0]->name;
-		$title = $title1 . ' and ' . $title2;
-		$line_end = ' News';
+		if (!is_wp_error($item1) && isset($item1[0]) && !is_wp_error($item2) && isset($item2[0])) {
+			$title1 = $item1[0]->name;
+			$title2 = $item2[0]->name;
+			$title = $title1 . ' and ' . $title2;
+			$line_end = ' News';
+		}
 	}
 	?>
 
