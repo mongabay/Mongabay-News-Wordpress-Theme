@@ -845,7 +845,7 @@ msgstr "टैक्सोनॉमी एक्सप्लोरर लोड 
 msgid "Select a segment or a term to explore the hierarchy."
 msgstr "पदानुक्रम देखने के लिए कोई खंड या शब्द चुनें।"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:68
 msgid "Cite article"
 msgstr "लेख उद्धृत करें"
 

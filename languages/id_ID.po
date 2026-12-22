@@ -756,7 +756,7 @@ msgstr "Tidak dapat memuat penjelajah taksonomi. Silakan coba lagi."
 msgid "Select a segment or a term to explore the hierarchy."
 msgstr "Pilih segmen atau istilah untuk menjelajahi hierarki."
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:68
 msgid "Cite article"
 msgstr "Kutip artikel"
 

@@ -844,7 +844,7 @@ msgstr "Impossible de charger l’explorateur de taxonomie. Veuillez réessayer.
 msgid "Select a segment or a term to explore the hierarchy."
 msgstr "Sélectionnez un segment ou un terme pour explorer la hiérarchie."
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:68
 msgid "Cite article"
 msgstr "Citer l’article"
 
