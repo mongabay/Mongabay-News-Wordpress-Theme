@@ -76,7 +76,7 @@ function alert(id, coordinates, zoom, style) {
   };
 }
 
-function start({ mobile = true, articles, mapIndex = articles }) {
+function start({ mobile = true, articles, mapIndex = articles, indexEndpoint }) {
   const elements = new Map();
   const element = (id) => {
     if (!elements.has(id)) elements.set(id, new Element());
@@ -116,7 +116,7 @@ function start({ mobile = true, articles, mapIndex = articles }) {
     },
   };
   const window = {
-    alertsMapConfig: { mapboxToken: "test" },
+    alertsMapConfig: { mapboxToken: "test", indexEndpoint },
     matchMedia: () => media,
     mapboxgl: { Map: MapboxMap, NavigationControl: class {} },
     location: { origin: "https://example.test" },
@@ -125,6 +125,10 @@ function start({ mobile = true, articles, mapIndex = articles }) {
     scrollY: 0, innerHeight: 800,
   };
   const fetch = async (url, options) => {
+    if (url === indexEndpoint) {
+      requests.push(`GET ${url}`);
+      return { ok: true, json: async () => mapIndex };
+    }
     const { query } = JSON.parse(options.body);
     requests.push(query);
     if (query.includes("AlertArticleDetails")) {
@@ -251,4 +255,22 @@ test("article cards show all bylines on desktop and mobile, but omit missing byl
   const noAuthorDate = noAuthorMeta.children.find((child) => child.classes.has("alerts-card-author-date"));
   assert.equal(noAuthorDesktop.children.some((child) => child.classes.has("byline")), false);
   assert.equal(noAuthorDate.children.some((child) => child.classes.has("alerts-card-byline")), false);
+});
+
+test("the cached index endpoint replaces paged GraphQL index requests, and article details are fetched once", async () => {
+  const app = start({ articles: [first, second], mapIndex: [first, second], indexEndpoint: "/wp-json/mongabay/v1/alerts-map-index" });
+  await settled();
+  assert.equal(app.requests.filter((request) => request.startsWith("GET ")).length, 1);
+  assert.equal(app.requests.some((request) => request.includes("AlertMapIndex")), false);
+  app.map().trigger("load");
+  await settled();
+  assert.equal(app.map().sources["alerts-markers"].data.features.length, 2);
+
+  const card = app.element("alerts-article-grid").children[0];
+  card.children[0].emit("click", { preventDefault() {} });
+  await settled();
+  app.element("alerts-article-dialog").close();
+  card.children[0].emit("click", { preventDefault() {} });
+  await settled();
+  assert.equal(app.requests.filter((request) => request.includes("AlertArticleDetails")).length, 1);
 });

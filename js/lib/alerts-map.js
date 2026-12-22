@@ -1,6 +1,7 @@
 (function () {
   const config = window.alertsMapConfig || {};
   const GRAPHQL_ENDPOINT = config.graphqlEndpoint || "/graphql";
+  const INDEX_ENDPOINT = config.indexEndpoint || "";
   const MAPBOX_TOKEN = config.mapboxToken || "";
   const mobileViewport = window.matchMedia("(max-width: 768px)");
   const markerSourceId = "alerts-markers";
@@ -25,6 +26,7 @@
   let nearPageEnd = false;
   let nearPaneEnd = false;
   let mobileFocusFrame = null;
+  const articleDetailsCache = new Map();
 
   function buildQuery(location, topic) {
     const taxFilters = [];
@@ -440,6 +442,7 @@
   }
 
   async function fetchArticleDetails(databaseId) {
+    if (articleDetailsCache.has(databaseId)) return articleDetailsCache.get(databaseId);
     const query = `
       query AlertArticleDetails($id: ID!) {
         shortArticle(idType: DATABASE_ID, id: $id) {
@@ -464,6 +467,7 @@
     if (result.errors?.length || !result.data?.shortArticle) {
       throw new Error(result.errors?.map((error) => error.message).join(", ") || "Article details are unavailable");
     }
+    articleDetailsCache.set(databaseId, result.data.shortArticle);
     return result.data.shortArticle;
   }
 
@@ -582,6 +586,18 @@
     if (window.ResizeObserver) new ResizeObserver(updateOffset).observe(header);
   }
 
+  async function fetchMapIndexFromEndpoint() {
+    const response = await fetch(INDEX_ENDPOINT);
+    if (!response.ok) {
+      throw new Error(`Alert index request failed with status ${response.status}`);
+    }
+    const alerts = await response.json();
+    if (!Array.isArray(alerts)) {
+      throw new Error("Alert index is unavailable");
+    }
+    return alerts.filter((alert) => alert.alertMapCoordinates);
+  }
+
   async function loadMapIndex() {
     const status = document.getElementById("alerts-index-status");
     const retry = document.getElementById("alerts-index-retry");
@@ -606,15 +622,21 @@
       }
     `;
     try {
-      let after = null;
-      let more = true;
-      while (more) {
-        const connection = await fetchConnection(query, after);
-        mapAlerts.push(...connection.nodes.filter((alert) => alert.alertMapCoordinates));
+      if (INDEX_ENDPOINT) {
+        mapAlerts = await fetchMapIndexFromEndpoint();
         filteredMapAlerts = mapAlerts.slice();
         renderMarkers();
-        more = connection.pageInfo.hasNextPage;
-        after = connection.pageInfo.endCursor;
+      } else {
+        let after = null;
+        let more = true;
+        while (more) {
+          const connection = await fetchConnection(query, after);
+          mapAlerts.push(...connection.nodes.filter((alert) => alert.alertMapCoordinates));
+          filteredMapAlerts = mapAlerts.slice();
+          renderMarkers();
+          more = connection.pageInfo.hasNextPage;
+          after = connection.pageInfo.endCursor;
+        }
       }
       populateFilter("alerts-location-filter", "locations", config.allLocationsLabel || "All locations");
       populateFilter("alerts-topic-filter", "topics", config.allTopicsLabel || "All topics");
