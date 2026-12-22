@@ -13,6 +13,7 @@ include(get_template_directory() . '/components/functions.php');
 include(get_template_directory() . '/custom-code/post-type-formats.php');
 include(get_template_directory() . '/custom-code/analytics.php');
 include(get_template_directory() . '/custom-code/graphql.php');
+include(get_template_directory() . '/custom-code/alerts-map-index.php');
 if (function_exists('add_theme_support')) {
     add_theme_support('menus');
     add_theme_support('post-formats', array('aside'));
@@ -1555,6 +1556,7 @@ function mongabay_alerts_scripts()
         wp_enqueue_script('alerts-map');
         wp_localize_script('alerts-map', 'alertsMapConfig', array(
             'graphqlEndpoint' => esc_url(home_url('/graphql')),
+            'indexEndpoint' => esc_url_raw(rest_url('mongabay/v1/alerts-map-index')),
             'mapboxToken' => mongabay_get_mapbox_public_token(),
             'allAlertsLabel' => __('All Alerts', 'mongabay'),
             'allNewsLabel' => __('All News', 'mongabay'),
@@ -1675,6 +1677,7 @@ remove_filter('the_excerpt', 'wpautop'); // Remove <p> tags from Excerpt altoget
 remove_filter('the_content', 'wpautop');
 add_filter('the_content', 'wpautop', 12); //Remove <p> and <br> from shortcodes
 add_filter('use_block_editor_for_post', 'mongabay_disable_gutenberg', 10, 2); //Enable Gutenberg editor for certain pages and custom stories
+add_filter('xmlrpc_enabled', '__return_false'); // Disable XML-RPC for all posts by default
 // add_filter('wp_lazy_loading_enabled', '__return_false'); //Disable lazy load
 // add_filter('the_permalink', 'mirror_site_permalink'); // Fix mirror site links
 // add_filter('term_link', 'mirror_site_permalink'); // Fix mirror site byline links
