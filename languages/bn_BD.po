@@ -845,7 +845,7 @@ msgstr "শ্রেণিবিন্যাস এক্সপ্লোরা�
 msgid "Select a segment or a term to explore the hierarchy."
 msgstr "বিস্তারিত জানতে একটি অংশ বা একটি শর্ত নির্বাচন করুন।"
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:68
 msgid "Cite article"
 msgstr "নিবন্ধ উদ্ধৃত করুন"
 

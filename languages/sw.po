@@ -809,7 +809,7 @@ msgstr "Imeshindwa kupakia kichunguzi cha taksonomia. Tafadhali jaribu tena."
 msgid "Select a segment or a term to explore the hierarchy."
 msgstr "Chagua sehemu au istilahi ili kuchunguza ngazi zake."
 
-#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:60
+#: Mongabay-News-Wordpress-Theme/components/lib/article/article-headline.php:68
 msgid "Cite article"
 msgstr "Nukuu makala"
 
